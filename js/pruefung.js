@@ -91,6 +91,9 @@ async function auswertung(el, nr, state, teil) {
       await store.addAttempt({ modul: "pruefung", itemId: "mock" + nr, score: total ?? written, max: total != null ? 214 : 166, xp: 100, meta: { lesen, sb, hoeren, schreiben, muendlich, ohneWertung: true } });
     }
   }
+  if (teil === "schriftlich" && !store.attempts.some((a) => a.modul === "pruefung" && a.itemId === "mock" + nr + "-schriftlich")) {
+    await store.addAttempt({ modul: "pruefung", itemId: "mock" + nr + "-schriftlich", score: written, max: 166, xp: 80, meta: { lesen, sb, hoeren, schreiben, ohneWertung: true } });
+  }
   if (passed) confetti();
   clear(el);
   const row = (name, v, max, min) => h("div.cat-row", h("div.cat-name", name, h("span.muted.small", ` ${v} / ${max}`)), h("div.bar" + (v / max >= 0.6 ? ".good" : ".bad"), h("span", { style: { width: Math.min(100, (v / max) * 100) + "%" } }), h("i.mark60")));

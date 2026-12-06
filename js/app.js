@@ -12,7 +12,7 @@ import { totalXp, levelInfo, streakInfo, todayXp, weekXp, daysUntilExam, studyMi
 import { confetti, modal } from "./ui.js";
 import { srsStats } from "./srs.js";
 import { forecast, GROUPS, groupAccuracy, errorCategories, dueErrors, PASS, TEILE } from "./analytics.js";
-import { lernpfad, currentDay, dayDone, unlockedUpTo, runDay, runStep, stepLabel, bonusRound, strategieKarte, einstufung, endspurtDay } from "./session.js";
+import { lernpfad, currentDay, dayDone, unlockedUpTo, runDay, runStep, stepLabel, bonusRound, strategieKarte, einstufung, endspurtDay, endspurtPlanAktiv } from "./session.js";
 import { srsRound, browseList, satzWerkstatt, matchRound } from "./vocab.js";
 import { sbExam, drillRound, grammarCard } from "./sb.js";
 import { lesenExam } from "./lesen.js";
@@ -97,7 +97,8 @@ function sprechKarte() {
 async function viewHome() {
   const days = await lernpfad();
   const allDone = days.every((d) => dayDone(d.tag));
-  const day = allDone && daysUntilExam() > 0 ? endspurtDay(daysUntilExam()) : currentDay(days);
+  const endspurt = endspurtPlanAktiv() || (allDone && daysUntilExam() > 0);
+  const day = endspurt ? endspurtDay(daysUntilExam()) : currentDay(days);
   const goal = store.settings.dailyGoalXp;
   const xpT = todayXp();
   const s = streakInfo();
@@ -109,7 +110,7 @@ async function viewHome() {
     topbar(),
     tarsiSays(greetingLine({ name: store.settings.name, streak: s.streak, activeToday: s.activeToday, xpToday: xpT, goal, dayNum: day.tag, daysLeft: daysUntilExam(), firstTime: done }), s.activeToday && xpT >= goal ? "cheer" : done ? "wave" : "happy"),
     h("button.card.progress-hero", { onclick: () => showProgressDetails() }, progressRing(overallProgress().pct),
-      h("div", h("strong", "Dein Weg zur Prüfung"), h("p.small.muted", (() => { const done = new Set(store.attempts.filter((x) => x.modul === "lektion" && /^tag-d+$/.test(x.itemId)).map((x) => x.itemId)).size; const rest = Math.max(0, 20 - done); return rest ? `Lernpfad: noch ${rest} von 20 Tagen (bis 1.12.). Prüfung am 12.12. – in ${Math.max(0, daysUntilExam())} Tagen.` : `Lernpfad geschafft! Endspurt bis zur Prüfung am 12.12. – noch ${Math.max(0, daysUntilExam())} Tage.`; })()), h("span.small.link", "Details ansehen →"))),
+      h("div", h("strong", "Dein Weg zur Prüfung"), h("p.small.muted", (() => { const done = new Set(store.attempts.filter((x) => x.modul === "lektion" && /^tag-\d+$/.test(x.itemId)).map((x) => x.itemId)).size; const rest = Math.max(0, 20 - done); if (endspurt && rest) return `Endspurt-Plan bis zur Prüfung am 12.12. – noch ${Math.max(0, daysUntilExam())} Tage. Lernpfad: ${done} von 20 Tagen geschafft.`; return rest ? `Lernpfad: noch ${rest} von 20 Tagen (bis 1.12.). Prüfung am 12.12. – in ${Math.max(0, daysUntilExam())} Tagen.` : `Lernpfad geschafft! Endspurt bis zur Prüfung am 12.12. – noch ${Math.max(0, daysUntilExam())} Tage.`; })()), h("span.small.link", "Details ansehen →"))),
     h("div.card.goal",
       h("div.row.between", h("strong", "Tagesziel"), h("span", `${xpT} / ${goal} XP`)),
       progressBar(xpT, goal, xpT >= goal ? "good" : ""),
@@ -121,7 +122,7 @@ async function viewHome() {
           h("h2", day.titel),
           h("ul.mini-steps", day.schritte.map((st) => h("li", stepLabel(st)))),
           h("button.btn.primary.wide", { onclick: () => nav(day.endspurt ? "#/endspurt" : "#/tag/" + day.tag) }, dayDone(day.tag) ? (day.endspurt ? "Noch eine Runde" : "Wiederholen") : "▶︎ Tagessession starten"),
-          h("p.small.muted.center", "Aufwärmen → Hauptteil & Schreiben → Sprechen → Fehlerwiederholung")),
+          h("p.small.muted.center", day.endspurt ? (day.hinweis || "") : "Aufwärmen → Hauptteil & Schreiben → Sprechen → Fehlerwiederholung")),
     sprechKarte(),
     h("div.grid2",
       h("button.tile", { onclick: () => nav("#/fehler/wiederholen") }, h("div.tile-ico", "🛠️"), h("div", "Fehler"), h("div.small.muted", `${due} fällig`)),
@@ -595,7 +596,7 @@ async function route() {
       case "": return viewHome();
       case "pfad": return viewPfad();
       case "tag": { const days = await lernpfad(); const d = days.find((x) => x.tag === +b); if (!d || d.tag > unlockedUpTo(days)) return nav("#/pfad"); return exercise(() => runDay(main, d, nav), "#/"); }
-      case "endspurt": return exercise(() => runDay(main, endspurtDay(Math.max(1, daysUntilExam())), nav), "#/");
+      case "endspurt": return exercise(() => runDay(main, endspurtDay(daysUntilExam()), nav), "#/");
       case "ueben": return viewUeben();
       case "sb": return viewList("sb");
       case "lesen": return viewList("lesen");

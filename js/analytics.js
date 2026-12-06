@@ -26,7 +26,9 @@ export const PASS = { total: 128, totalMax: 214, written: 99, writtenMax: 166, o
 
 /** Gewichtete Genauigkeit der letzten n Versuche einer Gruppe (Prüfungsformat + Drills). */
 export function groupAccuracy(group, n = 8) {
-  const list = store.attempts.filter((a) => a.max > 0 && (a.modul === group || (group === "sb" && a.modul === "drill")) && !a.meta?.ohneWertung);
+  const list = store.attempts.filter((a) => a.max > 0 && (a.modul === group || (group === "sb" && a.modul === "drill")) && !a.meta?.ohneWertung
+    // Sprech-Trainingsläufe und leer abgegebene Selbst-Checklisten (0 Häkchen) sagen nichts über das Prüfungsniveau
+    && !(a.modul === "sprechen" && (a.meta?.training || (a.meta?.selbst && a.score === 0))));
   if (!list.length) return { acc: null, n: 0, trend: [] };
   const recent = list.slice(-n);
   let s = 0, m = 0;

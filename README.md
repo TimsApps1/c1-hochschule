@@ -135,3 +135,15 @@ Konzept und Gutachten: `docs/SPRECHEN_KONZEPT.md`. Täglich ca. 20 Min. nach dem
 **Spracherkennung (empfohlen):** Mehr → „Spracherkennung & Stimmen (Azure)“ → Schlüssel 1 und Region der Azure-Speech-Ressource eintragen (dieselbe Ressource wie in Abschnitt 7). Dann wird jede Aufnahme automatisch in Text umgewandelt (Kurzaudio-REST, im Gratis-Tarif 5 Std./Monat), und die Gesprächspartnerin spricht mit Neural-Stimme. Der Schlüssel bleibt nur auf dem Gerät. Ohne Schlüssel: Diktat über die Tastatur.
 
 Audios für Kernsätze und Kurzvorträge: `node scripts/tts-sprechen.mjs` (einmalig, überspringt vorhandene).
+
+## 9. Endspurt-Plan 6.–12.12. (ab v0.9)
+
+Ab dem 6.12. ersetzt ein fester Tagesplan die restlichen Lernpfad-Tage (`ENDSPURT_PLAN` in `js/session.js`):
+6.12. ganzer Text (70 Min.) · 7.12. Generalprobe 1 schriftlich (wird am 8.12. nachgeholt, falls nicht fertig) ·
+8.12. Schreiben + mündliche Probe · 9.12. Lesen 1, Hören 1 + mündliche Probe · 10.12. letzter Text + mündliche Probe ·
+11.12. leicht wiederholen · 12.12. Checkliste. Der Lernpfad bleibt unter „Lernpfad“ freiwillig erreichbar.
+
+**👫 Mündliche Probe mit Partner** (`js/partnerprobe.js`): kompletter mündlicher Durchlauf mit einem echten Menschen –
+Thema wählen, 20 Min. Vorbereitung, 1A (Uhr mit 3–4-Min.-Ziel), 1B, Teil 2 (6 Min.), danach hakt der Partner 5 Punkte ab
+und schreibt ein Lob + einen Verbesserungspunkt. Wird ohne Wertung gespeichert (verfälscht die Prognose nicht).
+Ohne Partner führt ein Knopf stattdessen zu „Heute sprechen“.
