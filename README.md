@@ -147,3 +147,10 @@ Ab dem 6.12. ersetzt ein fester Tagesplan die restlichen Lernpfad-Tage (`ENDSPUR
 Thema wählen, 20 Min. Vorbereitung, 1A (Uhr mit 3–4-Min.-Ziel), 1B, Teil 2 (6 Min.), danach hakt der Partner 5 Punkte ab
 und schreibt ein Lob + einen Verbesserungspunkt. Wird ohne Wertung gespeichert (verfälscht die Prognose nicht).
 Ohne Partner führt ein Knopf stattdessen zu „Heute sprechen“.
+
+**Überarbeitung nach Gutachten (v0.9.1, 6.12. abends):** Generalprobe auf Mo (Lesen/SB/Hören, `pauseVor: "sa"`) und Di (Schreiben)
+verteilt · Schreiben im Prüfungsmodus mit Phasen-Hinweisen und „Plan ~X Wörter“ in der Kopfzeile, Schreibzeit wird mit dem Entwurf
+gespeichert (Uhr startet beim Fortsetzen nicht neu), Zeitende als Dialog, Entwurf erst nach erfolgreicher KI-Bewertung gelöscht,
+„Erneut versuchen“ bei KI-Fehlern, „KI-Bewertung nachholen“ in „Meine Texte“ · Gerüst für 350 Wörter · „Baustellen“ aus dem letzten
+Text · Hören im Prüfungsmodus immer 1,0× · frische Aufgaben (aus Generalprobe 2/3) für Lesen 1/Hören 3 · Partner-Probe mit Spickzettel,
+Notfall-Sätzen und Rollentausch in 1B.

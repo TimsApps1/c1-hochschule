@@ -41,7 +41,7 @@ function audioBar({ segments, exam, onEnd, onSegment, file }) {
     onEnd: () => { prog.firstChild.style.width = "100%"; status.textContent = "Ende"; playBtn.textContent = exam ? "✓ gehört" : "↻ Nochmal"; playBtn.disabled = !!exam; onEnd && onEnd(plays); },
     onState: (s) => { status.textContent = { playing: "läuft …", paused: "Pause", idle: file ? "🎙️ Sprecheraufnahme bereit" : "bereit", ended: "Ende", loading: "lädt …", error: "⚠️ Audio nicht ladbar" }[s]; playBtn.textContent = s === "playing" ? (exam ? "🔊 läuft" : "⏸ Pause") : s === "loading" ? "⏳ lädt …" : "▶︎ Abspielen"; },
   };
-  const player = file ? new FilePlayer(file, { rate: store.settings.ttsRate || 1, ...handlers }) : new ScriptPlayer(segments, handlers);
+  const player = file ? new FilePlayer(file, { rate: exam ? 1 : store.settings.ttsRate || 1, ...handlers }) : new ScriptPlayer(segments, handlers);
   // erst nach dem Aufbau der Knöpfe vorladen (onState greift auf playBtn zu)
   if (file) setTimeout(() => player.prepare().catch(() => toast("Audio konnte nicht geladen werden – bitte Internet prüfen.")), 0);
   const playBtn = h("button.btn.primary", { onclick: () => {
@@ -101,7 +101,7 @@ export function hoerenExam(el, item, opts = {}) {
     let clockTimer = null;
     if (exam) {
       bar.el.classList.add("locked");
-      phase.textContent = `Lesezeit: ${LESEZEIT[teil] / 60} Minute(n). Danach startet der Hörtext automatisch – nur einmal.`;
+      phase.textContent = `Lesezeit: ${LESEZEIT[teil] / 60} Minute(n). Danach tippst du auf ▶︎ – der Hörtext läuft nur einmal.`;
       const skip = h("button.btn.small", { onclick: () => clockTimer.onEnd() }, "Lesezeit überspringen");
       phase.append(" ", skip);
       clockTimer = new Timer({ seconds: LESEZEIT[teil], mode: "down", onTick: (v) => (timerEl.textContent = "📖 " + fmtTime(v)), onEnd: () => {

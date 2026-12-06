@@ -1,7 +1,7 @@
 // Schriftlicher Ausdruck: Erörterung/Stellungnahme (≥ 350 Wörter, 70 Min.), 1 von 2 Themen.
 // KI-Bewertung nach den 4 telc-Kriterien (A/B/C/D = 12/8/4/0), markierte Fehler, verbesserte Version.
 // Ohne KI: Musterlösung + Checkliste mit ehrlicher Selbsteinschätzung.
-import { h, clear, md, esc, Timer, fmtTime, confirmBox, toast } from "./ui.js";
+import { h, clear, md, esc, Timer, fmtTime, confirmBox, toast, modal } from "./ui.js";
 import { thinking, mascot } from "./mascot.js";
 import { load } from "./content.js";
 import { store } from "./store.js";
@@ -25,6 +25,34 @@ const BAUKASTEN_FUNKTIONEN = [
   ["beispiel_geben", "Beispiel"], ["vergleichen", "Vergleich"], ["bewerten", "Bewerten"], ["strukturieren", "Überleitung"],
   ["zusammenfassen", "Zusammenfassen"], ["schluss", "Schluss"],
 ];
+
+// Zeitplan im Prüfungsmodus (10 Min. planen · 50 Min. schreiben · 10 Min. korrigieren) – Hauptproblem der Lernerin war,
+// in 70 Minuten nicht auf 350 Wörter zu kommen. Deshalb: Phasen-Hinweis + „Plan: jetzt ~X Wörter“ dauerhaft in der Kopfzeile.
+const PHASEN = [
+  [0, "① Planen: Gliederung + Stichworte (bis Min. 10)"],
+  [10, "② Einleitung + beide Zitate in eigenen Worten"],
+  [25, "③ Argument 1 mit Beispiel, dann Argument 2"],
+  [45, "④ Gegenargument – dann zum Schluss"],
+  [55, "⑤ JETZT den Schluss schreiben!"],
+  [60, "⑥ Korrektur: Verben, Endungen, Großschreibung"],
+];
+const phaseAt = (min) => PHASEN.filter(([m]) => min >= m).length - 1;
+const zielWoerter = (min) => (min <= 10 ? 0 : Math.min(360, Math.round(((min - 10) / 50) * 360)));
+
+/** Gerüst für 350 Wörter: feste Bausteine, die man auswendig kann (≈ 100 Wörter sind damit schon geschrieben). */
+export const SCHREIB_GERUEST = [
+  ["Einleitung", 50, "Thema nennen + warum es wichtig ist + ankündigen", ["In den letzten Jahren wird immer häufiger darüber diskutiert, ob …", "Dieses Thema betrifft viele Menschen, denn …", "Im Folgenden möchte ich mich mit zwei Aussagen dazu auseinandersetzen und meine eigene Meinung darlegen."]],
+  ["Beide Zitate", 60, "Jedes Zitat in eigenen Worten wiedergeben", ["[Person 1] vertritt die Auffassung, dass …", "Im Gegensatz dazu ist [Person 2] der Meinung, dass …"]],
+  ["Argument 1 + Beispiel", 70, "Deine Position, Grund, konkretes Beispiel (Schule, Beruf, Herkunftsland)", ["Meiner Ansicht nach spricht vor allem für …, dass …", "Ein gutes Beispiel dafür ist …", "Ich habe selbst erlebt, dass …"]],
+  ["Argument 2", 70, "Zweiter Grund mit Beispiel", ["Hinzu kommt, dass …", "Darüber hinaus sollte man bedenken, dass …"]],
+  ["Gegenargument", 60, "Gegenseite nennen und entkräften", ["Zwar wird häufig eingewendet, dass …, doch …", "Dem lässt sich entgegenhalten, dass …"]],
+  ["Schluss", 40, "Meinung zusammenfassen + Ausblick", ["Zusammenfassend lässt sich sagen, dass …", "Meiner Meinung nach überwiegen daher …", "Es bleibt zu hoffen, dass …"]],
+];
+export function geruestKarte(open = false) {
+  return h("details.tips", { open }, h("summary", "🧱 Gerüst für 350 Wörter (Wortziele je Absatz)"),
+    SCHREIB_GERUEST.map(([titel, w, was, saetze]) => h("div.geruest-teil", h("strong", `${titel} · ~${w} Wörter`), h("div.small.muted", was), h("ul.small", saetze.map((x) => h("li", x))))),
+    h("p.small.muted", "Zusammen ≈ 350 Wörter. Die Satzanfänge kannst du auswendig lernen – dann schreibst du in der Prüfung schneller."));
+}
 
 export function wordCount(t) {
   return (String(t).trim().match(/\S+/g) || []).length;
@@ -80,19 +108,43 @@ export function schreibenTask(el, tasks, opts = {}) {
       const draftKey = "draft." + task.id;
       const ta = h("textarea.writing", { placeholder: "Schreibe hier deinen Text … (Absätze mit Leerzeile)", spellcheck: false, autocorrect: "off", autocapitalize: "sentences" });
       ta.value = (await db.kvGet(draftKey, "")) || "";
+      const timeKey = "draftTime." + task.id;
+      const exam = mode === "pruefung";
       const wc = h("span.wc");
       const timerEl = h("span.timer");
+      const wcHead = h("span.wc.small");
+      const phaseEl = h("div.small.pace-hint", exam ? PHASEN[0][1] : "Übungsmodus");
+      let lastPhase = 0, lastSave = 0;
+      const pace = (elapsed) => {
+        if (!exam) return;
+        const min = elapsed / 60, n = wordCount(ta.value), ziel = zielWoerter(min);
+        wcHead.textContent = ziel ? ` · ${n} W. (Plan ~${ziel})` : ` · ${n} W.`;
+        wcHead.classList.toggle("ok", !ziel || n >= ziel - 30);
+        const p = phaseAt(min);
+        if (p !== lastPhase) { lastPhase = p; phaseEl.textContent = PHASEN[p][1]; toast(PHASEN[p][1]); navigator.vibrate?.(200); }
+        phaseEl.classList.toggle("urgent", p === 4);
+        if (Date.now() - lastSave > 10000) { lastSave = Date.now(); db.kvSet(timeKey, Math.round(elapsed)); }
+      };
       const updateWc = () => {
         const n = wordCount(ta.value);
         wc.textContent = `${n} Wörter`;
         wc.classList.toggle("ok", n >= 350);
+        if (timer) pace(timer.elapsed);
       };
+      let timer = null;
       let saveT = null;
       ta.addEventListener("input", () => { updateWc(); clearTimeout(saveT); saveT = setTimeout(() => db.kvSet(draftKey, ta.value), 600); });
       updateWc();
-      const timer = mode === "pruefung"
-        ? new Timer({ seconds: (opts.minutes || 70) * 60, mode: "down", onTick: (v) => { timerEl.textContent = "⏱ " + fmtTime(v); timerEl.classList.toggle("warn", v < 600); }, onEnd: () => { toast("Zeit ist um – bitte abgeben."); ta.readOnly = true; } })
+      timer = exam
+        ? new Timer({ seconds: (opts.minutes || 70) * 60, mode: "down", onTick: (v, t) => { timerEl.textContent = "⏱ " + fmtTime(v); timerEl.classList.toggle("warn", v < 600); pace(t.elapsed); }, onEnd: async () => {
+          ta.readOnly = true; ta.blur(); db.kvSet(timeKey, (opts.minutes || 70) * 60);
+          navigator.vibrate?.([200, 100, 200]);
+          await modal("⏰ Die 70 Minuten sind um", `In der Prüfung wird jetzt eingesammelt. Dein Text hat **${wordCount(ta.value)} Wörter** – gib ihn jetzt ab.`, [{ label: "Abgeben", primary: true, value: true }]);
+          submit(true);
+        } })
         : new Timer({ mode: "up", onTick: (v) => (timerEl.textContent = "⏱ " + fmtTime(v)) });
+      // bereits geschriebene Zeit übernehmen (Pause, App geschlossen) – die Uhr beginnt nicht wieder bei 70:00
+      if (exam) { const done = Number(await db.kvGet(timeKey, 0)) || 0; if (done > 0 && ta.value.trim()) { timer.elapsed = done; toast(`Weiter mit deinem Entwurf – noch ${fmtTime(Math.max(0, (opts.minutes || 70) * 60 - done))} Min.`); } }
       timer.start();
       const insert = (txt) => {
         const s = ta.selectionStart ?? ta.value.length;
@@ -103,8 +155,8 @@ export function schreibenTask(el, tasks, opts = {}) {
         ta.selectionStart = ta.selectionEnd = s + sep.length + txt.length + 1;
         ta.dispatchEvent(new Event("input"));
       };
-      const close = h("button.icon-btn", { onclick: async () => { if (await confirmBox("Pause?", "Dein Entwurf bleibt gespeichert.", "Verlassen", "Weiterschreiben")) { timer.stop(); resolve({ aborted: true }); } } }, "✕");
-      el.append(h("div.ex-head", close, h("div", h("strong", "Schreiben"), h("div.muted.small", mode === "pruefung" ? "Prüfungsmodus · 70 Minuten" : "Übungsmodus")), timerEl),
+      const close = h("button.icon-btn", { onclick: async () => { if (await confirmBox("Pause?", exam ? "Dein Entwurf und die schon verbrauchte Zeit bleiben gespeichert." : "Dein Entwurf bleibt gespeichert.", "Verlassen", "Weiterschreiben")) { timer.stop(); if (exam) await db.kvSet(timeKey, Math.round(timer.elapsed)); resolve({ aborted: true }); } } }, "✕");
+      el.append(h("div.ex-head", close, h("div", h("strong", "Schreiben", wcHead), phaseEl), timerEl),
         h("details.task-details" + (mode === "pruefung" ? "" : ""), { open: true }, h("summary", "Aufgabe"), taskBox(task)));
       if (mode !== "pruefung") {
         el.append(h("details.tips", h("summary", "💡 Ideen & Gliederung"),
@@ -113,18 +165,23 @@ export function schreibenTask(el, tasks, opts = {}) {
           h("p.small.muted", "Zeitplan Prüfung: 10 Min. planen · 50 Min. schreiben · 10 Min. Korrektur lesen.")));
         el.append(await baukasten(insert));
       }
+      // Gerüst auch im Prüfungsmodus der Übung – nur nicht in der Generalprobe
+      if (!opts.generalprobe) el.append(geruestKarte(false));
       el.append(ta, h("div.ex-foot", wc, h("button.btn.primary", { onclick: () => submit() }, "Abgeben")));
 
-      async function submit() {
+      async function submit(zeitUm = false) {
+        if (exam && ta.readOnly) zeitUm = true; // Zeit ist um – nicht mehr nach „Weiterschreiben“ fragen
         const text = ta.value.trim();
         const n = wordCount(text);
-        if (n < 30) return toast("Bitte erst einen Text schreiben.");
-        if (n < 350 && !(await confirmBox("Abgeben?", `Dein Text hat ${n} Wörter. In der Prüfung sind mindestens 350 verlangt.`, "Trotzdem abgeben", "Weiterschreiben"))) return;
+        if (n < 30 && !zeitUm) return toast("Bitte erst einen Text schreiben.");
+        if (n < 30) { timer.stop(); await db.kvDel(timeKey); return resolve({ aborted: true }); }
+        if (n < 350 && !zeitUm && !(await confirmBox("Abgeben?", `Dein Text hat ${n} Wörter. In der Prüfung sind mindestens 350 verlangt.`, "Trotzdem abgeben", "Weiterschreiben"))) return;
         timer.stop();
         const sec = Math.round(timer.elapsed);
         const rec = await store.saveText({ typ: "schreiben", aufgabeId: task.id, text, woerter: n, sec, mode });
-        await db.kvDel(draftKey);
+        // Entwurf erst nach der Bewertung löschen – geht dabei etwas schief, ist der Text nicht verloren
         const res = await evaluate(el, task, rec);
+        await db.kvDel(draftKey); await db.kvDel(timeKey);
         resolve(res);
       }
     }
@@ -143,9 +200,14 @@ ${learnerContext()} Schreibe ALLE Rückmeldungen auf Deutsch, einfach und klar (
 Fehlerliste: die wichtigsten 8–20 Fehler; "zitat" muss EXAKT (zeichengenau) im Text vorkommen und kurz sein (2–8 Wörter); "korrektur" ist die korrigierte Stelle; "kategorie" aus der Liste; "erklaerung" ein kurzer Satz.
 "verbesserte_version": der vollständige Text auf sicherem C1-Niveau überarbeitet, Inhalt und Aufbau der Lernerin beibehalten.`;
 
-async function evaluate(el, task, rec) {
+export async function evaluate(el, task, rec) {
+  let lock = null;
+  try { lock = await navigator.wakeLock?.request("screen"); } catch { /* egal */ }
+  try { return await evaluateInner(el, task, rec); } finally { try { lock?.release(); } catch { /* egal */ } }
+}
+async function evaluateInner(el, task, rec) {
   clear(el);
-  el.append(thinking(h("p", "Dein Text wird bewertet …"), h("p.muted.small", "Das dauert meist 30–90 Sekunden.")));
+  el.append(thinking(h("p", "Dein Text wird bewertet …"), h("p.muted.small", "Das dauert meist 30–90 Sekunden. Bitte die App offen lassen und den Bildschirm nicht sperren.")));
   let fb = null, err = null;
   const av = await ai.available();
   if (av.ok) {
@@ -178,6 +240,15 @@ async function evaluate(el, task, rec) {
     const xp = 40;
     await store.addAttempt({ modul: "schreiben", teil: "sa", itemId: task.id, score: fb.punkte, max: 48, sec: rec.sec, xp, meta: { mode: rec.mode, ki: true, textId: rec.id } });
     return showFeedback(el, task, rec, fb, xp);
+  }
+  // Fehlgeschlagen, obwohl KI eingerichtet ist → zuerst erneut versuchen lassen (dein Text ist gespeichert)
+  if (av.ok) {
+    clear(el);
+    const again = await new Promise((r) => el.append(h("div.result", mascot("think", 110), h("h2", "Die Bewertung hat nicht geklappt"),
+      h("p", err || "Die KI hat nicht geantwortet."), h("p.small.muted", "Dein Text ist gespeichert. Prüfe das Internet und versuche es noch einmal."),
+      h("button.btn.primary.wide", { onclick: () => r(true) }, "🔄 Erneut versuchen"),
+      h("button.btn.ghost.wide", { onclick: () => r(false) }, "Selbst bewerten"))));
+    if (again) return evaluateInner(el, task, rec);
   }
   // Ohne KI: Musterlösung + Checkliste
   return selfAssess(el, task, rec, err);

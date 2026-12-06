@@ -10,7 +10,7 @@ import { srsRound } from "./vocab.js";
 import { sbExam, drillRound, grammarCard } from "./sb.js";
 import { lesenExam } from "./lesen.js";
 import { hoerenExam } from "./hoeren.js";
-import { schreibenTask, miniSchreiben, pickMini, MINI_TYPEN } from "./schreiben.js";
+import { schreibenTask, miniSchreiben, pickMini, MINI_TYPEN, geruestKarte } from "./schreiben.js";
 import { praesentation, diskussion } from "./sprechen.js";
 import { heuteSprechen } from "./sprechtraining.js";
 import { partnerProbe } from "./partnerprobe.js";
@@ -45,37 +45,41 @@ export function calendarDay(days) {
 
 // ---------- Endspurt (nach Tag 20 bis zur Prüfung) ----------
 /** Erzeugt für heute eine adaptive Tagessession: Schwachstellen + Schreiben + Fehler; kurz vor der Prüfung leichter. */
-// Fester Endspurt-Plan für die letzten 6 Tage (Lernstand 6.12.: Tag 11/20, noch keine Generalprobe,
+// Fester Endspurt-Plan für die letzten Tage (Lernstand 6.12.: Tag 11/20, noch keine Generalprobe,
 // Schreiben zu kurz, Sprechen noch nie am Stück). Ab ENDSPURT_AB ersetzt er die restlichen Lernpfad-Tage.
+// Überarbeitet nach Gutachten (6.12. abends): Generalprobe auf Mo (Lesen/SB/Hören) + Di (Schreiben) verteilt,
+// Partner-Probe auch an Nachholtagen, „Baustellen“ aus dem letzten Text statt alter Fehler, frische Aufgaben.
 export const ENDSPURT_AB = "2026-12-06";
 const W = (typ, extra = {}) => ({ typ, ...extra });
+const GP = W("generalprobe", { nr: 1, teil: "schriftlich" });
 const ENDSPURT_PLAN = {
-  "2026-12-06": { titel: "Endspurt: Ein ganzer Text in 70 Minuten", ohneHeuteSprechen: true,
-    schritte: [W("strategie", { teil: "schreiben" }), W("schreiben", { modus: "pruefung" })],
-    hinweis: "Heute zählt nur eins: ein vollständiger Text mit mindestens 350 Wörtern. Plane so: 10 Min. Gliederung → 50 Min. schreiben → 10 Min. Schluss & Korrektur. Lieber einfache Sätze als ein halber Text!" },
-  "2026-12-07": { titel: "Endspurt: Generalprobe schriftlich", ohneHeuteSprechen: true,
-    schritte: [W("generalprobe", { nr: 1, teil: "schriftlich" })],
-    hinweis: "Lesen + Sprachbausteine, Pause, Hören, Schreiben – mit Originalzeiten (ca. 4 Std.). Nach jedem Teil kannst du pausieren. Danach weißt du, wo du wirklich stehst." },
-  "2026-12-08": { titel: "Endspurt: Schreiben & mündliche Probe", ohneHeuteSprechen: true,
-    schritte: [W("fehler"), W("schreiben", { modus: "pruefung" }), W("partnerprobe")],
-    hinweis: "Erst die Fehler aus der Generalprobe, dann noch ein ganzer Text (Ziel: 350 Wörter in 70 Min.). Abends die mündliche Prüfung einmal komplett mit deinem Partner." },
-  "2026-12-09": { titel: "Endspurt: Lesen 1, Hören 1 & mündliche Probe", ohneHeuteSprechen: true,
-    schritte: [W("strategie", { teil: "lv1" }), W("lesen", { teil: "lv1", modus: "pruefung" }), W("hoeren", { teil: "hv1", modus: "pruefung" }), W("schreiben_mini", { art: "gegenargument" }), W("partnerprobe")],
-    hinweis: "Lesen 1 und Hören 1 sind deine schwächsten Teile – heute gezielt. Danach die zweite mündliche Probe mit deinem Partner." },
+  "2026-12-06": { titel: "Endspurt: Schreib-Gerüst kennenlernen (20 Min.)", ohneHeuteSprechen: true, leicht: true, ohneAufwaermen: true,
+    schritte: [W("strategie", { teil: "schreiben" }), W("schreibgeruest"), W("schreiben_mini", { art: "einleitung" })],
+    hinweis: "Heute nur kurz: Sieh dir das Gerüst für 350 Wörter an und schreib eine Einleitung. Morgen ist Generalprobe – also nicht zu spät ins Bett!" },
+  "2026-12-07": { titel: "Generalprobe Teil 1: Lesen, Sprachbausteine, Hören", ohneHeuteSprechen: true,
+    schritte: [W("generalprobe", { nr: 1, teil: "schriftlich", pauseVor: "sa" })],
+    hinweis: "Mit Originalzeiten (ca. 2,5 Std.): Lesen + Sprachbausteine (90 Min.), Pause, Hören. Das Schreiben der Generalprobe machst du morgen ausgeruht. Tipp: die ganze Generalprobe auf demselben Gerät machen." },
+  "2026-12-08": { titel: "Endspurt: Ganzer Text & mündliche Probe", ohneHeuteSprechen: true,
+    schritte: [W("baustellen"), W("schreiben", { modus: "pruefung" }), W("partnerprobe")],
+    hinweis: "Erst deine Baustellen aus der Generalprobe ansehen, dann ein ganzer Text (350 Wörter in 70 Min.). Abends die mündliche Prüfung einmal komplett mit deinem Partner." },
+  "2026-12-09": { titel: "Endspurt: Lesen 1, Hören 3 & mündliche Probe", ohneHeuteSprechen: true,
+    schritte: [W("strategie", { teil: "lv1" }), W("lesen", { teil: "lv1", modus: "pruefung", frisch: true }), W("hoeren", { teil: "hv3", modus: "pruefung", frisch: true }), W("schreiben_mini", { art: "gegenargument" }), W("partnerprobe")],
+    hinweis: "Lesen 1 ist dein schwächster Leseteil, Hören 3 bringt die meisten Hörpunkte (20) – heute mit neuen Aufgaben. Danach die zweite mündliche Probe mit deinem Partner." },
   "2026-12-10": { titel: "Endspurt: Letzter Text & letzte Probe", ohneHeuteSprechen: true,
-    schritte: [W("schreiben_mini", { art: "schluss" }), W("schreiben", { modus: "pruefung" }), W("partnerprobe")],
+    schritte: [W("baustellen"), W("schreiben", { modus: "pruefung" }), W("partnerprobe")],
     hinweis: "Der letzte ganze Text vor der Prüfung – und die dritte mündliche Probe mit einem neuen Thema. Danach wird nur noch wiederholt." },
   "2026-12-11": { titel: "Endspurt: leicht wiederholen", ohneHeuteSprechen: true, leicht: true,
-    schritte: [W("strategie", { teil: "ueberblick" }), W("strategie", { teil: "sprechen_1a" }), W("checkliste")],
-    hinweis: "Nichts Neues mehr. Redemittel auffrischen, Ablauf ansehen, Tasche packen – und früh schlafen. Du bist vorbereitet! 💛" },
+    schritte: [W("strategie", { teil: "ueberblick" }), W("strategie", { teil: "zeitmanagement" }), W("schreibgeruest"), W("strategie", { teil: "sprechen_2" }), W("checkliste")],
+    hinweis: "Nichts Neues mehr. Ablauf und Zeitplan ansehen, das Schreib-Gerüst noch einmal lesen, Tasche packen – und früh schlafen. Du bist vorbereitet! 💛" },
   "2026-12-12": { titel: "Prüfungstag – viel Erfolg!", ohneHeuteSprechen: true, leicht: true, ohneAufwaermen: true,
     schritte: [W("checkliste")],
-    hinweis: "Heute nichts mehr lernen. Gut frühstücken, Ausweis mitnehmen, tief durchatmen. Du schaffst das! 🍀" },
+    hinweis: "Heute nichts mehr lernen. Gut frühstücken, Ausweis mitnehmen, tief durchatmen. Keine Lücke leer lassen – raten kostet nichts. Du schaffst das! 🍀" },
 };
 /** Ist heute ein Tag des festen Endspurt-Plans? */
 export function endspurtPlanAktiv(today = dayKey()) {
   return !!ENDSPURT_PLAN[today];
 }
+/** Tag, an dem die schriftliche Generalprobe 1 komplett (inkl. Schreiben) ausgewertet wurde – sonst null. */
 function schriftlicheProbeTag() {
   const a = store.attempts.find((x) => x.modul === "pruefung" && (x.itemId === "mock1-schriftlich" || x.itemId === "mock1"));
   return a ? a.day : null;
@@ -83,10 +87,11 @@ function schriftlicheProbeTag() {
 
 export function endspurtDay(daysLeft) {
   const today = dayKey();
-  // Generalprobe am 7.12. verpasst/nicht fertig → am 8.12. nachholen (statt Schreiben + Probe)
-  if (today === "2026-12-08" && [null, today].includes(schriftlicheProbeTag())) {
-    return { tag: "E-" + today + "-gp", datum: today, woche: 4, endspurt: true, ohneHeuteSprechen: true, titel: "Endspurt: Generalprobe schriftlich (nachholen)",
-      schritte: [W("generalprobe", { nr: 1, teil: "schriftlich" })], hinweis: "Die Generalprobe ist heute das Wichtigste. Was du gestern schon gemacht hast, bleibt gespeichert – es geht dort weiter." };
+  // Generalprobe noch nicht fertig (oder heute fertig geworden) → am 8./9.12. zuerst fertig machen, die Partner-Probe bleibt
+  if (["2026-12-08", "2026-12-09"].includes(today) && [null, today].includes(schriftlicheProbeTag())) {
+    return { tag: "E-" + today + "-gp", datum: today, woche: 4, endspurt: true, ohneHeuteSprechen: true, titel: "Generalprobe fertig machen & mündliche Probe",
+      schritte: [W("baustellen"), GP, W("partnerprobe")],
+      hinweis: "Was du von der Generalprobe schon gemacht hast, bleibt gespeichert – es geht beim nächsten offenen Teil weiter (meist: Schreiben, 70 Min.). Abends die mündliche Probe mit deinem Partner." };
   }
   if (ENDSPURT_PLAN[today]) return { tag: "E-" + today, datum: today, woche: 4, endspurt: true, ...ENDSPURT_PLAN[today] };
   const d = new Date();
@@ -146,7 +151,9 @@ export function stepLabel(s) {
     case "schreiben": return "✍️ Schreiben" + (s.modus === "pruefung" ? " (70 Min.)" : "");
     case "sprechen": return "🎤 " + T[s.teil];
     case "sprechtraining": return "🎤 Heute sprechen (ca. 20 Min.)";
-    case "partnerprobe": return "👫 Mündliche Probe mit Partner (ca. 45 Min.)";
+    case "partnerprobe": return "👫 Mündliche Probe mit Partner (ca. 50 Min.)";
+    case "baustellen": return "🎯 Deine Baustellen aus dem letzten Text";
+    case "schreibgeruest": return "🧱 Gerüst für 350 Wörter";
     case "teiltest": return s.bereich === "hoeren" ? "🎧 Teiltest Hören (40 Min.)" : "📖 Teiltest Lesen + SB (90 Min.)";
     case "generalprobe": return "🎓 Generalprobe " + s.nr + (s.teil ? ` (${s.teil})` : "");
     case "auto": return "🎯 Schwachstelle trainieren";
@@ -203,12 +210,14 @@ export async function runStep(el, step, ctx = {}) {
       return sbExam(el, set, { mode: step.modus, minutes: 25 });
     }
     case "lesen": {
-      const item = pickItem((await load("lesen")).filter((x) => x.teil === step.teil), { woche });
+      const all = (await load("lesen")).filter((x) => x.teil === step.teil);
+      const item = (step.frisch && frischItem(all)) || pickItem(all, { woche });
       if (!item) return empty(el);
       return lesenExam(el, item, { mode: step.modus });
     }
     case "hoeren": {
-      const item = pickItem((await load("hoeren")).filter((x) => x.teil === step.teil), { woche });
+      const all = (await load("hoeren")).filter((x) => x.teil === step.teil);
+      const item = (step.frisch && frischItem(all)) || pickItem(all, { woche });
       if (!item) return empty(el);
       return hoerenExam(el, item, { mode: step.modus });
     }
@@ -238,15 +247,17 @@ export async function runStep(el, step, ctx = {}) {
     case "sprechtraining": return heuteSprechen(el);
     case "partnerprobe": {
       const sp = await load("sprechen");
-      const blatt = pickItem(sp.praesentation, { woche }), disk = pickItem(sp.diskussion, { woche });
+      const schonDisk = store.attempts.filter((a) => a.meta?.partner).map((a) => a.meta.disk);
+      const blatt = pickItem(sp.praesentation, { woche }), disk = pickItem(sp.diskussion, { woche, exclude: schonDisk });
       if (!blatt || !disk) return empty(el);
-      const r = await partnerProbe(el, { blatt, disk });
+      const tr = await load("sprechtraining");
+      const r = await partnerProbe(el, { blatt, disk, geruest: tr?.geruest || {}, schablonen: tr?.schablonen || {} });
       return r.fallback ? heuteSprechen(el) : r;
     }
     case "teiltest": return teiltest(el, step.bereich, woche);
     case "generalprobe": {
       const { generalprobe } = await import("./pruefung.js");
-      return generalprobe(el, step.nr, step.teil);
+      return generalprobe(el, step.nr, step.teil, { pauseVor: step.pauseVor });
     }
     case "fehler": {
       const r = await errorReview(el, { n: 12 });
@@ -255,6 +266,15 @@ export async function runStep(el, step, ctx = {}) {
     case "wortschatz": case "warmup": return srsRound(el, "wort", { n: step.typ === "warmup" ? 8 : 12, title: "Aufwärmen" });
     case "redewendungen": case "warmup_rw": return srsRound(el, "rw", { n: step.typ === "warmup_rw" ? 5 : 10 });
     case "checkliste": return checkliste(el);
+    case "baustellen": return baustellen(el);
+    case "schreibgeruest": {
+      clear(el);
+      return new Promise((res) => el.append(h("div.ex-head", h("span"), h("strong", "Gerüst für 350 Wörter"), h("span")),
+        h("p", "So kommst du in 70 Minuten sicher auf 350 Wörter: sechs Absätze mit festen Wortzielen. Lerne die Satzanfänge auswendig – sie sind ein Drittel deines Textes."),
+        geruestKarte(true),
+        h("p.callout", "⏱ 10 Min. planen · 50 Min. schreiben · 10 Min. korrigieren. Ab Minute 55 auf jeden Fall den Schluss schreiben."),
+        h("button.btn.primary.wide", { onclick: () => res({ xp: 5 }) }, "Verstanden")));
+    }
     case "schreiben_mini": {
       const item = await pickMini(step.art);
       return item ? miniSchreiben(el, item) : empty(el);
@@ -262,6 +282,25 @@ export async function runStep(el, step, ctx = {}) {
     case "aufgaben": { const r = await aufgabenRound(el, { n: step.n || 3 }); return r.empty ? { xp: 0, skipped: true } : r; }
   }
   return { xp: 0 };
+}
+
+/** Noch nie bearbeitete Aufgabe aus den Generalproben 2/3 (die finden nicht mehr statt) – „frisch“ wie in der Prüfung. */
+function frischItem(list) {
+  return list.find((x) => [2, 3].includes(x.pruefung) && !lastDone(x.id)) || null;
+}
+
+/** Die 3 Baustellen aus dem letzten KI-bewerteten Text – vor dem nächsten Schreiben. */
+function baustellen(el) {
+  const t = [...store.texts.values()].filter((x) => x.typ === "schreiben" && x.feedback?.quelle === "ki").sort((a, b) => (b.t || 0) - (a.t || 0))[0];
+  if (!t) return { xp: 0, skipped: true };
+  const fb = t.feedback;
+  clear(el);
+  return new Promise((res) => el.append(h("div.ex-head", h("span"), h("strong", "Deine Baustellen"), h("span")),
+    h("p.muted", `Dein letzter Text (${new Date(t.t).toLocaleDateString("de-DE")}): ${t.woerter} Wörter · ${fb.punkte ?? "?"} / 48 Punkte`),
+    t.woerter < 350 ? h("p.callout", h("strong", "Wichtigste Baustelle: Länge. "), `Du hattest ${t.woerter} Wörter – heute ist das Ziel 350. Achte oben in der Kopfzeile auf „Plan ~… W.“ und schreib ab Minute 55 den Schluss.`) : null,
+    (fb.staerken || []).length ? h("div.card", h("strong", "👍 Das kannst du schon"), h("ul.small", fb.staerken.slice(0, 2).map((x) => h("li", x)))) : null,
+    h("div.card", h("strong", "🎯 Darauf achtest du heute"), h("ol", (fb.verbesserungen || []).slice(0, 3).map((x) => h("li", x)))),
+    h("button.btn.primary.wide", { onclick: () => res({ xp: 5 }) }, "Verstanden – los geht's")));
 }
 
 function empty(el) {

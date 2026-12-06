@@ -17,7 +17,7 @@ import { srsRound, browseList, satzWerkstatt, matchRound } from "./vocab.js";
 import { sbExam, drillRound, grammarCard } from "./sb.js";
 import { lesenExam } from "./lesen.js";
 import { hoerenExam } from "./hoeren.js";
-import { schreibenTask, showFeedback, miniSchreiben, pickMini, MINI_TYPEN } from "./schreiben.js";
+import { schreibenTask, showFeedback, evaluate, miniSchreiben, pickMini, MINI_TYPEN } from "./schreiben.js";
 import { praesentation, diskussion } from "./sprechen.js";
 import { errorReview, errorOverview } from "./fehler.js";
 import { generalprobe } from "./pruefung.js";
@@ -249,7 +249,7 @@ async function viewList(kind) {
       for (const t of texts) main.append(h("button.list-item", { onclick: async () => {
         const task = (await load("schreiben")).find((x) => x.id === t.aufgabeId);
         if (t.feedback?.quelle === "ki") exercise(() => showFeedback(main, task, t, t.feedback, 0));
-        else toast("Für diesen Text gibt es nur eine Selbsteinschätzung.");
+        else if (task && await confirmBox("KI-Bewertung nachholen?", "Für diesen Text gibt es noch keine KI-Bewertung. Jetzt bewerten lassen (ca. 1 Minute)?", "Bewerten", "Abbrechen")) exercise(() => evaluate(main, task, t));
       } }, h("div", h("strong", new Date(t.t).toLocaleDateString("de-DE")), h("div.small.muted", `${t.woerter} Wörter`)), h("span.chip.soft", t.feedback ? `${t.feedback.punkte}/48` : "–")));
     }
   } else if (kind === "sprechen") {

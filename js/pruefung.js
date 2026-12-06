@@ -27,7 +27,7 @@ async function plan(nr) {
     { id: "hv1", name: "Hören Teil 1", block: "schriftlich", max: 8, run: (el) => run(hoerenExam, el, H.find((x) => x.teil === "hv1")) },
     { id: "hv2", name: "Hören Teil 2", block: "schriftlich", max: 20, run: (el) => run(hoerenExam, el, H.find((x) => x.teil === "hv2")) },
     { id: "hv3", name: "Hören Teil 3", block: "schriftlich", max: 20, run: (el) => run(hoerenExam, el, H.find((x) => x.teil === "hv3")) },
-    { id: "sa", name: "Schriftlicher Ausdruck (70 Min.)", block: "schriftlich", max: 48, run: (el) => { const t = reserved(schreiben, nr); return t.length ? schreibenTask(el, t, { mode: "pruefung", minutes: 70 }) : missing(el); } },
+    { id: "sa", name: "Schriftlicher Ausdruck (70 Min.)", block: "schriftlich", max: 48, run: (el) => { const t = reserved(schreiben, nr); return t.length ? schreibenTask(el, t, { mode: "pruefung", minutes: 70, generalprobe: true }) : missing(el); } },
     { id: "mp1", name: "Mündlich: Vorbereitung + Präsentation 1A/1B", block: "muendlich", max: 0, run: (el) => { const b = reserved(sprechen.praesentation, nr)[0]; return b ? praesentation(el, b) : missing(el); } },
     { id: "mp2", name: "Mündlich: Diskussion Teil 2", block: "muendlich", max: 0, run: (el) => { const d = reserved(sprechen.diskussion, nr)[0]; return d ? diskussion(el, d, { turns: 6 }) : missing(el); } },
   ];
@@ -48,13 +48,24 @@ function pause(el) {
 /**
  * @param {number} nr 1–3
  * @param {"schriftlich"|"muendlich"|undefined} teil
+ * @param {{pauseVor?: string}} opts pauseVor: vor diesem Teil (z. B. "sa") für heute aufhören – mit Wahl „gleich weiter“
  */
-export async function generalprobe(el, nr, teil) {
+export async function generalprobe(el, nr, teil, opts = {}) {
+  let weiterHeute = false;
   const key = "mock." + nr;
   const state = (await db.kvGet(key)) || { results: {}, started: Date.now() };
   const parts = (await plan(nr)).filter((p) => !teil || p.block === teil);
   while (true) {
     const next = parts.find((p) => !(p.id in state.results));
+    if (next && opts.pauseVor === next.id && !weiterHeute) {
+      clear(el);
+      const w = await new Promise((resolve) => el.append(h("div.result", mascot("cheer", 120, "bounce"), h("h2", "Teil 1 der Generalprobe geschafft!"),
+        h("p", "Lesen, Sprachbausteine und Hören sind gespeichert. Das Schreiben (70 Min.) machst du morgen ausgeruht – die Auswertung kommt danach."),
+        h("button.btn.primary.wide", { onclick: () => resolve("ende") }, "Fertig für heute"),
+        h("button.btn.ghost.wide", { onclick: () => resolve("weiter") }, "Ich bin noch fit – Schreiben gleich jetzt"))));
+      if (w === "ende") return { xp: 20 };
+      weiterHeute = true;
+    }
     clear(el);
     const go = await new Promise((resolve) => el.append(
       h("div.ex-head", h("button.icon-btn", { onclick: () => resolve(false) }, "✕"), h("strong", `Generalprobe ${nr}` + (teil ? ` – ${teil}` : "")), h("span")),
@@ -62,7 +73,7 @@ export async function generalprobe(el, nr, teil) {
       h("ol.steps", parts.map((p) => h("li" + (p.id in state.results ? ".done" : ""), h("span", p.name), p.id in state.results && state.results[p.id]?.max ? h("span", `${state.results[p.id].score}/${state.results[p.id].max}`) : p.id in state.results ? h("span", "✓") : null))),
       next ? h("button.btn.primary.wide", { onclick: () => resolve(true) }, `Starten: ${next.name}`) : h("button.btn.primary.wide", { onclick: () => resolve(true) }, "Auswertung ansehen"),
       Object.keys(state.results).length ? h("button.btn.ghost.wide", { onclick: async () => { if (await confirmBox("Neu beginnen?", "Alle Ergebnisse dieser Generalprobe werden zurückgesetzt.")) { await db.kvDel(key); resolve("reset"); } } }, "Neu beginnen") : null));
-    if (go === "reset") return generalprobe(el, nr, teil);
+    if (go === "reset") return generalprobe(el, nr, teil, opts);
     if (!go) return { aborted: true };
     if (!next) break;
     const r = await next.run(el);

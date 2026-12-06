@@ -13,14 +13,27 @@ const CHECKS = [
   ["gliederung", "Einleitung mit Gliederung und ein Schluss waren erkennbar"],
   ["beispiel", "Eigene Meinung mit einem konkreten Beispiel (Präsentation oder Diskussion)"],
   ["frage", "Anschlussfrage verstanden und beantwortet"],
+  ["zusammengefasst", "Den Vortrag des Partners zusammengefasst und eine Frage gestellt"],
   ["reagiert", "In der Diskussion auf den Partner reagiert (zugestimmt, widersprochen oder nachgefragt)"],
 ];
 
 /** @returns {Promise<{xp:number, score?:number, max?:number, aborted?:boolean, fallback?:boolean}>} */
-export function partnerProbe(el, { blatt, disk }) {
+const NOTFALL = [
+  "Das ist eine gute Frage, lassen Sie mich kurz überlegen.",
+  "Wie soll ich sagen … / Mir fällt das Wort gerade nicht ein, ich meine eine Art …",
+  "Mit anderen Worten: …",
+  "Damit komme ich zum nächsten Punkt: …",
+  "Könnten Sie die Frage bitte noch einmal wiederholen?",
+  "Zum Schluss möchte ich sagen, dass … Vielen Dank für Ihre Aufmerksamkeit.",
+];
+const notfallKarte = (extra = []) => h("details.tips", h("summary", "🆘 Notfall-Sätze (wenn du hängst)"), h("ul.small", [...new Set([...NOTFALL, ...extra])].map((x) => h("li", x))));
+
+export function partnerProbe(el, { blatt, disk, geruest = {}, schablonen = {} }) {
   return new Promise((resolve) => {
-    let lock = null, timer = null, thema = null;
-    const sec = { prep: 0, praes: 0, b1: 0, disk: 0 };
+    let lock = null, timer = null, thema = null, themaIdx = 0;
+    // Wievielte Probe? 1. mit offenem Spickzettel, danach eingeklappt (in der Prüfung gibt es keinen)
+    const nrProbe = store.attempts.filter((a) => a.meta?.partner).length + 1;
+    const sec = { prep: 0, praes: 0, b1: 0, tausch: 0, disk: 0 };
     const t0 = Date.now();
     const wake = async () => { try { lock = await navigator.wakeLock?.request("screen"); } catch { /* egal */ } };
     const end = (r) => { timer?.stop(); stopAll(); try { lock?.release(); } catch { /* egal */ } resolve(r); };
@@ -54,11 +67,12 @@ export function partnerProbe(el, { blatt, disk }) {
     function intro() {
       clear(el).append(head("Mündliche Probe mit Partner"),
         mascot("happy", 100),
-        h("p", "Heute übst du die mündliche Prüfung einmal komplett – mit einem echten Menschen statt mit der App. Das dauert ca. 45 Minuten."),
-        h("ol.small", h("li", "Thema wählen und 20 Minuten vorbereiten (Notizen auf Papier)"), h("li", "Teil 1A: Präsentation, 3–4 Minuten"), h("li", "Teil 1B: Partner fasst zusammen und stellt eine Frage – du antwortest"), h("li", "Teil 2: Diskussion zu einem Zitat, ca. 6 Minuten"), h("li", "Kurze Rückmeldung")),
+        h("p", "Heute übst du die mündliche Prüfung einmal komplett – mit einem echten Menschen statt mit der App. Das dauert ca. 50 Minuten."),
+        h("ol.small", h("li", "Thema wählen und 20 Minuten vorbereiten (Notizen auf Papier)"), h("li", "Teil 1A: Präsentation, 3–4 Minuten"), h("li", "Teil 1B: Partner fasst zusammen und stellt eine Frage – du antwortest. Dann Rollentausch: Partner spricht 2 Min., du fasst zusammen und fragst"), h("li", "Teil 2: Diskussion zu einem Zitat, ca. 6 Minuten"), h("li", "Kurze Rückmeldung")),
         h("div.task-box.aufgabe", h("strong", "👤 Für den Partner – bitte lesen:"),
           h("ul.small",
             h("li", "Du bist Prüfungspartner, nicht Lehrer: nicht unterbrechen, nicht korrigieren, nicht helfen."),
+            h("li", "Während sie sich vorbereitet: einen kurzen Vortrag (ca. 2 Min.) zum anderen Thema vorbereiten – für den Rollentausch."),
             h("li", "Bei der Präsentation 2–3 Stichworte notieren – du fasst danach kurz zusammen und stellst eine Frage."),
             h("li", "In der Diskussion ruhig widersprechen und nachfragen, aber höchstens die Hälfte der Zeit selbst reden."),
             h("li", "Am Ende: erst ehrlich loben, dann genau EINEN Punkt zum Verbessern nennen. Nicht mehr!"))),
@@ -71,7 +85,7 @@ export function partnerProbe(el, { blatt, disk }) {
       clear(el).append(head("Teil 1A – Thema wählen"),
         h("p.muted", "Wie in der Prüfung: Wähle eines der beiden Themen. Tipp: das, zu dem dir ein eigenes Beispiel einfällt (Beruf, Herkunftsland, Alltag)."),
         ...blatt.themen.map((t, i) => h("div.card", h("h3", t.titel), h("p", t.aufgabe), h("ul", t.leitpunkte.map((l) => h("li", l))),
-          h("button.btn.primary.wide", { onclick: () => { thema = t; vorbereitung(); } }, `Thema ${i + 1} wählen`))));
+          h("button.btn.primary.wide", { onclick: () => { thema = t; themaIdx = i; vorbereitung(); } }, `Thema ${i + 1} wählen`))));
     }
 
     // 2 – Vorbereitung 20 Min.
@@ -85,8 +99,17 @@ export function partnerProbe(el, { blatt, disk }) {
             h("li", "12 Min.: Zu jedem Leitpunkt 2–3 Stichworte und EIN Beispiel – keine ganzen Sätze."),
             h("li", "2 Min.: Schluss notieren: deine Meinung in einem Satz + „Vielen Dank für Ihre Aufmerksamkeit.“"),
             h("li", "4 Min.: Einmal leise durchsprechen."))),
-        h("p.small.muted", "Der Partner wartet so lange (oder liest sich schon das Zitat für Teil 2 durch)."),
+        spickzettel(),
+        h("p.small.muted", "Der Partner bereitet in der Zeit einen kurzen Vortrag (ca. 2 Min.) zum anderen Thema vor – für den Rollentausch in 1B."),
         h("button.btn.primary.wide", { onclick: () => { sec.prep = c.elapsed(); praesentation(); } }, "Fertig vorbereitet – Präsentation starten"));
+    }
+
+    function spickzettel() {
+      const g = geruest[`${blatt.id}-${themaIdx}`];
+      const teile = g ? g.abschnitte.map((a) => [a.titel + (a.ziel_s ? ` (~${a.ziel_s} s)` : ""), (a.satzanfaenge || []).slice(0, 2)])
+        : [["Einleitung + Gliederung (~20 s)", ["Ich möchte heute über … sprechen.", "Zuerst …, dann …, zum Schluss …"]], ...thema.leitpunkte.map((l) => [l + " (~40 s)", ["Ein Beispiel dafür ist …"]]), ["Schluss (~20 s)", ["Zusammenfassend …", "Vielen Dank für Ihre Aufmerksamkeit."]]];
+      return h("details.tips", { open: nrProbe === 1 }, h("summary", nrProbe === 1 ? "🧱 Gerüst als Spickzettel (heute erlaubt)" : "🧱 Gerüst (nur zur Not – in der Prüfung gibt es keins)"),
+        h("ol.small", teile.map(([t, saetze]) => h("li", h("strong", t), saetze.length ? h("div.muted", saetze.join(" · ")) : null))));
     }
 
     // 3 – Präsentation 1A
@@ -96,6 +119,7 @@ export function partnerProbe(el, { blatt, disk }) {
         h("p.callout", "Sprich zum Partner, nicht zum Zettel. Wenn dir ein Wort fehlt: „Wie soll ich sagen …“ – und einfach weiter."),
         h("div.card", h("h3", thema.titel), h("ol.small", h("li", "Einleitung + Gliederung"), ...thema.leitpunkte.map((l) => h("li", l)), h("li", "Schluss + Dank"))),
         h("p.small.muted", "👤 Partner: zuhören und 2–3 Stichworte notieren."),
+        notfallKarte(),
         h("button.btn.primary.wide", { onclick: () => { sec.praes = c.elapsed(); teil1b(); } }, "Fertig – weiter zu 1B"));
     }
 
@@ -107,7 +131,20 @@ export function partnerProbe(el, { blatt, disk }) {
           h("p.small", h("em", "„Sie haben über … gesprochen. Besonders interessant fand ich, dass …“")),
           h("p.small", h("em", "„Mich würde noch interessieren, … / Wie sehen Sie …?“"))),
         h("div.task-box.aufgabe", h("strong", "🙋 Du:"), h("p.small", "Antworte in 30–90 Sekunden: Danke für die Frage → direkte Antwort → Begründung oder Beispiel → kurzer Rückbezug auf deinen Vortrag.")),
-        h("button.btn.primary.wide", { onclick: () => { sec.b1 = c.elapsed(); diskussion(); } }, "Weiter zu Teil 2"));
+        h("button.btn.primary.wide", { onclick: () => { sec.b1 = c.elapsed(); tausch(); } }, "Weiter: Rollentausch"));
+    }
+
+    // 4b – 1B Rollentausch: In der Prüfung fasst sie auch den Vortrag des Partners zusammen und fragt nach (wird bewertet!)
+    function tausch() {
+      const anderes = blatt.themen[themaIdx === 0 ? 1 : 0] || thema;
+      const c = clock({ seconds: 0, mode: "up", target: [150, 300] });
+      clear(el).append(head("Teil 1B – Rollentausch"), c.node,
+        h("p.callout", "In der Prüfung hält auch dein Partner eine Präsentation – und DU fasst zusammen und stellst eine Frage. Das wird bewertet!"),
+        h("div.task-box", h("strong", "👤 Partner: ca. 2 Minuten frei sprechen zu"), h("p", h("strong", anderes.titel)), h("ul.small", anderes.leitpunkte.map((l) => h("li", l)))),
+        h("div.task-box.aufgabe", h("strong", "🙋 Du: zuhören, 2–3 Stichworte notieren, dann"),
+          h("ol.small", (schablonen.zusammenfassen_1b || ["Thema nennen: „Sie haben über … gesprochen.“", "Zwei Hauptpunkte: „Sie haben vor allem betont, dass …“", "Anschlussfrage: „Dazu hätte ich noch eine Frage: …“"]).map((x) => h("li", x)))),
+        h("button.btn.primary.wide", { onclick: () => { sec.tausch = c.elapsed(); diskussion(); } }, "Weiter zu Teil 2"),
+        h("button.btn.ghost.wide", { onclick: () => { sec.tausch = 0; diskussion(); } }, "Heute überspringen"));
     }
 
     // 5 – Teil 2 Diskussion 6 Min.
@@ -118,6 +155,7 @@ export function partnerProbe(el, { blatt, disk }) {
         h("div.card", h("h3", disk.titel), h("p", h("strong", disk.zitat)), disk.person ? h("p.small.muted", "– " + disk.person) : null, h("ul.small", (disk.leitpunkte || []).map((l) => h("li", l)))),
         h("div.task-box.aufgabe", h("strong", "🙋 Du beginnst:"), h("p.small", "„Ich verstehe das Zitat so, dass …“ → deine Position → Grund + Beispiel → Frage an den Partner: „Wie sehen Sie das?“")),
         h("p.small.muted", "👤 Partner: antworte kurz, widersprich ab und zu, frag nach. Lass ihr mindestens die Hälfte der Zeit."),
+        notfallKarte(schablonen.zeit_gewinnen || []),
         h("details.tips", h("summary", "💬 Redemittel (antippen = vorlesen)"), rm),
         h("button.btn.primary.wide", { onclick: () => { sec.disk = c.elapsed(); rueckmeldung(); } }, "Fertig – Rückmeldung"));
     }
