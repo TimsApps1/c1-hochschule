@@ -21,7 +21,7 @@ const stats = {};
 const count = (k, n = 1) => (stats[k] = (stats[k] || 0) + n);
 
 // Wortschatz
-const ws = [...(load("wortschatz_a.json") || []), ...(load("wortschatz_b.json") || [])];
+const ws = [...(load("wortschatz_a.json") || []), ...(load("wortschatz_b.json") || []), ...(load("wortschatz_c.json") || [])];
 const seenWort = new Set();
 for (const w of ws) {
   uniq("wortschatz", w.id);

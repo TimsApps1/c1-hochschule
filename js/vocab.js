@@ -4,7 +4,7 @@
 import { h, clear, md, sample, shuffle, toast } from "./ui.js";
 import { emptyBox } from "./mascot.js";
 import { load, pool, THEMEN } from "./content.js";
-import { pickCards, review } from "./srs.js";
+import { pickCards, review, extraCards, countNewToday } from "./srs.js";
 import { store } from "./store.js";
 import { runQuiz, resultScreen } from "./quiz.js";
 import { ai, S, AiUnavailable } from "./ai.js";
@@ -146,7 +146,13 @@ export async function srsRound(el, kind, opts = {}) {
   }
   const source = opts.filter ? all.filter(opts.filter) : all;
   const s = store.settings;
-  const picked = pickCards(source, kind, opts.n || 10, kind === "wort" ? s.newWordsPerDay : s.newIdiomsPerDay);
+  const n = opts.n || 10;
+  // Wortschatz ist immer übbar (Wunsch der Lernerin, 19.12.): nach dem Tageslimit trotzdem bis zu 4 neue Wörter je Runde,
+  // und wenn nichts fällig ist, werden schon gelernte Wörter zusätzlich wiederholt.
+  const newLimit = kind === "wort" ? Math.max(s.newWordsPerDay, countNewToday(kind) + 4) : s.newIdiomsPerDay;
+  const picked = pickCards(source, kind, n, newLimit);
+  const frueh = new Set();
+  if (kind === "wort" && picked.length < n) for (const x of extraCards(source, kind, n - picked.length, picked)) { picked.push(x); frueh.add(x.id); }
   if (!picked.length) {
     clear(el).append(emptyBox("Für heute ist alles wiederholt. 🎉 Neue Karten gibt es morgen wieder (oder Tageslimit in den Einstellungen erhöhen).", "cheer"));
     return { score: 0, max: 0, xp: 0, aborted: true, empty: true };
@@ -163,7 +169,7 @@ export async function srsRound(el, kind, opts = {}) {
     const ex = kind === "wort" ? wordExercise(x, all, isNew) : idiomExercise(x, all, isNew);
     if (isNew) ex.label = "Neues Wort – weißt du es noch?";
     ex.onResult = async (ok, given) => {
-      await review(x.id, kind, ok ? (isNew ? 3 : 4) : 0);
+      await review(x.id, kind, ok ? (isNew ? 3 : 4) : 0, { frueh: frueh.has(x.id) });
       if (!ok) {
         await store.addError({
           modul: kind === "wort" ? "wortschatz" : "redewendungen",

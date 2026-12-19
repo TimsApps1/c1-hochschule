@@ -154,3 +154,15 @@ gespeichert (Uhr startet beim Fortsetzen nicht neu), Zeitende als Dialog, Entwur
 „Erneut versuchen“ bei KI-Fehlern, „KI-Bewertung nachholen“ in „Meine Texte“ · Gerüst für 350 Wörter · „Baustellen“ aus dem letzten
 Text · Hören im Prüfungsmodus immer 1,0× · frische Aufgaben (aus Generalprobe 2/3) für Lesen 1/Hören 3 · Partner-Probe mit Spickzettel,
 Notfall-Sätzen und Rollentausch in 1B.
+
+## 10. Weiterüben nach der Prüfung (ab v0.10, 13.12.)
+
+Wunsch der Lernerin: weniger intensiv. Ab dem 13.12. zeigt die Startseite statt Lernpfad/Endspurt einen **Weiterüben-Tag**
+(`weiterDay` in `js/session.js`): kurzes Wortschatz-Aufwärmen + **ein** Bereich (reihum Lesen → Schreiben → Hören → Sprechen →
+Grammatik; über „Heute lieber: …“ frei wählbar, auch „📚 Wortschatz“). Keine Fehlerwiederholung am Ende, kein automatisches
+„Heute sprechen“. Die abgeschlossene Tagessession zählt als **Tagesziel erreicht**, auch wenn weniger XP gesammelt wurden.
+„Heute sprechen“ läuft nach der Prüfung wieder in Phase 2 (kürzer).
+
+**Wortschatz immer übbar:** Nach dem Tageslimit kommen weiter bis zu 4 neue Wörter je Runde; ist nichts fällig, werden gelernte
+Wörter zusätzlich wiederholt (richtig = Plan bleibt, falsch = kommt bald wieder). Neu: `data/wortschatz_c.json` mit 180 Einträgen
+(60 Verben mit Präposition, 60 Verben zum Argumentieren, 30 Nomen-Verb-Verbindungen, 30 Nomen/Adjektive) und Runden „Nach Wortart“.

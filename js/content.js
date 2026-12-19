@@ -1,6 +1,6 @@
 // Lädt die vorab erzeugten Inhalte (data/*.json). Fehlende Dateien → leere Listen (App bleibt nutzbar).
 const FILES = {
-  wortschatz: ["wortschatz_a.json", "wortschatz_b.json"],
+  wortschatz: ["wortschatz_a.json", "wortschatz_b.json", "wortschatz_c.json"],
   redewendungen: ["redewendungen.json"],
   sb: ["sb_a.json", "sb_b.json"],
   drills: ["drills_a.json", "drills_b.json", "drills_c.json", "drills_d.json"],

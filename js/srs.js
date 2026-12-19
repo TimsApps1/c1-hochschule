@@ -11,10 +11,16 @@ export function newCard(id, kind) {
   return { id, kind, reps: 0, ease: 2.5, interval: 0, due: 0, lapses: 0, correct: 0, wrong: 0, lastSeen: 0, seen: false };
 }
 
-/** q: 0 = falsch, 3 = richtig, 4 = richtig & leicht */
-export async function review(id, kind, q) {
+/** q: 0 = falsch, 3 = richtig, 4 = richtig & leicht. frueh: Zusatzwiederholung vor dem Termin – richtig ändert den Plan nicht. */
+export async function review(id, kind, q, { frueh = false } = {}) {
   const c = { ...(store.card(id) || newCard(id, kind)) };
   const now = Date.now();
+  if (frueh && q >= 3 && c.seen) {
+    c.correct++;
+    c.lastSeen = now;
+    await store.putCard(c);
+    return c;
+  }
   if (!c.firstSeen) c.firstSeen = now;
   c.seen = true;
   c.lastSeen = now;
@@ -68,6 +74,9 @@ export function pickCards(items, kind, n, newLimit) {
     else if (c.due <= now) due.push([it, c]);
   }
   due.sort((a, b) => a[1].due - b[1].due);
+  // neue Karten gemischt (fester Zufall je ID), damit neue Inhalte – z. B. die Verben aus wortschatz_c – nicht erst ganz am Ende kommen
+  const hash = (id) => { let x = 2166136261; for (const ch of String(id)) x = Math.imul(x ^ ch.charCodeAt(0), 16777619); x ^= x >>> 15; x = Math.imul(x, 0x85ebca6b); x ^= x >>> 13; return x >>> 0; };
+  fresh.sort((a, b) => hash(a.id) - hash(b.id));
   const out = due.slice(0, n).map((x) => x[0]);
   const introducedToday = countNewToday(kind);
   const allowNew = Math.max(0, newLimit - introducedToday);
@@ -79,7 +88,20 @@ export function pickCards(items, kind, n, newLimit) {
   return out;
 }
 
-function countNewToday(kind) {
+/** Zusatzrunde: schon gelernte, noch nicht fällige Karten – die bald fälligen und oft falschen zuerst. */
+export function extraCards(items, kind, n, exclude = []) {
+  const skip = new Set(exclude.map((x) => x.id));
+  const cand = [];
+  for (const it of items) {
+    if (skip.has(it.id)) continue;
+    const c = store.card(it.id);
+    if (c && c.seen) cand.push([it, c.due - (c.wrong || 0) * 2 * DAY + Math.random() * DAY]);
+  }
+  cand.sort((a, b) => a[1] - b[1]);
+  return cand.slice(0, n).map((x) => x[0]);
+}
+
+export function countNewToday(kind) {
   const d = new Date();
   d.setHours(0, 0, 0, 0);
   const s = d.getTime();

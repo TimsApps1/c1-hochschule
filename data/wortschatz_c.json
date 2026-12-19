@@ -1,0 +1,6444 @@
+[
+  {
+    "id": "w0401",
+    "wort": "verzichten auf + A",
+    "wortart": "Verb",
+    "formen": "verzichtet, verzichtete, hat verzichtet",
+    "thema": "klima_nachhaltigkeit",
+    "register": "neutral",
+    "erklaerung": "Etwas bewusst nicht tun oder nicht nutzen, obwohl man es könnte.",
+    "synonyme": [
+      "absehen von + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Verzicht",
+      "verzichtbar",
+      "unverzichtbar"
+    ],
+    "kollokationen": [
+      "bewusst auf das Auto verzichten",
+      "auf Fleisch verzichten",
+      "auf eine Stellungnahme verzichten"
+    ],
+    "beispiel": "Immer mehr Menschen verzichten im Alltag bewusst auf Plastikverpackungen.",
+    "luecke": {
+      "satz": "Wer auf Kurzstreckenflüge ___, kann seinen CO₂-Ausstoß deutlich senken.",
+      "loesung": "verzichtet",
+      "optionen": [
+        "verzichtet",
+        "verzeiht",
+        "verzögert",
+        "verzweifelt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0402",
+    "wort": "beitragen zu + D",
+    "wortart": "Verb",
+    "formen": "trägt bei, trug bei, hat beigetragen",
+    "thema": "migration_interkulturalitaet",
+    "register": "schriftlich",
+    "erklaerung": "Einen Teil dazu leisten, dass etwas entsteht oder gelingt.",
+    "synonyme": [
+      "mitwirken an + D",
+      "beisteuern"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Beitrag"
+    ],
+    "kollokationen": [
+      "wesentlich zu etwas beitragen",
+      "zur Lösung eines Problems beitragen",
+      "zum Erfolg beitragen"
+    ],
+    "beispiel": "Sprachkurse tragen wesentlich zur gesellschaftlichen Teilhabe bei.",
+    "luecke": {
+      "satz": "Studien zeigen, dass Mentoring-Programme erheblich zum Studienerfolg ___.",
+      "loesung": "beitragen",
+      "optionen": [
+        "betragen",
+        "auftragen",
+        "beitragen",
+        "vortragen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0403",
+    "wort": "abhängen von + D",
+    "wortart": "Verb",
+    "formen": "hängt ab, hing ab, hat abgehangen",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Durch etwas anderes bestimmt oder beeinflusst werden.",
+    "synonyme": [
+      "ankommen auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "abhängig",
+      "die Abhängigkeit",
+      "unabhängig"
+    ],
+    "kollokationen": [
+      "stark von etwas abhängen",
+      "davon abhängen, ob …",
+      "von den Umständen abhängen"
+    ],
+    "beispiel": "Ob das Projekt verlängert wird, hängt von der weiteren Finanzierung ab.",
+    "luecke": {
+      "satz": "Es ist umstritten, wie stark der Lernerfolg von der Motivation ___.",
+      "loesung": "abhängt",
+      "optionen": [
+        "abhebt",
+        "abhält",
+        "abhakt",
+        "abhängt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0404",
+    "wort": "hinweisen auf + A",
+    "wortart": "Verb",
+    "formen": "weist hin, wies hin, hat hingewiesen",
+    "thema": "ki_digitalisierung",
+    "register": "schriftlich",
+    "erklaerung": "Jemanden auf etwas aufmerksam machen.",
+    "synonyme": [
+      "aufmerksam machen auf + A",
+      "verweisen auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Hinweis"
+    ],
+    "kollokationen": [
+      "ausdrücklich auf etwas hinweisen",
+      "auf ein Problem hinweisen",
+      "darauf hinweisen, dass …"
+    ],
+    "beispiel": "Die Autorin weist ausdrücklich auf die Grenzen ihrer Untersuchung hin.",
+    "luecke": {
+      "satz": "Mehrere Fachleute haben bereits auf die Risiken der neuen Technologie ___.",
+      "loesung": "hingewiesen",
+      "optionen": [
+        "hingerissen",
+        "hingewiesen",
+        "hingenommen",
+        "hingezogen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0405",
+    "wort": "sich beschäftigen mit + D",
+    "wortart": "Verb",
+    "formen": "beschäftigt sich, beschäftigte sich, hat sich beschäftigt",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Seine Zeit und Aufmerksamkeit einem Thema oder einer Aufgabe widmen.",
+    "synonyme": [
+      "sich befassen mit + D",
+      "sich auseinandersetzen mit + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Beschäftigung"
+    ],
+    "kollokationen": [
+      "sich intensiv mit einem Thema beschäftigen",
+      "sich wissenschaftlich mit etwas beschäftigen"
+    ],
+    "beispiel": "Viele Studierende beschäftigen sich erst kurz vor der Prüfung mit den Inhalten.",
+    "luecke": {
+      "satz": "Die Forschungsgruppe ___ sich seit Jahren mit den Folgen der Digitalisierung.",
+      "loesung": "beschäftigt",
+      "optionen": [
+        "beschwert",
+        "bescheinigt",
+        "beschränkt",
+        "beschäftigt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0406",
+    "wort": "sich befassen mit + D",
+    "wortart": "Verb",
+    "formen": "befasst sich, befasste sich, hat sich befasst",
+    "thema": "wissenschaft_ethik",
+    "register": "schriftlich",
+    "erklaerung": "Sich gründlich und ernsthaft mit einem Thema beschäftigen.",
+    "synonyme": [
+      "sich beschäftigen mit + D",
+      "behandeln"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Befassung"
+    ],
+    "kollokationen": [
+      "sich eingehend mit einer Frage befassen",
+      "sich mit einem Antrag befassen"
+    ],
+    "beispiel": "Der Ethikrat befasst sich derzeit mit den Grenzen der Gentechnik.",
+    "luecke": {
+      "satz": "Mit dieser Frage hat sich die Kommission noch nicht ausreichend ___.",
+      "loesung": "befasst",
+      "optionen": [
+        "befasst",
+        "befragt",
+        "befestigt",
+        "befreit"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0407",
+    "wort": "basieren auf + D",
+    "wortart": "Verb",
+    "formen": "basiert, basierte, hat basiert",
+    "thema": "ki_digitalisierung",
+    "register": "schriftlich",
+    "erklaerung": "Etwas als Grundlage haben.",
+    "synonyme": [
+      "beruhen auf + D",
+      "sich stützen auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Basis"
+    ],
+    "kollokationen": [
+      "auf Daten basieren",
+      "auf einer Annahme basieren",
+      "auf Algorithmen basieren"
+    ],
+    "beispiel": "Viele Empfehlungssysteme basieren auf dem bisherigen Verhalten der Nutzerinnen und Nutzer.",
+    "luecke": {
+      "satz": "Die Prognose ___ auf Annahmen, die inzwischen überholt sind.",
+      "loesung": "basiert",
+      "optionen": [
+        "besteht",
+        "basiert",
+        "bezieht",
+        "bewirkt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0408",
+    "wort": "sich stützen auf + A",
+    "wortart": "Verb",
+    "formen": "stützt sich, stützte sich, hat sich gestützt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Etwas als Grundlage oder Beweis für die eigene Argumentation verwenden.",
+    "synonyme": [
+      "sich berufen auf + A",
+      "basieren auf + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Stütze",
+      "gestützt"
+    ],
+    "kollokationen": [
+      "sich auf Daten stützen",
+      "sich auf eine Studie stützen",
+      "sich auf Erfahrungswerte stützen"
+    ],
+    "beispiel": "Die Argumentation stützt sich vor allem auf Ergebnisse aus Langzeitstudien.",
+    "luecke": {
+      "satz": "Bei ihrer Einschätzung ___ sich die Kommission auf aktuelle Statistiken.",
+      "loesung": "stützt",
+      "optionen": [
+        "stört",
+        "stuft",
+        "stützt",
+        "stößt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0409",
+    "wort": "sich berufen auf + A",
+    "wortart": "Verb",
+    "formen": "beruft sich, berief sich, hat sich berufen",
+    "thema": "gleichberechtigung_diversitaet",
+    "register": "schriftlich",
+    "erklaerung": "Eine Quelle, eine Autorität oder eine Regel nennen, um die eigene Position zu begründen.",
+    "synonyme": [
+      "sich stützen auf + A",
+      "sich beziehen auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Berufung"
+    ],
+    "kollokationen": [
+      "sich auf eine Quelle berufen",
+      "sich auf das Grundgesetz berufen",
+      "sich auf Fachleute berufen"
+    ],
+    "beispiel": "Die Klägerin beruft sich auf ihr Recht auf Gleichbehandlung.",
+    "luecke": {
+      "satz": "Wer sich in einer Diskussion auf Studien ___, sollte die Quelle auch nennen können.",
+      "loesung": "beruft",
+      "optionen": [
+        "beruhigt",
+        "berührt",
+        "berät",
+        "beruft"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0410",
+    "wort": "sich konzentrieren auf + A",
+    "wortart": "Verb",
+    "formen": "konzentriert sich, konzentrierte sich, hat sich konzentriert",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Seine ganze Aufmerksamkeit auf eine Sache richten.",
+    "synonyme": [
+      "sich fokussieren auf + A",
+      "sich beschränken auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Konzentration",
+      "konzentriert"
+    ],
+    "kollokationen": [
+      "sich auf das Wesentliche konzentrieren",
+      "sich auf die Prüfung konzentrieren"
+    ],
+    "beispiel": "In der Vorbereitungszeit sollte man sich auf die wichtigsten Argumente konzentrieren.",
+    "luecke": {
+      "satz": "Die Studie ___ sich auf Haushalte mit kleinen Kindern.",
+      "loesung": "konzentriert",
+      "optionen": [
+        "kontrolliert",
+        "konzentriert",
+        "konfrontiert",
+        "konsultiert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0411",
+    "wort": "sich beschränken auf + A",
+    "wortart": "Verb",
+    "formen": "beschränkt sich, beschränkte sich, hat sich beschränkt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Nur einen bestimmten Teil behandeln und den Rest bewusst weglassen.",
+    "synonyme": [
+      "sich begrenzen auf + A",
+      "sich konzentrieren auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Beschränkung",
+      "beschränkt",
+      "uneingeschränkt"
+    ],
+    "kollokationen": [
+      "sich auf das Wesentliche beschränken",
+      "sich auf wenige Beispiele beschränken"
+    ],
+    "beispiel": "Aus Platzgründen beschränkt sich der Artikel auf drei zentrale Aspekte.",
+    "luecke": {
+      "satz": "Die Untersuchung hat sich bewusst auf städtische Regionen ___.",
+      "loesung": "beschränkt",
+      "optionen": [
+        "beschäftigt",
+        "beschleunigt",
+        "beschränkt",
+        "beschwert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0412",
+    "wort": "führen zu + D",
+    "wortart": "Verb",
+    "formen": "führt, führte, hat geführt",
+    "thema": "wirtschaft",
+    "register": "neutral",
+    "erklaerung": "Eine bestimmte Folge haben.",
+    "synonyme": [
+      "bewirken",
+      "nach sich ziehen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [],
+    "kollokationen": [
+      "zu Problemen führen",
+      "zu einem Umdenken führen",
+      "zu Missverständnissen führen"
+    ],
+    "beispiel": "Die steigenden Energiepreise führten zu einer spürbaren Belastung vieler Haushalte.",
+    "luecke": {
+      "satz": "Eine zu schnelle Zinserhöhung könnte zu einer Rezession ___.",
+      "loesung": "führen",
+      "optionen": [
+        "fahren",
+        "fügen",
+        "folgen",
+        "führen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0413",
+    "wort": "bestehen auf + D",
+    "wortart": "Verb",
+    "formen": "besteht, bestand, hat bestanden",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Etwas mit Nachdruck fordern und nicht nachgeben.",
+    "synonyme": [
+      "beharren auf + D",
+      "pochen auf + A"
+    ],
+    "antonyme": [
+      "nachgeben"
+    ],
+    "wortfamilie": [],
+    "kollokationen": [
+      "auf seinem Recht bestehen",
+      "auf einer schriftlichen Zusage bestehen",
+      "darauf bestehen, dass …"
+    ],
+    "beispiel": "Die Gewerkschaft besteht auf einer schriftlichen Vereinbarung.",
+    "luecke": {
+      "satz": "Der Betriebsrat ___ darauf, dass die Überstunden vollständig ausgeglichen werden.",
+      "loesung": "besteht",
+      "optionen": [
+        "beruht",
+        "besteht",
+        "bezieht",
+        "bewirbt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0414",
+    "wort": "sich ergeben aus + D",
+    "wortart": "Verb",
+    "formen": "ergibt sich, ergab sich, hat sich ergeben",
+    "thema": "demografie",
+    "register": "schriftlich",
+    "erklaerung": "Die logische Folge von etwas sein.",
+    "synonyme": [
+      "hervorgehen aus + D",
+      "resultieren aus + D",
+      "folgen aus + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Ergebnis"
+    ],
+    "kollokationen": [
+      "sich aus den Daten ergeben",
+      "daraus ergibt sich, dass …"
+    ],
+    "beispiel": "Aus den Befragungsergebnissen ergeben sich klare Handlungsempfehlungen.",
+    "luecke": {
+      "satz": "Aus dieser Tabelle ___ sich, dass der Anteil älterer Beschäftigter steigt.",
+      "loesung": "ergibt",
+      "optionen": [
+        "erhebt",
+        "erfüllt",
+        "ergreift",
+        "ergibt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0415",
+    "wort": "resultieren aus + D",
+    "wortart": "Verb",
+    "formen": "resultiert, resultierte, hat resultiert",
+    "thema": "klima_nachhaltigkeit",
+    "register": "schriftlich",
+    "erklaerung": "Sich als Ergebnis aus etwas ergeben.",
+    "synonyme": [
+      "sich ergeben aus + D",
+      "folgen aus + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Resultat",
+      "resultierend"
+    ],
+    "kollokationen": [
+      "aus einer Entwicklung resultieren",
+      "daraus resultiert, dass …"
+    ],
+    "beispiel": "Viele Überschwemmungen resultieren aus der zunehmenden Versiegelung der Böden.",
+    "luecke": {
+      "satz": "Die hohen Emissionen ___ vor allem aus dem Verkehr und der Industrie.",
+      "loesung": "resultieren",
+      "optionen": [
+        "resultieren",
+        "reagieren",
+        "reduzieren",
+        "regulieren"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0416",
+    "wort": "zählen zu + D",
+    "wortart": "Verb",
+    "formen": "zählt, zählte, hat gezählt",
+    "thema": "gesundheit",
+    "register": "neutral",
+    "erklaerung": "Zu einer bestimmten Gruppe gehören.",
+    "synonyme": [
+      "gehören zu + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Zahl",
+      "zahlreich"
+    ],
+    "kollokationen": [
+      "zu den wichtigsten Faktoren zählen",
+      "zu den Risikogruppen zählen"
+    ],
+    "beispiel": "Bewegungsmangel zählt zu den häufigsten Ursachen für Herz-Kreislauf-Erkrankungen.",
+    "luecke": {
+      "satz": "Ältere Menschen ___ zu den Gruppen, die besonders unter Hitze leiden.",
+      "loesung": "zählen",
+      "optionen": [
+        "zahlen",
+        "zählen",
+        "zielen",
+        "zögern"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0417",
+    "wort": "sich unterscheiden von + D",
+    "wortart": "Verb",
+    "formen": "unterscheidet sich, unterschied sich, hat sich unterschieden",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Anders sein als jemand oder etwas.",
+    "synonyme": [
+      "sich abheben von + D",
+      "abweichen von + D"
+    ],
+    "antonyme": [
+      "gleichen + D",
+      "übereinstimmen mit + D"
+    ],
+    "wortfamilie": [
+      "der Unterschied",
+      "unterschiedlich",
+      "die Unterscheidung"
+    ],
+    "kollokationen": [
+      "sich deutlich von etwas unterscheiden",
+      "sich grundlegend voneinander unterscheiden"
+    ],
+    "beispiel": "Das neue Studienmodell unterscheidet sich deutlich vom bisherigen System.",
+    "luecke": {
+      "satz": "Die Ergebnisse dieser Umfrage ___ sich kaum von denen des Vorjahres.",
+      "loesung": "unterscheiden",
+      "optionen": [
+        "unterhalten",
+        "unterstützen",
+        "unterbrechen",
+        "unterscheiden"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0418",
+    "wort": "sich handeln um + A",
+    "wortart": "Verb",
+    "formen": "handelt sich, handelte sich, hat sich gehandelt",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Unpersönlich gebraucht (es handelt sich um …): sagen, was etwas genau ist.",
+    "synonyme": [
+      "gehen um + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [],
+    "kollokationen": [
+      "es handelt sich um ein Missverständnis",
+      "dabei handelt es sich um …"
+    ],
+    "beispiel": "Bei dem Text handelt es sich um einen Auszug aus einem Fachartikel.",
+    "luecke": {
+      "satz": "Bei den Teilnehmenden ___ es sich überwiegend um Berufseinsteiger.",
+      "loesung": "handelte",
+      "optionen": [
+        "handhabte",
+        "handelte",
+        "änderte",
+        "hinderte"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0419",
+    "wort": "sich eignen für + A",
+    "wortart": "Verb",
+    "formen": "eignet sich, eignete sich, hat sich geeignet",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Für einen bestimmten Zweck passend sein.",
+    "synonyme": [
+      "taugen für + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "geeignet",
+      "ungeeignet",
+      "die Eignung"
+    ],
+    "kollokationen": [
+      "sich gut für den Unterricht eignen",
+      "sich als Einstieg eignen"
+    ],
+    "beispiel": "Kurze Zeitungsartikel eignen sich gut für die Vorbereitung auf den Leseteil.",
+    "luecke": {
+      "satz": "Diese Methode ___ sich besonders für große Lerngruppen.",
+      "loesung": "eignet",
+      "optionen": [
+        "einigt",
+        "eignet",
+        "ereignet",
+        "erinnert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0420",
+    "wort": "neigen zu + D",
+    "wortart": "Verb",
+    "formen": "neigt, neigte, hat geneigt",
+    "thema": "medien_desinformation",
+    "register": "neutral",
+    "erklaerung": "Eine bestimmte Tendenz oder Gewohnheit haben.",
+    "synonyme": [
+      "tendieren zu + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Neigung",
+      "geneigt"
+    ],
+    "kollokationen": [
+      "zu Übertreibungen neigen",
+      "zur Vorsicht neigen",
+      "dazu neigen, … zu …"
+    ],
+    "beispiel": "Menschen neigen dazu, vor allem Informationen zu glauben, die ihre Meinung bestätigen.",
+    "luecke": {
+      "satz": "Unter Stress ___ viele Studierende zu ungesunder Ernährung.",
+      "loesung": "neigen",
+      "optionen": [
+        "nähern",
+        "nicken",
+        "nötigen",
+        "neigen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0421",
+    "wort": "warnen vor + D",
+    "wortart": "Verb",
+    "formen": "warnt, warnte, hat gewarnt",
+    "thema": "medien_desinformation",
+    "register": "neutral",
+    "erklaerung": "Jemanden auf eine Gefahr aufmerksam machen.",
+    "synonyme": [
+      "abraten von + D",
+      "mahnen"
+    ],
+    "antonyme": [
+      "entwarnen"
+    ],
+    "wortfamilie": [
+      "die Warnung",
+      "die Vorwarnung"
+    ],
+    "kollokationen": [
+      "eindringlich vor etwas warnen",
+      "vor den Folgen warnen",
+      "vor Betrug warnen"
+    ],
+    "beispiel": "Verbraucherschützer warnen vor gefälschten Nachrichten in sozialen Netzwerken.",
+    "luecke": {
+      "satz": "Fachleute ___ seit Langem vor den gesundheitlichen Folgen von Feinstaub.",
+      "loesung": "warnen",
+      "optionen": [
+        "wandern",
+        "warnen",
+        "wählen",
+        "wachen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0422",
+    "wort": "appellieren an + A",
+    "wortart": "Verb",
+    "formen": "appelliert, appellierte, hat appelliert",
+    "thema": "klima_nachhaltigkeit",
+    "register": "schriftlich",
+    "erklaerung": "Jemanden dringend auffordern, etwas zu tun oder Verantwortung zu zeigen.",
+    "synonyme": [
+      "aufrufen",
+      "sich wenden an + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Appell"
+    ],
+    "kollokationen": [
+      "an die Vernunft appellieren",
+      "an die Politik appellieren",
+      "an das Verantwortungsgefühl appellieren"
+    ],
+    "beispiel": "Umweltverbände appellieren an die Regierung, den Kohleausstieg zu beschleunigen.",
+    "luecke": {
+      "satz": "Das Gesundheitsamt ___ an die Bevölkerung, bei Hitze ausreichend zu trinken.",
+      "loesung": "appelliert",
+      "optionen": [
+        "applaudiert",
+        "akzeptiert",
+        "appelliert",
+        "adressiert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0423",
+    "wort": "plädieren für + A",
+    "wortart": "Verb",
+    "formen": "plädiert, plädierte, hat plädiert",
+    "thema": "wissenschaft_ethik",
+    "register": "schriftlich",
+    "erklaerung": "Sich mit Argumenten für etwas aussprechen.",
+    "synonyme": [
+      "eintreten für + A",
+      "sich aussprechen für + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Plädoyer"
+    ],
+    "kollokationen": [
+      "für eine Reform plädieren",
+      "für mehr Transparenz plädieren",
+      "dafür plädieren, dass …"
+    ],
+    "beispiel": "Der Autor plädiert für strengere Regeln beim Einsatz von Gesichtserkennung.",
+    "luecke": {
+      "satz": "In ihrem Fazit ___ die Verfasser für eine schrittweise Einführung des Verfahrens.",
+      "loesung": "plädieren",
+      "optionen": [
+        "platzieren",
+        "polarisieren",
+        "plädieren",
+        "plaudern"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0424",
+    "wort": "sich aussprechen für + A",
+    "wortart": "Verb",
+    "formen": "spricht sich aus, sprach sich aus, hat sich ausgesprochen",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Öffentlich sagen, dass man etwas unterstützt (Gegenteil: sich aussprechen gegen + A).",
+    "synonyme": [
+      "plädieren für + A",
+      "befürworten"
+    ],
+    "antonyme": [
+      "sich aussprechen gegen + A",
+      "ablehnen"
+    ],
+    "wortfamilie": [
+      "die Aussprache"
+    ],
+    "kollokationen": [
+      "sich klar für etwas aussprechen",
+      "sich mehrheitlich für etwas aussprechen"
+    ],
+    "beispiel": "Die Mehrheit der Lehrkräfte spricht sich für kleinere Klassen aus.",
+    "luecke": {
+      "satz": "In der Umfrage haben sich zwei Drittel der Studierenden für digitale Prüfungen ___.",
+      "loesung": "ausgesprochen",
+      "optionen": [
+        "ausgesucht",
+        "ausgedrückt",
+        "ausgerechnet",
+        "ausgesprochen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0425",
+    "wort": "eintreten für + A",
+    "wortart": "Verb",
+    "formen": "tritt ein, trat ein, ist eingetreten",
+    "thema": "gleichberechtigung_diversitaet",
+    "register": "schriftlich",
+    "erklaerung": "Sich öffentlich und aktiv für jemanden oder etwas einsetzen.",
+    "synonyme": [
+      "sich einsetzen für + A",
+      "plädieren für + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [],
+    "kollokationen": [
+      "für die Rechte von Minderheiten eintreten",
+      "für Chancengleichheit eintreten"
+    ],
+    "beispiel": "Der Verein tritt seit Jahren für die gleiche Bezahlung von Frauen und Männern ein.",
+    "luecke": {
+      "satz": "Es braucht Menschen, die mutig für die Rechte anderer ___.",
+      "loesung": "eintreten",
+      "optionen": [
+        "eintreffen",
+        "eintreten",
+        "eintragen",
+        "einteilen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0426",
+    "wort": "sich wenden an + A",
+    "wortart": "Verb",
+    "formen": "wendet sich, wandte sich, hat sich gewandt",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Jemanden ansprechen, um Hilfe oder Informationen zu bekommen.",
+    "synonyme": [
+      "kontaktieren",
+      "sich richten an + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [],
+    "kollokationen": [
+      "sich an die zuständige Stelle wenden",
+      "sich vertrauensvoll an jemanden wenden",
+      "sich mit einer Frage an jemanden wenden"
+    ],
+    "beispiel": "Bei Fragen zur Anmeldung wenden Sie sich bitte an das Prüfungsamt.",
+    "luecke": {
+      "satz": "Viele Betroffene haben sich erst spät an eine Beratungsstelle ___.",
+      "loesung": "gewandt",
+      "optionen": [
+        "gewogen",
+        "gewidmet",
+        "gewarnt",
+        "gewandt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0427",
+    "wort": "protestieren gegen + A",
+    "wortart": "Verb",
+    "formen": "protestiert, protestierte, hat protestiert",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Öffentlich zeigen, dass man mit etwas nicht einverstanden ist.",
+    "synonyme": [
+      "demonstrieren gegen + A",
+      "sich wehren gegen + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Protest"
+    ],
+    "kollokationen": [
+      "lautstark gegen etwas protestieren",
+      "gegen Kürzungen protestieren"
+    ],
+    "beispiel": "Tausende Beschäftigte protestierten gegen die geplanten Stellenstreichungen.",
+    "luecke": {
+      "satz": "Die Studierenden ___ gegen die Erhöhung der Semesterbeiträge.",
+      "loesung": "protestierten",
+      "optionen": [
+        "profitierten",
+        "protestierten",
+        "produzierten",
+        "provozierten"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0428",
+    "wort": "verweisen auf + A",
+    "wortart": "Verb",
+    "formen": "verweist, verwies, hat verwiesen",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Auf eine andere Stelle, Quelle oder Tatsache aufmerksam machen.",
+    "synonyme": [
+      "hinweisen auf + A",
+      "sich beziehen auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Verweis"
+    ],
+    "kollokationen": [
+      "auf eine Quelle verweisen",
+      "auf frühere Studien verweisen",
+      "auf den Anhang verweisen"
+    ],
+    "beispiel": "Die Regierung verweist auf die angespannte Haushaltslage.",
+    "luecke": {
+      "satz": "Für weitere Details ___ die Autoren auf den Anhang der Studie.",
+      "loesung": "verweisen",
+      "optionen": [
+        "verweigern",
+        "verweilen",
+        "verwenden",
+        "verweisen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0429",
+    "wort": "anknüpfen an + A",
+    "wortart": "Verb",
+    "formen": "knüpft an, knüpfte an, hat angeknüpft",
+    "thema": "bildung_hochschule",
+    "register": "schriftlich",
+    "erklaerung": "Etwas Bestehendes aufgreifen und daran weiterarbeiten.",
+    "synonyme": [
+      "aufgreifen",
+      "sich anschließen an + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Anknüpfungspunkt"
+    ],
+    "kollokationen": [
+      "an das Vorwissen anknüpfen",
+      "an eine Tradition anknüpfen",
+      "an frühere Erfolge anknüpfen"
+    ],
+    "beispiel": "Guter Unterricht knüpft an die Erfahrungen der Lernenden an.",
+    "luecke": {
+      "satz": "Die neue Studie hat direkt an die Ergebnisse der Vorgängerstudie ___.",
+      "loesung": "angeknüpft",
+      "optionen": [
+        "angekündigt",
+        "angeknüpft",
+        "angekurbelt",
+        "angeklagt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0430",
+    "wort": "ausgehen von + D",
+    "wortart": "Verb",
+    "formen": "geht aus, ging aus, ist ausgegangen",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Etwas als Annahme oder Ausgangspunkt nehmen.",
+    "synonyme": [
+      "annehmen",
+      "voraussetzen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Ausgangspunkt",
+      "die Ausgangslage"
+    ],
+    "kollokationen": [
+      "davon ausgehen, dass …",
+      "von einer Annahme ausgehen",
+      "vom schlimmsten Fall ausgehen"
+    ],
+    "beispiel": "Fachleute gehen davon aus, dass sich der Fachkräftemangel weiter verschärft.",
+    "luecke": {
+      "satz": "Viele Ökonomen bezweifeln, dass die Regierung von realistischen Zahlen ___.",
+      "loesung": "ausgeht",
+      "optionen": [
+        "ausgibt",
+        "aussieht",
+        "ausgleicht",
+        "ausgeht"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0431",
+    "wort": "absehen von + D",
+    "wortart": "Verb",
+    "formen": "sieht ab, sah ab, hat abgesehen",
+    "thema": "wohnen_stadt",
+    "register": "schriftlich",
+    "erklaerung": "Etwas Geplantes nicht tun oder etwas nicht berücksichtigen.",
+    "synonyme": [
+      "verzichten auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "absehbar",
+      "unabsehbar"
+    ],
+    "kollokationen": [
+      "von einer Strafe absehen",
+      "von weiteren Maßnahmen absehen",
+      "abgesehen von …"
+    ],
+    "beispiel": "Die Behörde hat in diesem Fall von einer Geldstrafe abgesehen.",
+    "luecke": {
+      "satz": "Aus Kostengründen hat die Stadt von dem geplanten Neubau ___.",
+      "loesung": "abgesehen",
+      "optionen": [
+        "abgesehen",
+        "abgesagt",
+        "abgesetzt",
+        "abgesichert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0432",
+    "wort": "abraten von + D",
+    "wortart": "Verb",
+    "formen": "rät ab, riet ab, hat abgeraten",
+    "thema": "gesundheit",
+    "register": "neutral",
+    "erklaerung": "Jemandem empfehlen, etwas nicht zu tun.",
+    "synonyme": [
+      "warnen vor + D"
+    ],
+    "antonyme": [
+      "raten zu + D",
+      "empfehlen"
+    ],
+    "wortfamilie": [
+      "der Rat"
+    ],
+    "kollokationen": [
+      "dringend von etwas abraten",
+      "jemandem von einer Reise abraten"
+    ],
+    "beispiel": "Ärztinnen und Ärzte raten von der Einnahme von Antibiotika ohne Rezept ab.",
+    "luecke": {
+      "satz": "Viele Ärzte haben davon ___, Schmerzmittel über längere Zeit ohne Kontrolle einzunehmen.",
+      "loesung": "abgeraten",
+      "optionen": [
+        "abgelenkt",
+        "abgeleitet",
+        "abgeraten",
+        "abgelehnt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0433",
+    "wort": "sich distanzieren von + D",
+    "wortart": "Verb",
+    "formen": "distanziert sich, distanzierte sich, hat sich distanziert",
+    "thema": "medien_desinformation",
+    "register": "schriftlich",
+    "erklaerung": "Öffentlich zeigen, dass man mit jemandem oder etwas nichts zu tun haben will.",
+    "synonyme": [
+      "sich abgrenzen von + D",
+      "abrücken von + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Distanz",
+      "distanziert"
+    ],
+    "kollokationen": [
+      "sich klar von etwas distanzieren",
+      "sich öffentlich von Aussagen distanzieren"
+    ],
+    "beispiel": "Die Redaktion distanzierte sich ausdrücklich von den Aussagen im Gastbeitrag.",
+    "luecke": {
+      "satz": "Der Sender ___ sich umgehend von dem gefälschten Video.",
+      "loesung": "distanzierte",
+      "optionen": [
+        "diskutierte",
+        "dementierte",
+        "distanzierte",
+        "definierte"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0434",
+    "wort": "profitieren von + D",
+    "wortart": "Verb",
+    "formen": "profitiert, profitierte, hat profitiert",
+    "thema": "wirtschaft",
+    "register": "neutral",
+    "erklaerung": "Einen Vorteil oder Nutzen aus etwas ziehen.",
+    "synonyme": [
+      "Nutzen ziehen aus + D"
+    ],
+    "antonyme": [
+      "leiden unter + D"
+    ],
+    "wortfamilie": [
+      "der Profit",
+      "profitabel"
+    ],
+    "kollokationen": [
+      "von einer Entwicklung profitieren",
+      "wirtschaftlich profitieren",
+      "langfristig profitieren"
+    ],
+    "beispiel": "Von der Digitalisierung profitieren vor allem gut ausgebildete Beschäftigte.",
+    "luecke": {
+      "satz": "Kleine Betriebe ___ kaum von den neuen Förderprogrammen.",
+      "loesung": "profitieren",
+      "optionen": [
+        "protestieren",
+        "probieren",
+        "provozieren",
+        "profitieren"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0435",
+    "wort": "leiden unter + D",
+    "wortart": "Verb",
+    "formen": "leidet, litt, hat gelitten",
+    "thema": "gesundheit",
+    "register": "neutral",
+    "erklaerung": "Durch etwas Belastendes Schaden oder Nachteile haben.",
+    "synonyme": [
+      "betroffen sein von + D"
+    ],
+    "antonyme": [
+      "profitieren von + D"
+    ],
+    "wortfamilie": [
+      "das Leiden",
+      "leidend"
+    ],
+    "kollokationen": [
+      "unter Stress leiden",
+      "unter Schlafmangel leiden",
+      "unter den Folgen leiden"
+    ],
+    "beispiel": "Viele Pflegekräfte leiden unter dem hohen Zeitdruck.",
+    "luecke": {
+      "satz": "Vor allem Kinder haben unter den Schulschließungen ___.",
+      "loesung": "gelitten",
+      "optionen": [
+        "geleitet",
+        "gelitten",
+        "gelegen",
+        "geliefert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0436",
+    "wort": "zweifeln an + D",
+    "wortart": "Verb",
+    "formen": "zweifelt, zweifelte, hat gezweifelt",
+    "thema": "medien_desinformation",
+    "register": "neutral",
+    "erklaerung": "Nicht sicher sein, ob etwas wahr oder richtig ist.",
+    "synonyme": [
+      "bezweifeln",
+      "infrage stellen"
+    ],
+    "antonyme": [
+      "vertrauen auf + A"
+    ],
+    "wortfamilie": [
+      "der Zweifel",
+      "zweifelhaft",
+      "zweifellos"
+    ],
+    "kollokationen": [
+      "an der Echtheit zweifeln",
+      "ernsthaft an etwas zweifeln"
+    ],
+    "beispiel": "Immer mehr Menschen zweifeln an der Glaubwürdigkeit sozialer Medien.",
+    "luecke": {
+      "satz": "Angesichts der Datenlage ___ kaum noch jemand an der Wirksamkeit der Maßnahme.",
+      "loesung": "zweifelt",
+      "optionen": [
+        "zwingt",
+        "zögert",
+        "zweifelt",
+        "zahlt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0437",
+    "wort": "festhalten an + D",
+    "wortart": "Verb",
+    "formen": "hält fest, hielt fest, hat festgehalten",
+    "thema": "wirtschaft",
+    "register": "schriftlich",
+    "erklaerung": "Bei einer Meinung, einem Plan oder einer Gewohnheit bleiben.",
+    "synonyme": [
+      "beharren auf + D",
+      "bleiben bei + D"
+    ],
+    "antonyme": [
+      "aufgeben",
+      "abrücken von + D"
+    ],
+    "wortfamilie": [],
+    "kollokationen": [
+      "an einem Ziel festhalten",
+      "an alten Gewohnheiten festhalten",
+      "an seiner Meinung festhalten"
+    ],
+    "beispiel": "Trotz der Kritik hält das Unternehmen an seinen Expansionsplänen fest.",
+    "luecke": {
+      "satz": "Obwohl die Zahlen dagegensprechen, hat die Regierung an ihrem Sparkurs ___.",
+      "loesung": "festgehalten",
+      "optionen": [
+        "festgelegt",
+        "festgestellt",
+        "festgesetzt",
+        "festgehalten"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0438",
+    "wort": "teilnehmen an + D",
+    "wortart": "Verb",
+    "formen": "nimmt teil, nahm teil, hat teilgenommen",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Bei etwas mitmachen oder dabei sein.",
+    "synonyme": [
+      "sich beteiligen an + D",
+      "mitmachen bei + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Teilnahme",
+      "teilnahmslos"
+    ],
+    "kollokationen": [
+      "an einer Prüfung teilnehmen",
+      "regelmäßig an Seminaren teilnehmen",
+      "an einer Umfrage teilnehmen"
+    ],
+    "beispiel": "Wer an der mündlichen Prüfung teilnehmen möchte, muss sich rechtzeitig anmelden.",
+    "luecke": {
+      "satz": "Mehr als 3.000 Personen haben an der Online-Befragung ___.",
+      "loesung": "teilgenommen",
+      "optionen": [
+        "teilgenommen",
+        "angenommen",
+        "mitgenommen",
+        "zugenommen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0439",
+    "wort": "sich beteiligen an + D",
+    "wortart": "Verb",
+    "formen": "beteiligt sich, beteiligte sich, hat sich beteiligt",
+    "thema": "wohnen_stadt",
+    "register": "neutral",
+    "erklaerung": "Bei etwas aktiv mitmachen oder einen Anteil übernehmen.",
+    "synonyme": [
+      "teilnehmen an + D",
+      "mitwirken an + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Beteiligung",
+      "beteiligt",
+      "unbeteiligt"
+    ],
+    "kollokationen": [
+      "sich an den Kosten beteiligen",
+      "sich aktiv an der Diskussion beteiligen"
+    ],
+    "beispiel": "Die Mieterinnen und Mieter können sich an der Planung des Innenhofs beteiligen.",
+    "luecke": {
+      "satz": "Der Bund ___ sich zur Hälfte an den Kosten für die Sanierung.",
+      "loesung": "beteiligt",
+      "optionen": [
+        "bestätigt",
+        "beteuert",
+        "beteiligt",
+        "betätigt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0440",
+    "wort": "sich orientieren an + D",
+    "wortart": "Verb",
+    "formen": "orientiert sich, orientierte sich, hat sich orientiert",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Etwas als Maßstab oder Vorbild nehmen.",
+    "synonyme": [
+      "sich richten nach + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Orientierung",
+      "orientierungslos"
+    ],
+    "kollokationen": [
+      "sich an den Bedürfnissen orientieren",
+      "sich am Bewertungsraster orientieren"
+    ],
+    "beispiel": "Bei der Vorbereitung sollte man sich an den offiziellen Modellprüfungen orientieren.",
+    "luecke": {
+      "satz": "Die Förderung ___ sich am tatsächlichen Bedarf der Schulen.",
+      "loesung": "orientiert",
+      "optionen": [
+        "organisiert",
+        "optimiert",
+        "ordnet",
+        "orientiert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0441",
+    "wort": "sich richten nach + D",
+    "wortart": "Verb",
+    "formen": "richtet sich, richtete sich, hat sich gerichtet",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Von einer Regel oder Bedingung bestimmt werden oder sich danach verhalten.",
+    "synonyme": [
+      "sich orientieren an + D",
+      "abhängen von + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Richtlinie",
+      "die Richtung"
+    ],
+    "kollokationen": [
+      "sich nach den Vorgaben richten",
+      "sich nach der Nachfrage richten"
+    ],
+    "beispiel": "Die Höhe des Gehalts richtet sich nach Qualifikation und Berufserfahrung.",
+    "luecke": {
+      "satz": "Der Preis ___ sich nach Angebot und Nachfrage.",
+      "loesung": "richtet",
+      "optionen": [
+        "rechnet",
+        "richtet",
+        "rettet",
+        "reicht"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0442",
+    "wort": "streben nach + D",
+    "wortart": "Verb",
+    "formen": "strebt, strebte, hat gestrebt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Sich sehr bemühen, ein Ziel zu erreichen.",
+    "synonyme": [
+      "trachten nach + D",
+      "anstreben"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Streben",
+      "das Bestreben",
+      "strebsam"
+    ],
+    "kollokationen": [
+      "nach Anerkennung streben",
+      "nach Unabhängigkeit streben",
+      "nach Erfolg streben"
+    ],
+    "beispiel": "Viele junge Beschäftigte streben nach einer besseren Vereinbarkeit von Beruf und Familie.",
+    "luecke": {
+      "satz": "Seit Jahrhunderten ___ die Menschen nach Wissen und Fortschritt.",
+      "loesung": "streben",
+      "optionen": [
+        "streiten",
+        "sterben",
+        "streben",
+        "stoßen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0443",
+    "wort": "verfügen über + A",
+    "wortart": "Verb",
+    "formen": "verfügt, verfügte, hat verfügt",
+    "thema": "wirtschaft",
+    "register": "schriftlich",
+    "erklaerung": "Etwas besitzen oder zur Verfügung haben.",
+    "synonyme": [
+      "besitzen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Verfügung",
+      "verfügbar",
+      "die Verfügbarkeit"
+    ],
+    "kollokationen": [
+      "über ausreichende Mittel verfügen",
+      "über Erfahrung verfügen",
+      "über gute Deutschkenntnisse verfügen"
+    ],
+    "beispiel": "Bewerberinnen und Bewerber sollten über fundierte IT-Kenntnisse verfügen.",
+    "luecke": {
+      "satz": "Nur wenige Haushalte ___ über ausreichende finanzielle Rücklagen.",
+      "loesung": "verfügen",
+      "optionen": [
+        "verfolgen",
+        "verfahren",
+        "verfallen",
+        "verfügen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0444",
+    "wort": "sich einigen auf + A",
+    "wortart": "Verb",
+    "formen": "einigt sich, einigte sich, hat sich geeinigt",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Nach einer Diskussion zu einer gemeinsamen Lösung kommen.",
+    "synonyme": [
+      "sich verständigen auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Einigung",
+      "einig",
+      "die Einigkeit"
+    ],
+    "kollokationen": [
+      "sich auf einen Kompromiss einigen",
+      "sich auf einen Termin einigen"
+    ],
+    "beispiel": "Nach langen Verhandlungen einigten sich die Tarifparteien auf eine Lohnerhöhung.",
+    "luecke": {
+      "satz": "Die Mitgliedstaaten haben sich auf gemeinsame Klimaziele ___.",
+      "loesung": "geeinigt",
+      "optionen": [
+        "geeignet",
+        "geeinigt",
+        "geehrt",
+        "geeicht"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0445",
+    "wort": "sich beschweren über + A",
+    "wortart": "Verb",
+    "formen": "beschwert sich, beschwerte sich, hat sich beschwert",
+    "thema": "wohnen_stadt",
+    "register": "neutral",
+    "erklaerung": "Sagen oder schreiben, dass man mit etwas unzufrieden ist.",
+    "synonyme": [
+      "sich beklagen über + A",
+      "reklamieren"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Beschwerde"
+    ],
+    "kollokationen": [
+      "sich schriftlich über etwas beschweren",
+      "sich über den Lärm beschweren",
+      "sich bei der Hausverwaltung beschweren"
+    ],
+    "beispiel": "Viele Anwohner beschweren sich über den zunehmenden Verkehrslärm.",
+    "luecke": {
+      "satz": "Mehrere Mieter haben sich bei der Verwaltung über die defekte Heizung ___.",
+      "loesung": "beschwert",
+      "optionen": [
+        "beschwichtigt",
+        "beschäftigt",
+        "beschwert",
+        "beschlossen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0446",
+    "wort": "diskutieren über + A",
+    "wortart": "Verb",
+    "formen": "diskutiert, diskutierte, hat diskutiert",
+    "thema": "ki_digitalisierung",
+    "register": "neutral",
+    "erklaerung": "Mit anderen über ein Thema sprechen und verschiedene Meinungen austauschen.",
+    "synonyme": [
+      "debattieren über + A",
+      "sprechen über + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Diskussion",
+      "diskutabel"
+    ],
+    "kollokationen": [
+      "kontrovers über etwas diskutieren",
+      "offen über ein Problem diskutieren"
+    ],
+    "beispiel": "Im Seminar wurde kontrovers über den Einsatz von KI bei Prüfungen diskutiert.",
+    "luecke": {
+      "satz": "Seit Wochen ___ die Abgeordneten über die Reform des Wahlrechts.",
+      "loesung": "diskutieren",
+      "optionen": [
+        "dirigieren",
+        "diktieren",
+        "distanzieren",
+        "diskutieren"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0447",
+    "wort": "berichten über + A",
+    "wortart": "Verb",
+    "formen": "berichtet, berichtete, hat berichtet",
+    "thema": "medien_desinformation",
+    "register": "neutral",
+    "erklaerung": "Informationen über ein Ereignis weitergeben.",
+    "synonyme": [
+      "informieren über + A",
+      "melden"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Bericht",
+      "die Berichterstattung"
+    ],
+    "kollokationen": [
+      "ausführlich über etwas berichten",
+      "sachlich über etwas berichten",
+      "über aktuelle Ereignisse berichten"
+    ],
+    "beispiel": "Seriöse Medien berichten erst dann über einen Vorfall, wenn die Quellen geprüft sind.",
+    "luecke": {
+      "satz": "Mehrere Zeitungen haben ausführlich über den Datenskandal ___.",
+      "loesung": "berichtet",
+      "optionen": [
+        "berichtet",
+        "berichtigt",
+        "beruhigt",
+        "bereichert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0448",
+    "wort": "aufklären über + A",
+    "wortart": "Verb",
+    "formen": "klärt auf, klärte auf, hat aufgeklärt",
+    "thema": "gesundheit",
+    "register": "schriftlich",
+    "erklaerung": "Jemanden genau über etwas informieren, besonders über Risiken oder Hintergründe.",
+    "synonyme": [
+      "informieren über + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Aufklärung",
+      "aufgeklärt"
+    ],
+    "kollokationen": [
+      "über Risiken aufklären",
+      "Patienten umfassend aufklären",
+      "über Nebenwirkungen aufklären"
+    ],
+    "beispiel": "Vor einer Operation müssen Patientinnen und Patienten über alle Risiken aufgeklärt werden.",
+    "luecke": {
+      "satz": "Die Kampagne soll Jugendliche über die Gefahren von Desinformation ___.",
+      "loesung": "aufklären",
+      "optionen": [
+        "aufladen",
+        "aufklären",
+        "aufräumen",
+        "aufzählen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0449",
+    "wort": "sich äußern zu + D",
+    "wortart": "Verb",
+    "formen": "äußert sich, äußerte sich, hat sich geäußert",
+    "thema": "biotechnologie",
+    "register": "neutral",
+    "erklaerung": "Seine Meinung zu einem Thema sagen.",
+    "synonyme": [
+      "Stellung nehmen zu + D"
+    ],
+    "antonyme": [
+      "schweigen zu + D"
+    ],
+    "wortfamilie": [
+      "die Äußerung"
+    ],
+    "kollokationen": [
+      "sich kritisch zu etwas äußern",
+      "sich öffentlich äußern",
+      "sich nicht zu Gerüchten äußern"
+    ],
+    "beispiel": "Das Ministerium wollte sich zu den Vorwürfen zunächst nicht äußern.",
+    "luecke": {
+      "satz": "Die Expertin ___ sich ausführlich zu den Chancen und Risiken der Gentherapie.",
+      "loesung": "äußerte",
+      "optionen": [
+        "ärgerte",
+        "änderte",
+        "ähnelte",
+        "äußerte"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0450",
+    "wort": "auffordern zu + D",
+    "wortart": "Verb",
+    "formen": "fordert auf, forderte auf, hat aufgefordert",
+    "thema": "klima_nachhaltigkeit",
+    "register": "schriftlich",
+    "erklaerung": "Jemandem deutlich sagen, dass er etwas tun soll.",
+    "synonyme": [
+      "aufrufen zu + D",
+      "bitten um + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Aufforderung"
+    ],
+    "kollokationen": [
+      "zur Teilnahme auffordern",
+      "jemanden zum Handeln auffordern",
+      "zur Stellungnahme auffordern"
+    ],
+    "beispiel": "Die Behörde forderte alle Betriebe zur Einhaltung der neuen Vorschriften auf.",
+    "luecke": {
+      "satz": "Die Stadt hat die Bevölkerung zur sparsamen Nutzung von Trinkwasser ___.",
+      "loesung": "aufgefordert",
+      "optionen": [
+        "aufgeführt",
+        "aufgefordert",
+        "aufgefallen",
+        "aufgefangen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0451",
+    "wort": "sorgen für + A",
+    "wortart": "Verb",
+    "formen": "sorgt, sorgte, hat gesorgt",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Dafür verantwortlich sein, dass etwas passiert oder vorhanden ist.",
+    "synonyme": [
+      "sich kümmern um + A",
+      "gewährleisten"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Sorge",
+      "die Fürsorge",
+      "sorgfältig"
+    ],
+    "kollokationen": [
+      "für Klarheit sorgen",
+      "für Aufsehen sorgen",
+      "für bessere Arbeitsbedingungen sorgen"
+    ],
+    "beispiel": "Flexible Arbeitszeitmodelle sorgen für mehr Zufriedenheit in der Belegschaft.",
+    "luecke": {
+      "satz": "Die neue Regelung hat in den Betrieben für viel Unruhe ___.",
+      "loesung": "gesorgt",
+      "optionen": [
+        "gesucht",
+        "gesagt",
+        "gestört",
+        "gesorgt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0452",
+    "wort": "ermutigen zu + D",
+    "wortart": "Verb",
+    "formen": "ermutigt, ermutigte, hat ermutigt",
+    "thema": "gleichberechtigung_diversitaet",
+    "register": "neutral",
+    "erklaerung": "Jemandem Mut machen, etwas zu tun.",
+    "synonyme": [
+      "motivieren zu + D",
+      "bestärken in + D"
+    ],
+    "antonyme": [
+      "entmutigen"
+    ],
+    "wortfamilie": [
+      "die Ermutigung",
+      "der Mut",
+      "mutig"
+    ],
+    "kollokationen": [
+      "zu einer Bewerbung ermutigen",
+      "jemanden zum Weitermachen ermutigen"
+    ],
+    "beispiel": "Mentoring-Programme ermutigen junge Frauen zu einem Studium in technischen Fächern.",
+    "luecke": {
+      "satz": "Die Lehrkraft hat die Klasse dazu ___, Fragen offen zu stellen.",
+      "loesung": "ermutigt",
+      "optionen": [
+        "ermittelt",
+        "ermutigt",
+        "ermüdet",
+        "ermöglicht"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0453",
+    "wort": "rechnen mit + D",
+    "wortart": "Verb",
+    "formen": "rechnet, rechnete, hat gerechnet",
+    "thema": "demografie",
+    "register": "neutral",
+    "erklaerung": "Erwarten, dass etwas wahrscheinlich passiert.",
+    "synonyme": [
+      "erwarten",
+      "ausgehen von + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Rechnung",
+      "die Berechnung"
+    ],
+    "kollokationen": [
+      "mit Verzögerungen rechnen",
+      "fest mit etwas rechnen",
+      "damit rechnen, dass …"
+    ],
+    "beispiel": "Fachleute rechnen damit, dass die Zahl der Pflegebedürftigen deutlich steigt.",
+    "luecke": {
+      "satz": "Für die kommenden Jahre ___ die Statistiker mit einem weiteren Rückgang der Geburtenzahlen.",
+      "loesung": "rechnen",
+      "optionen": [
+        "richten",
+        "reichen",
+        "rechtfertigen",
+        "rechnen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0454",
+    "wort": "sich gewöhnen an + A",
+    "wortart": "Verb",
+    "formen": "gewöhnt sich, gewöhnte sich, hat sich gewöhnt",
+    "thema": "migration_interkulturalitaet",
+    "register": "neutral",
+    "erklaerung": "Etwas Neues mit der Zeit als normal empfinden.",
+    "synonyme": [
+      "sich anpassen an + A",
+      "vertraut werden mit + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Gewohnheit",
+      "die Gewöhnung",
+      "gewohnt",
+      "ungewohnt"
+    ],
+    "kollokationen": [
+      "sich an eine neue Umgebung gewöhnen",
+      "sich schnell an etwas gewöhnen",
+      "sich nur schwer an etwas gewöhnen"
+    ],
+    "beispiel": "Wer neu in eine Stadt zieht, muss sich oft erst an die örtlichen Gepflogenheiten gewöhnen.",
+    "luecke": {
+      "satz": "Mit der Zeit ___ sich die meisten Beschäftigten an das mobile Arbeiten.",
+      "loesung": "gewöhnen",
+      "optionen": [
+        "gewinnen",
+        "gewöhnen",
+        "gewähren",
+        "gewichten"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0455",
+    "wort": "reagieren auf + A",
+    "wortart": "Verb",
+    "formen": "reagiert, reagierte, hat reagiert",
+    "thema": "klima_nachhaltigkeit",
+    "register": "mündlich",
+    "erklaerung": "Auf etwas mit einer Handlung oder Äußerung antworten.",
+    "synonyme": [
+      "antworten auf + A",
+      "eingehen auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Reaktion"
+    ],
+    "kollokationen": [
+      "schnell auf etwas reagieren",
+      "angemessen reagieren",
+      "auf Kritik reagieren"
+    ],
+    "beispiel": "Die Politik muss schneller und entschlossener auf den Klimawandel reagieren.",
+    "luecke": {
+      "satz": "Wie ___ Sie auf das Argument, dass Elektroautos zu teuer sind?",
+      "loesung": "reagieren",
+      "optionen": [
+        "regieren",
+        "reparieren",
+        "resultieren",
+        "reagieren"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0456",
+    "wort": "sich verlassen auf + A",
+    "wortart": "Verb",
+    "formen": "verlässt sich, verließ sich, hat sich verlassen",
+    "thema": "ki_digitalisierung",
+    "register": "neutral",
+    "erklaerung": "Darauf vertrauen, dass jemand oder etwas zuverlässig ist.",
+    "synonyme": [
+      "vertrauen auf + A",
+      "bauen auf + A"
+    ],
+    "antonyme": [
+      "misstrauen + D"
+    ],
+    "wortfamilie": [
+      "verlässlich",
+      "die Verlässlichkeit"
+    ],
+    "kollokationen": [
+      "sich blind auf etwas verlassen",
+      "sich auf seine Erfahrung verlassen"
+    ],
+    "beispiel": "Man sollte sich nicht blind auf die Antworten eines Chatbots verlassen.",
+    "luecke": {
+      "satz": "Viele Nutzer ___ sich zu sehr auf automatische Übersetzungsprogramme.",
+      "loesung": "verlassen",
+      "optionen": [
+        "verlassen",
+        "verlaufen",
+        "verladen",
+        "verlängern"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0457",
+    "wort": "abzielen auf + A",
+    "wortart": "Verb",
+    "formen": "zielt ab, zielte ab, hat abgezielt",
+    "thema": "wohnen_stadt",
+    "register": "schriftlich",
+    "erklaerung": "Etwas als Ziel oder Zweck haben.",
+    "synonyme": [
+      "bezwecken",
+      "anstreben"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Ziel"
+    ],
+    "kollokationen": [
+      "auf eine Verbesserung abzielen",
+      "darauf abzielen, … zu …"
+    ],
+    "beispiel": "Die Reform zielt darauf ab, den Zugang zum Studium zu erleichtern.",
+    "luecke": {
+      "satz": "Es ist fraglich, ob die Maßnahme tatsächlich auf eine Senkung der Mieten ___.",
+      "loesung": "abzielt",
+      "optionen": [
+        "abzieht",
+        "abzahlt",
+        "abzielt",
+        "abzeichnet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0458",
+    "wort": "ankommen auf + A",
+    "wortart": "Verb",
+    "formen": "kommt an, kam an, ist angekommen",
+    "thema": "allgemein_akademisch",
+    "register": "mündlich",
+    "erklaerung": "Unpersönlich gebraucht (es kommt auf … an): von etwas abhängen oder besonders wichtig sein.",
+    "synonyme": [
+      "abhängen von + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [],
+    "kollokationen": [
+      "es kommt darauf an, ob …",
+      "auf jedes Detail ankommen",
+      "auf die Umstände ankommen"
+    ],
+    "beispiel": "Bei der Bewertung kommt es vor allem auf die Struktur des Textes an.",
+    "luecke": {
+      "satz": "Geld allein reicht nicht; es ___ auch auf die konsequente Umsetzung an.",
+      "loesung": "kommt",
+      "optionen": [
+        "geht",
+        "hält",
+        "kommt",
+        "nimmt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0459",
+    "wort": "umgehen mit + D",
+    "wortart": "Verb",
+    "formen": "geht um, ging um, ist umgegangen",
+    "thema": "ki_digitalisierung",
+    "register": "neutral",
+    "erklaerung": "Etwas oder jemanden auf eine bestimmte Weise behandeln oder benutzen.",
+    "synonyme": [
+      "handhaben",
+      "behandeln"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Umgang",
+      "umgänglich"
+    ],
+    "kollokationen": [
+      "verantwortungsvoll mit Daten umgehen",
+      "mit Kritik umgehen",
+      "sicher mit digitalen Medien umgehen"
+    ],
+    "beispiel": "Schulen sollen Kindern beibringen, kritisch mit Informationen aus dem Internet umzugehen.",
+    "luecke": {
+      "satz": "Entscheidend ist, wie Unternehmen mit den Daten ihrer Kundschaft ___.",
+      "loesung": "umgehen",
+      "optionen": [
+        "umziehen",
+        "umkehren",
+        "umsehen",
+        "umgehen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0460",
+    "wort": "schließen aus + D",
+    "wortart": "Verb",
+    "formen": "schließt, schloss, hat geschlossen",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Aus bestimmten Informationen eine Folgerung ziehen.",
+    "synonyme": [
+      "folgern aus + D",
+      "ableiten aus + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Schluss",
+      "die Schlussfolgerung",
+      "schlüssig"
+    ],
+    "kollokationen": [
+      "aus den Daten schließen",
+      "daraus lässt sich schließen, dass …",
+      "voreilig schließen"
+    ],
+    "beispiel": "Aus den Ergebnissen lässt sich nicht schließen, dass Online-Unterricht grundsätzlich schlechter ist.",
+    "luecke": {
+      "satz": "Aus dem Rückgang der Anmeldungen ___ die Universität, dass das Angebot zu teuer ist.",
+      "loesung": "schließt",
+      "optionen": [
+        "schlägt",
+        "schließt",
+        "schleift",
+        "schiebt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0461",
+    "wort": "hervorheben",
+    "wortart": "Verb",
+    "formen": "hebt hervor, hob hervor, hat hervorgehoben",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Etwas besonders betonen, damit es deutlich auffällt.",
+    "synonyme": [
+      "betonen",
+      "unterstreichen"
+    ],
+    "antonyme": [
+      "herunterspielen"
+    ],
+    "wortfamilie": [
+      "die Hervorhebung",
+      "heben"
+    ],
+    "kollokationen": [
+      "besonders hervorheben",
+      "die Bedeutung von etwas hervorheben",
+      "Es ist hervorzuheben, dass …"
+    ],
+    "beispiel": "In ihrem Fazit hebt die Autorin die Bedeutung frühkindlicher Bildung hervor.",
+    "luecke": {
+      "satz": "Der Bericht hat vor allem die Vorteile digitaler Lernplattformen ___.",
+      "loesung": "hervorgehoben",
+      "optionen": [
+        "hervorgerufen",
+        "hervorgehoben",
+        "hervorgetreten",
+        "hervorgegangen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0462",
+    "wort": "einräumen",
+    "wortart": "Verb",
+    "formen": "räumt ein, räumte ein, hat eingeräumt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Zugeben, dass etwas (z. B. ein Gegenargument) zumindest teilweise richtig ist.",
+    "synonyme": [
+      "zugeben",
+      "zugestehen"
+    ],
+    "antonyme": [
+      "bestreiten",
+      "leugnen"
+    ],
+    "wortfamilie": [
+      "die Einräumung",
+      "räumen"
+    ],
+    "kollokationen": [
+      "einen Fehler einräumen",
+      "Man muss einräumen, dass …",
+      "jemandem ein Recht einräumen"
+    ],
+    "beispiel": "Zwar muss man einräumen, dass Studiengebühren die Lehre verbessern könnten, doch sie schrecken viele junge Menschen ab.",
+    "luecke": {
+      "satz": "Der Minister hat in dem Interview offen ___, dass die Reform zu spät gekommen ist.",
+      "loesung": "eingeräumt",
+      "optionen": [
+        "eingeräumt",
+        "eingerahmt",
+        "eingerichtet",
+        "eingereicht"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0463",
+    "wort": "bezweifeln",
+    "wortart": "Verb",
+    "formen": "bezweifelt, bezweifelte, hat bezweifelt",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Nicht glauben, dass etwas richtig oder möglich ist.",
+    "synonyme": [
+      "anzweifeln",
+      "in Frage stellen"
+    ],
+    "antonyme": [
+      "glauben"
+    ],
+    "wortfamilie": [
+      "der Zweifel",
+      "zweifelhaft",
+      "zweifellos"
+    ],
+    "kollokationen": [
+      "stark bezweifeln",
+      "Ich bezweifle, dass …",
+      "die Wirksamkeit von etwas bezweifeln"
+    ],
+    "beispiel": "Viele Fachleute bezweifeln, dass ein einzelnes Verbot das Problem dauerhaft lösen kann.",
+    "luecke": {
+      "satz": "Kritiker ___ die Aussagekraft der Umfrage, weil nur 200 Personen befragt wurden.",
+      "loesung": "bezweifeln",
+      "optionen": [
+        "bezwingen",
+        "bezahlen",
+        "bezeichnen",
+        "bezweifeln"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0464",
+    "wort": "fördern",
+    "wortart": "Verb",
+    "formen": "fördert, förderte, hat gefördert",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Jemanden oder etwas unterstützen, damit es sich gut entwickelt.",
+    "synonyme": [
+      "unterstützen",
+      "voranbringen"
+    ],
+    "antonyme": [
+      "behindern",
+      "hemmen"
+    ],
+    "wortfamilie": [
+      "die Förderung",
+      "förderlich",
+      "der Förderer"
+    ],
+    "kollokationen": [
+      "Talente gezielt fördern",
+      "finanziell gefördert werden",
+      "die Integration fördern"
+    ],
+    "beispiel": "Das Programm fördert begabte Studierende aus Familien ohne akademischen Hintergrund.",
+    "luecke": {
+      "satz": "Regelmäßiges Lesen ___ nachweislich den Wortschatz von Kindern.",
+      "loesung": "fördert",
+      "optionen": [
+        "fordert",
+        "fürchtet",
+        "fördert",
+        "folgert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0465",
+    "wort": "vernachlässigen",
+    "wortart": "Verb",
+    "formen": "vernachlässigt, vernachlässigte, hat vernachlässigt",
+    "thema": "gesundheit",
+    "register": "neutral",
+    "erklaerung": "Sich nicht genug um jemanden oder etwas kümmern.",
+    "synonyme": [
+      "versäumen",
+      "außer Acht lassen"
+    ],
+    "antonyme": [
+      "pflegen",
+      "beachten"
+    ],
+    "wortfamilie": [
+      "die Vernachlässigung",
+      "vernachlässigbar"
+    ],
+    "kollokationen": [
+      "die Gesundheit vernachlässigen",
+      "sträflich vernachlässigen",
+      "ein vernachlässigbarer Faktor"
+    ],
+    "beispiel": "Wer im Studium dauerhaft unter Druck steht, vernachlässigt oft Schlaf und Bewegung.",
+    "luecke": {
+      "satz": "Die psychische Gesundheit von Jugendlichen wurde in der Debatte lange ___.",
+      "loesung": "vernachlässigt",
+      "optionen": [
+        "verlassen",
+        "vernachlässigt",
+        "verlängert",
+        "verabschiedet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0466",
+    "wort": "ermöglichen",
+    "wortart": "Verb",
+    "formen": "ermöglicht, ermöglichte, hat ermöglicht",
+    "thema": "ki_digitalisierung",
+    "register": "neutral",
+    "erklaerung": "Dafür sorgen, dass etwas möglich wird.",
+    "synonyme": [
+      "erlauben",
+      "möglich machen"
+    ],
+    "antonyme": [
+      "verhindern",
+      "verwehren"
+    ],
+    "wortfamilie": [
+      "möglich",
+      "die Möglichkeit",
+      "die Ermöglichung"
+    ],
+    "kollokationen": [
+      "den Zugang zu Bildung ermöglichen",
+      "jemandem etwas ermöglichen",
+      "ein Studium ermöglichen"
+    ],
+    "beispiel": "Digitale Plattformen ermöglichen es Studierenden, Vorlesungen zeitlich flexibel nachzuarbeiten.",
+    "luecke": {
+      "satz": "Erst das schnelle Internet hat es vielen Beschäftigten ___, von zu Hause aus zu arbeiten.",
+      "loesung": "ermöglicht",
+      "optionen": [
+        "ermöglicht",
+        "ermittelt",
+        "ermahnt",
+        "ermüdet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0467",
+    "wort": "verdeutlichen",
+    "wortart": "Verb",
+    "formen": "verdeutlicht, verdeutlichte, hat verdeutlicht",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Etwas so erklären oder zeigen, dass man es klar versteht.",
+    "synonyme": [
+      "veranschaulichen",
+      "klarmachen"
+    ],
+    "antonyme": [
+      "verschleiern"
+    ],
+    "wortfamilie": [
+      "deutlich",
+      "die Verdeutlichung"
+    ],
+    "kollokationen": [
+      "an einem Beispiel verdeutlichen",
+      "Die Grafik verdeutlicht, dass …"
+    ],
+    "beispiel": "Ein Beispiel aus dem Alltag kann einen abstrakten Begriff oft besser verdeutlichen als eine lange Definition.",
+    "luecke": {
+      "satz": "Die Grafik ___, wie stark die Mieten in den Großstädten gestiegen sind.",
+      "loesung": "verdeutlicht",
+      "optionen": [
+        "verdächtigt",
+        "verdoppelt",
+        "verdrängt",
+        "verdeutlicht"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0468",
+    "wort": "voraussetzen",
+    "wortart": "Verb",
+    "formen": "setzt voraus, setzte voraus, hat vorausgesetzt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Etwas als Bedingung brauchen oder als bekannt annehmen.",
+    "synonyme": [
+      "erfordern",
+      "bedingen",
+      "annehmen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Voraussetzung",
+      "vorausgesetzt, dass …"
+    ],
+    "kollokationen": [
+      "Grundkenntnisse voraussetzen",
+      "etwas als bekannt voraussetzen",
+      "vorausgesetzt, dass …"
+    ],
+    "beispiel": "Das Masterstudium setzt einen ersten Hochschulabschluss in einem verwandten Fach voraus.",
+    "luecke": {
+      "satz": "Da das Seminar gute Englischkenntnisse ___, sollten Sie vorher einen Sprachkurs besuchen.",
+      "loesung": "voraussetzt",
+      "optionen": [
+        "voraussagt",
+        "vorausgeht",
+        "voraussetzt",
+        "voraussieht"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0469",
+    "wort": "verursachen",
+    "wortart": "Verb",
+    "formen": "verursacht, verursachte, hat verursacht",
+    "thema": "klima_nachhaltigkeit",
+    "register": "neutral",
+    "erklaerung": "Der Grund dafür sein, dass etwas (meist Negatives) passiert.",
+    "synonyme": [
+      "auslösen",
+      "hervorrufen",
+      "bewirken"
+    ],
+    "antonyme": [
+      "verhindern"
+    ],
+    "wortfamilie": [
+      "die Ursache",
+      "der Verursacher",
+      "ursächlich"
+    ],
+    "kollokationen": [
+      "Schäden verursachen",
+      "Kosten verursachen",
+      "hohe Emissionen verursachen"
+    ],
+    "beispiel": "Der Flugverkehr verursacht einen beträchtlichen Teil der weltweiten Treibhausgasemissionen.",
+    "luecke": {
+      "satz": "Extreme Hitzewellen haben im letzten Sommer große Ernteausfälle ___.",
+      "loesung": "verursacht",
+      "optionen": [
+        "versichert",
+        "verursacht",
+        "versucht",
+        "verurteilt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0470",
+    "wort": "bewältigen",
+    "wortart": "Verb",
+    "formen": "bewältigt, bewältigte, hat bewältigt",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Eine schwierige Aufgabe oder Situation erfolgreich meistern.",
+    "synonyme": [
+      "meistern",
+      "schaffen"
+    ],
+    "antonyme": [
+      "scheitern an"
+    ],
+    "wortfamilie": [
+      "die Bewältigung",
+      "bewältigbar"
+    ],
+    "kollokationen": [
+      "eine Krise bewältigen",
+      "den Arbeitsaufwand bewältigen",
+      "Stress bewältigen"
+    ],
+    "beispiel": "Viele Pflegekräfte können die wachsende Arbeitsbelastung kaum noch bewältigen.",
+    "luecke": {
+      "satz": "Mit einem guten Zeitplan lässt sich auch ein umfangreiches Projekt ___.",
+      "loesung": "bewältigen",
+      "optionen": [
+        "bewältigen",
+        "bewaffnen",
+        "bewahrheiten",
+        "bewässern"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0471",
+    "wort": "umsetzen",
+    "wortart": "Verb",
+    "formen": "setzt um, setzte um, hat umgesetzt",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Einen Plan oder eine Idee in die Praxis bringen.",
+    "synonyme": [
+      "realisieren",
+      "verwirklichen",
+      "durchführen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Umsetzung",
+      "umsetzbar"
+    ],
+    "kollokationen": [
+      "eine Idee in die Tat umsetzen",
+      "Maßnahmen umsetzen",
+      "schwer umsetzbar"
+    ],
+    "beispiel": "Die Hochschule will ihr Nachhaltigkeitskonzept bis zum nächsten Jahr umsetzen.",
+    "luecke": {
+      "satz": "Viele Vorschläge der Kommission sind bis heute nicht ___ worden.",
+      "loesung": "umgesetzt",
+      "optionen": [
+        "umgekehrt",
+        "umgezogen",
+        "umgefallen",
+        "umgesetzt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0472",
+    "wort": "verringern",
+    "wortart": "Verb",
+    "formen": "verringert, verringerte, hat verringert",
+    "thema": "klima_nachhaltigkeit",
+    "register": "neutral",
+    "erklaerung": "Etwas kleiner oder weniger machen.",
+    "synonyme": [
+      "reduzieren",
+      "senken",
+      "vermindern"
+    ],
+    "antonyme": [
+      "erhöhen",
+      "steigern"
+    ],
+    "wortfamilie": [
+      "gering",
+      "die Verringerung"
+    ],
+    "kollokationen": [
+      "den Energieverbrauch verringern",
+      "das Risiko verringern",
+      "sich deutlich verringern"
+    ],
+    "beispiel": "Eine bessere Wärmedämmung kann den Energieverbrauch eines Gebäudes erheblich verringern.",
+    "luecke": {
+      "satz": "Um den CO₂-Ausstoß zu ___, setzen viele Städte auf den Ausbau von Radwegen.",
+      "loesung": "verringern",
+      "optionen": [
+        "verriegeln",
+        "verraten",
+        "verringern",
+        "verreisen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0473",
+    "wort": "erläutern",
+    "wortart": "Verb",
+    "formen": "erläutert, erläuterte, hat erläutert",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Etwas genau und ausführlich erklären.",
+    "synonyme": [
+      "erklären",
+      "darlegen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Erläuterung",
+      "erläuternd"
+    ],
+    "kollokationen": [
+      "etwas anhand eines Beispiels erläutern",
+      "näher erläutern",
+      "die Gründe erläutern"
+    ],
+    "beispiel": "Im zweiten Teil des Referats erläutert die Referentin die Methode ihrer Untersuchung.",
+    "luecke": {
+      "satz": "Bitte ___ Sie in Ihrem Text, warum Sie diese Position vertreten.",
+      "loesung": "erläutern",
+      "optionen": [
+        "erleichtern",
+        "erläutern",
+        "erledigen",
+        "erlauben"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0474",
+    "wort": "darlegen",
+    "wortart": "Verb",
+    "formen": "legt dar, legte dar, hat dargelegt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Gedanken oder Argumente geordnet und klar erklären.",
+    "synonyme": [
+      "erläutern",
+      "ausführen",
+      "darstellen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Darlegung",
+      "legen"
+    ],
+    "kollokationen": [
+      "seine Gründe darlegen",
+      "ausführlich darlegen",
+      "einen Standpunkt darlegen"
+    ],
+    "beispiel": "In der Einleitung legt der Verfasser dar, welche Frage die Arbeit beantworten soll.",
+    "luecke": {
+      "satz": "Nachdem die Autorin ihre Argumente ausführlich ___ hat, zieht sie ein kurzes Fazit.",
+      "loesung": "dargelegt",
+      "optionen": [
+        "dargelegt",
+        "abgelegt",
+        "beigelegt",
+        "verlegt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0475",
+    "wort": "darstellen",
+    "wortart": "Verb",
+    "formen": "stellt dar, stellte dar, hat dargestellt",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Etwas beschreiben oder zeigen; auch: etwas sein (z. B. ein Problem darstellen).",
+    "synonyme": [
+      "beschreiben",
+      "schildern",
+      "abbilden"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Darstellung",
+      "stellen"
+    ],
+    "kollokationen": [
+      "eine Herausforderung darstellen",
+      "grafisch darstellen",
+      "einen Sachverhalt darstellen"
+    ],
+    "beispiel": "Der Fachkräftemangel stellt für viele kleine Betriebe eine ernste Bedrohung dar.",
+    "luecke": {
+      "satz": "In der Tabelle wird ___, wie sich die Studierendenzahlen seit 2010 entwickelt haben.",
+      "loesung": "dargestellt",
+      "optionen": [
+        "eingestellt",
+        "zugestellt",
+        "abgestellt",
+        "dargestellt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0476",
+    "wort": "begründen",
+    "wortart": "Verb",
+    "formen": "begründet, begründete, hat begründet",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Sagen, warum man etwas denkt oder tut.",
+    "synonyme": [
+      "rechtfertigen",
+      "untermauern"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Grund",
+      "die Begründung",
+      "grundlos"
+    ],
+    "kollokationen": [
+      "seine Meinung begründen",
+      "ausführlich begründen",
+      "eine Entscheidung begründen"
+    ],
+    "beispiel": "In einer Erörterung sollte jede Position mit mindestens einem Argument begründet werden.",
+    "luecke": {
+      "satz": "Die Gutachterin ___ ihre Ablehnung mit methodischen Mängeln der Studie.",
+      "loesung": "begründete",
+      "optionen": [
+        "begrüßte",
+        "begrenzte",
+        "begründete",
+        "begleitete"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0477",
+    "wort": "einschränken",
+    "wortart": "Verb",
+    "formen": "schränkt ein, schränkte ein, hat eingeschränkt",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Etwas kleiner, weniger oder begrenzter machen.",
+    "synonyme": [
+      "begrenzen",
+      "reduzieren"
+    ],
+    "antonyme": [
+      "erweitern",
+      "ausweiten"
+    ],
+    "wortfamilie": [
+      "die Einschränkung",
+      "eingeschränkt",
+      "uneingeschränkt"
+    ],
+    "kollokationen": [
+      "die Freiheit einschränken",
+      "stark eingeschränkt sein",
+      "den Konsum einschränken"
+    ],
+    "beispiel": "Die geringe Teilnehmerzahl schränkt die Aussagekraft der Studie deutlich ein.",
+    "luecke": {
+      "satz": "Wer chronisch krank ist, ist im Alltag oft stark ___.",
+      "loesung": "eingeschränkt",
+      "optionen": [
+        "eingeschenkt",
+        "eingeschränkt",
+        "eingeschätzt",
+        "eingeschaltet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0478",
+    "wort": "beurteilen",
+    "wortart": "Verb",
+    "formen": "beurteilt, beurteilte, hat beurteilt",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Sich eine begründete Meinung über die Qualität von etwas bilden.",
+    "synonyme": [
+      "bewerten",
+      "einschätzen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Urteil",
+      "die Beurteilung",
+      "urteilen"
+    ],
+    "kollokationen": [
+      "kritisch beurteilen",
+      "nach Kriterien beurteilen",
+      "schwer zu beurteilen"
+    ],
+    "beispiel": "Ob die Maßnahme erfolgreich war, lässt sich erst nach einigen Jahren beurteilen.",
+    "luecke": {
+      "satz": "Die Prüfenden ___ die Texte nach Inhalt, Aufbau und sprachlicher Korrektheit.",
+      "loesung": "beurteilen",
+      "optionen": [
+        "beurteilen",
+        "beurkunden",
+        "beurlauben",
+        "beunruhigen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0479",
+    "wort": "bewerten",
+    "wortart": "Verb",
+    "formen": "bewertet, bewertete, hat bewertet",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Den Wert oder die Qualität von etwas festlegen, z. B. mit einer Note.",
+    "synonyme": [
+      "benoten",
+      "beurteilen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Wert",
+      "die Bewertung",
+      "wertvoll"
+    ],
+    "kollokationen": [
+      "positiv bewerten",
+      "eine Leistung bewerten",
+      "etwas als Erfolg bewerten"
+    ],
+    "beispiel": "Die meisten Befragten bewerten das neue Lehrangebot als hilfreich.",
+    "luecke": {
+      "satz": "Die mündliche Prüfung wird von zwei Personen unabhängig voneinander ___.",
+      "loesung": "bewertet",
+      "optionen": [
+        "bewirtet",
+        "bewohnt",
+        "beworben",
+        "bewertet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0480",
+    "wort": "erfordern",
+    "wortart": "Verb",
+    "formen": "erfordert, erforderte, hat erfordert",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Etwas nötig machen.",
+    "synonyme": [
+      "verlangen",
+      "voraussetzen",
+      "benötigen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "erforderlich",
+      "das Erfordernis",
+      "fordern"
+    ],
+    "kollokationen": [
+      "viel Zeit erfordern",
+      "Geduld erfordern",
+      "Die Lage erfordert schnelles Handeln."
+    ],
+    "beispiel": "Die Energiewende erfordert hohe Investitionen in Netze und Speicher.",
+    "luecke": {
+      "satz": "Ein Studium neben dem Beruf ___ viel Disziplin und ein gutes Zeitmanagement.",
+      "loesung": "erfordert",
+      "optionen": [
+        "erforscht",
+        "erfindet",
+        "erfordert",
+        "erfreut"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0481",
+    "wort": "bewirken",
+    "wortart": "Verb",
+    "formen": "bewirkt, bewirkte, hat bewirkt",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Eine Wirkung oder ein Ergebnis hervorbringen.",
+    "synonyme": [
+      "herbeiführen",
+      "erreichen",
+      "verursachen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Wirkung",
+      "wirksam",
+      "wirken"
+    ],
+    "kollokationen": [
+      "eine Veränderung bewirken",
+      "das Gegenteil bewirken",
+      "wenig bewirken"
+    ],
+    "beispiel": "Strenge Verbote bewirken manchmal das Gegenteil dessen, was beabsichtigt war.",
+    "luecke": {
+      "satz": "Die Kampagne hat ___, dass deutlich mehr Menschen ihren Müll trennen.",
+      "loesung": "bewirkt",
+      "optionen": [
+        "beworben",
+        "bewirkt",
+        "bewirtet",
+        "bewacht"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0482",
+    "wort": "thematisieren",
+    "wortart": "Verb",
+    "formen": "thematisiert, thematisierte, hat thematisiert",
+    "thema": "medien_desinformation",
+    "register": "schriftlich",
+    "erklaerung": "Etwas zum Thema einer Diskussion oder eines Textes machen.",
+    "synonyme": [
+      "ansprechen",
+      "aufgreifen",
+      "behandeln"
+    ],
+    "antonyme": [
+      "ausklammern",
+      "verschweigen"
+    ],
+    "wortfamilie": [
+      "das Thema",
+      "thematisch",
+      "die Thematik"
+    ],
+    "kollokationen": [
+      "ein Problem öffentlich thematisieren",
+      "in den Medien thematisiert werden"
+    ],
+    "beispiel": "Der Dokumentarfilm thematisiert, wie schnell sich Falschmeldungen in sozialen Netzwerken verbreiten.",
+    "luecke": {
+      "satz": "Die Folgen von Deepfakes werden in den Nachrichten bislang kaum ___.",
+      "loesung": "thematisiert",
+      "optionen": [
+        "thematisiert",
+        "theoretisiert",
+        "trainiert",
+        "therapiert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0483",
+    "wort": "aufgreifen",
+    "wortart": "Verb",
+    "formen": "greift auf, griff auf, hat aufgegriffen",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Ein Thema oder eine Idee (wieder) ansprechen und weiterbehandeln.",
+    "synonyme": [
+      "thematisieren",
+      "aufnehmen"
+    ],
+    "antonyme": [
+      "übergehen"
+    ],
+    "wortfamilie": [
+      "greifen",
+      "der Griff"
+    ],
+    "kollokationen": [
+      "eine Idee aufgreifen",
+      "ein Thema erneut aufgreifen",
+      "einen Vorschlag aufgreifen"
+    ],
+    "beispiel": "Der Redner greift am Ende noch einmal die Frage aus der Einleitung auf.",
+    "luecke": {
+      "satz": "Die Regierung hat den Vorschlag der Studierendenvertretung ___ und in ihr Programm aufgenommen.",
+      "loesung": "aufgegriffen",
+      "optionen": [
+        "angegriffen",
+        "vergriffen",
+        "eingegriffen",
+        "aufgegriffen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0484",
+    "wort": "zusammenfassen",
+    "wortart": "Verb",
+    "formen": "fasst zusammen, fasste zusammen, hat zusammengefasst",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Das Wichtigste kurz wiedergeben.",
+    "synonyme": [
+      "resümieren"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Zusammenfassung",
+      "zusammenfassend"
+    ],
+    "kollokationen": [
+      "kurz zusammenfassen",
+      "die Ergebnisse zusammenfassen",
+      "Zusammenfassend lässt sich sagen, dass …"
+    ],
+    "beispiel": "Am Ende des Vortrags sollte man die wichtigsten Ergebnisse noch einmal kurz zusammenfassen.",
+    "luecke": {
+      "satz": "Wenn man die Ergebnisse der Studie kurz ___, ergibt sich ein eher gemischtes Bild.",
+      "loesung": "zusammenfasst",
+      "optionen": [
+        "zusammenstößt",
+        "zusammenbricht",
+        "zusammenfasst",
+        "zusammenzuckt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0485",
+    "wort": "beleuchten",
+    "wortart": "Verb",
+    "formen": "beleuchtet, beleuchtete, hat beleuchtet",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Ein Thema genau betrachten und von verschiedenen Seiten untersuchen.",
+    "synonyme": [
+      "untersuchen",
+      "betrachten"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Licht",
+      "die Beleuchtung"
+    ],
+    "kollokationen": [
+      "ein Thema kritisch beleuchten",
+      "von allen Seiten beleuchten",
+      "näher beleuchten"
+    ],
+    "beispiel": "Der Artikel beleuchtet die Frage, welche Rolle Algorithmen bei Bewerbungsverfahren spielen.",
+    "luecke": {
+      "satz": "Im Hauptteil möchte ich das Problem aus wirtschaftlicher und aus sozialer Sicht ___.",
+      "loesung": "beleuchten",
+      "optionen": [
+        "beleidigen",
+        "beleuchten",
+        "belauschen",
+        "belächeln"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0486",
+    "wort": "befürworten",
+    "wortart": "Verb",
+    "formen": "befürwortet, befürwortete, hat befürwortet",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Für etwas sein und es unterstützen.",
+    "synonyme": [
+      "unterstützen",
+      "gutheißen"
+    ],
+    "antonyme": [
+      "ablehnen"
+    ],
+    "wortfamilie": [
+      "der Befürworter",
+      "die Befürwortung"
+    ],
+    "kollokationen": [
+      "einen Vorschlag befürworten",
+      "eine Reform ausdrücklich befürworten"
+    ],
+    "beispiel": "Eine knappe Mehrheit der Befragten befürwortet einen verpflichtenden Ganztagsunterricht.",
+    "luecke": {
+      "satz": "Während viele Eltern das Handyverbot an Schulen ___, halten es viele Jugendliche für übertrieben.",
+      "loesung": "befürworten",
+      "optionen": [
+        "befürworten",
+        "befürchten",
+        "befreien",
+        "befahren"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0487",
+    "wort": "ablehnen",
+    "wortart": "Verb",
+    "formen": "lehnt ab, lehnte ab, hat abgelehnt",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Nein zu etwas sagen; etwas nicht akzeptieren.",
+    "synonyme": [
+      "zurückweisen",
+      "verwerfen"
+    ],
+    "antonyme": [
+      "annehmen",
+      "zustimmen",
+      "befürworten"
+    ],
+    "wortfamilie": [
+      "die Ablehnung",
+      "ablehnend"
+    ],
+    "kollokationen": [
+      "einen Antrag ablehnen",
+      "entschieden ablehnen",
+      "eine ablehnende Haltung"
+    ],
+    "beispiel": "Der Antrag auf Verlängerung der Abgabefrist wurde ohne Begründung abgelehnt.",
+    "luecke": {
+      "satz": "Obwohl die Gewerkschaft das Angebot zunächst ___ hatte, kam es später doch zu einer Einigung.",
+      "loesung": "abgelehnt",
+      "optionen": [
+        "abgelenkt",
+        "abgeleitet",
+        "abgelegt",
+        "abgelehnt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0488",
+    "wort": "verstärken",
+    "wortart": "Verb",
+    "formen": "verstärkt, verstärkte, hat verstärkt",
+    "thema": "medien_desinformation",
+    "register": "neutral",
+    "erklaerung": "Etwas stärker oder intensiver machen.",
+    "synonyme": [
+      "intensivieren",
+      "steigern"
+    ],
+    "antonyme": [
+      "abschwächen"
+    ],
+    "wortfamilie": [
+      "stark",
+      "die Verstärkung",
+      "der Verstärker"
+    ],
+    "kollokationen": [
+      "Vorurteile verstärken",
+      "die Bemühungen verstärken",
+      "verstärkt auftreten"
+    ],
+    "beispiel": "Algorithmen in sozialen Netzwerken können bestehende Meinungen und Vorurteile verstärken.",
+    "luecke": {
+      "satz": "Die Polizei will ihre Kontrollen an Unfallschwerpunkten deutlich ___.",
+      "loesung": "verstärken",
+      "optionen": [
+        "versteigern",
+        "verstecken",
+        "verstärken",
+        "verstehen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0489",
+    "wort": "vermeiden",
+    "wortart": "Verb",
+    "formen": "vermeidet, vermied, hat vermieden",
+    "thema": "klima_nachhaltigkeit",
+    "register": "neutral",
+    "erklaerung": "Dafür sorgen, dass etwas Unerwünschtes nicht passiert.",
+    "synonyme": [
+      "umgehen",
+      "verhindern"
+    ],
+    "antonyme": [
+      "herbeiführen"
+    ],
+    "wortfamilie": [
+      "die Vermeidung",
+      "vermeidbar",
+      "unvermeidlich"
+    ],
+    "kollokationen": [
+      "Fehler vermeiden",
+      "Müll vermeiden",
+      "sich nicht vermeiden lassen"
+    ],
+    "beispiel": "Wer Plastikverpackungen vermeidet, kann seinen Müll deutlich reduzieren.",
+    "luecke": {
+      "satz": "Durch eine sorgfältige Planung hätten viele Verzögerungen beim Bau ___ werden können.",
+      "loesung": "vermieden",
+      "optionen": [
+        "vermietet",
+        "vermieden",
+        "vermisst",
+        "vermehrt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0490",
+    "wort": "erzielen",
+    "wortart": "Verb",
+    "formen": "erzielt, erzielte, hat erzielt",
+    "thema": "wirtschaft",
+    "register": "schriftlich",
+    "erklaerung": "Ein Ergebnis oder einen Erfolg erreichen.",
+    "synonyme": [
+      "erreichen",
+      "erlangen"
+    ],
+    "antonyme": [
+      "verfehlen"
+    ],
+    "wortfamilie": [
+      "das Ziel",
+      "zielen"
+    ],
+    "kollokationen": [
+      "Fortschritte erzielen",
+      "einen Gewinn erzielen",
+      "eine Einigung erzielen"
+    ],
+    "beispiel": "Bei den Verhandlungen konnte bislang keine Einigung erzielt werden.",
+    "luecke": {
+      "satz": "Das Unternehmen hat im vergangenen Jahr einen Rekordgewinn ___.",
+      "loesung": "erzielt",
+      "optionen": [
+        "erzielt",
+        "erzogen",
+        "erzürnt",
+        "erzählt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0491",
+    "wort": "steigern",
+    "wortart": "Verb",
+    "formen": "steigert, steigerte, hat gesteigert",
+    "thema": "wirtschaft",
+    "register": "neutral",
+    "erklaerung": "Etwas größer, höher oder besser machen.",
+    "synonyme": [
+      "erhöhen",
+      "verbessern"
+    ],
+    "antonyme": [
+      "senken",
+      "verringern"
+    ],
+    "wortfamilie": [
+      "die Steigerung",
+      "steigen",
+      "der Anstieg"
+    ],
+    "kollokationen": [
+      "die Produktivität steigern",
+      "den Umsatz steigern",
+      "sich deutlich steigern"
+    ],
+    "beispiel": "Flexible Arbeitszeiten können die Zufriedenheit der Beschäftigten steigern.",
+    "luecke": {
+      "satz": "Durch neue Maschinen konnte der Betrieb seine Produktion um zwanzig Prozent ___.",
+      "loesung": "steigern",
+      "optionen": [
+        "steigen",
+        "stagnieren",
+        "steuern",
+        "steigern"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0492",
+    "wort": "senken",
+    "wortart": "Verb",
+    "formen": "senkt, senkte, hat gesenkt",
+    "thema": "gesundheit",
+    "register": "neutral",
+    "erklaerung": "Etwas niedriger machen, z. B. Kosten oder Werte.",
+    "synonyme": [
+      "verringern",
+      "reduzieren"
+    ],
+    "antonyme": [
+      "erhöhen",
+      "steigern",
+      "anheben"
+    ],
+    "wortfamilie": [
+      "die Senkung",
+      "sinken"
+    ],
+    "kollokationen": [
+      "die Kosten senken",
+      "den Blutdruck senken",
+      "das Risiko senken"
+    ],
+    "beispiel": "Regelmäßige Bewegung kann das Risiko für Herz-Kreislauf-Erkrankungen senken.",
+    "luecke": {
+      "satz": "Ein Medikament, das den Blutdruck zuverlässig ___, kann Schlaganfällen vorbeugen.",
+      "loesung": "senkt",
+      "optionen": [
+        "sinkt",
+        "sendet",
+        "senkt",
+        "segnet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0493",
+    "wort": "anstreben",
+    "wortart": "Verb",
+    "formen": "strebt an, strebte an, hat angestrebt",
+    "thema": "arbeitswelt",
+    "register": "schriftlich",
+    "erklaerung": "Versuchen, ein Ziel zu erreichen.",
+    "synonyme": [
+      "erstreben",
+      "verfolgen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Streben",
+      "die Bestrebung",
+      "angestrebt"
+    ],
+    "kollokationen": [
+      "einen Abschluss anstreben",
+      "eine Führungsposition anstreben",
+      "das angestrebte Ziel"
+    ],
+    "beispiel": "Viele Hochschulabsolventen streben eine unbefristete Stelle im öffentlichen Dienst an.",
+    "luecke": {
+      "satz": "Die Partei hält an dem Ziel fest, das sie seit Jahren ___: eine klimaneutrale Industrie bis 2045.",
+      "loesung": "anstrebt",
+      "optionen": [
+        "anstrengt",
+        "anstrebt",
+        "anstreicht",
+        "anstiftet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0494",
+    "wort": "bestätigen",
+    "wortart": "Verb",
+    "formen": "bestätigt, bestätigte, hat bestätigt",
+    "thema": "wissenschaft_ethik",
+    "register": "neutral",
+    "erklaerung": "Sagen oder zeigen, dass etwas richtig ist.",
+    "synonyme": [
+      "belegen",
+      "bekräftigen"
+    ],
+    "antonyme": [
+      "widerlegen",
+      "dementieren"
+    ],
+    "wortfamilie": [
+      "die Bestätigung"
+    ],
+    "kollokationen": [
+      "eine Vermutung bestätigen",
+      "den Eingang bestätigen",
+      "sich bestätigt fühlen"
+    ],
+    "beispiel": "Die neue Untersuchung bestätigt die Ergebnisse früherer Studien.",
+    "luecke": {
+      "satz": "Bisher konnte keine unabhängige Studie die Wirksamkeit des Mittels ___.",
+      "loesung": "bestätigen",
+      "optionen": [
+        "bestätigen",
+        "bestechen",
+        "bestellen",
+        "bestatten"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0495",
+    "wort": "betonen",
+    "wortart": "Verb",
+    "formen": "betont, betonte, hat betont",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Etwas besonders deutlich sagen, weil es wichtig ist.",
+    "synonyme": [
+      "hervorheben",
+      "unterstreichen"
+    ],
+    "antonyme": [
+      "herunterspielen"
+    ],
+    "wortfamilie": [
+      "die Betonung",
+      "der Ton"
+    ],
+    "kollokationen": [
+      "ausdrücklich betonen",
+      "Es sei betont, dass …",
+      "die Bedeutung von etwas betonen"
+    ],
+    "beispiel": "Die Forscherin betonte, dass die Ergebnisse noch durch weitere Studien überprüft werden müssen.",
+    "luecke": {
+      "satz": "Ich möchte an dieser Stelle noch einmal ___, dass es sich nur um vorläufige Zahlen handelt.",
+      "loesung": "betonen",
+      "optionen": [
+        "betreuen",
+        "betonieren",
+        "betören",
+        "betonen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0496",
+    "wort": "einwenden",
+    "wortart": "Verb",
+    "formen": "wendet ein, wandte ein, hat eingewandt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Ein Gegenargument nennen.",
+    "synonyme": [
+      "entgegnen",
+      "einwerfen"
+    ],
+    "antonyme": [
+      "zustimmen"
+    ],
+    "wortfamilie": [
+      "der Einwand",
+      "wenden"
+    ],
+    "kollokationen": [
+      "Kritiker wenden ein, dass …",
+      "etwas gegen einen Vorschlag einwenden",
+      "Dagegen ließe sich einwenden, dass …"
+    ],
+    "beispiel": "Gegen diese Position lässt sich einwenden, dass sie die Kosten völlig außer Acht lässt.",
+    "luecke": {
+      "satz": "Kritiker haben ___, dass die Reform vor allem Besserverdienenden nützt.",
+      "loesung": "eingewandt",
+      "optionen": [
+        "eingewandert",
+        "eingewöhnt",
+        "eingewandt",
+        "eingewiesen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0497",
+    "wort": "unterstreichen",
+    "wortart": "Verb",
+    "formen": "unterstreicht, unterstrich, hat unterstrichen",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Deutlich machen, dass etwas wichtig ist (auch: einen Strich unter ein Wort ziehen).",
+    "synonyme": [
+      "betonen",
+      "hervorheben"
+    ],
+    "antonyme": [
+      "abschwächen"
+    ],
+    "wortfamilie": [
+      "der Strich",
+      "die Unterstreichung"
+    ],
+    "kollokationen": [
+      "die Notwendigkeit unterstreichen",
+      "die Bedeutung unterstreichen",
+      "eine Aussage unterstreichen"
+    ],
+    "beispiel": "Die aktuellen Zahlen unterstreichen, wie dringend mehr Wohnraum gebraucht wird.",
+    "luecke": {
+      "satz": "Der Bericht ___ die Notwendigkeit, mehr in die Ausbildung von Lehrkräften zu investieren.",
+      "loesung": "unterstreicht",
+      "optionen": [
+        "unterschreibt",
+        "unterstreicht",
+        "unterbricht",
+        "untersagt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0498",
+    "wort": "sich verschärfen",
+    "wortart": "Verb",
+    "formen": "verschärft sich, verschärfte sich, hat sich verschärft",
+    "thema": "wohnen_stadt",
+    "register": "neutral",
+    "erklaerung": "Schlimmer oder ernster werden.",
+    "synonyme": [
+      "sich zuspitzen",
+      "sich verschlimmern"
+    ],
+    "antonyme": [
+      "sich entspannen",
+      "sich abschwächen"
+    ],
+    "wortfamilie": [
+      "scharf",
+      "die Verschärfung",
+      "verschärfen"
+    ],
+    "kollokationen": [
+      "Die Lage verschärft sich.",
+      "Der Wohnungsmangel verschärft sich.",
+      "sich weiter verschärfen"
+    ],
+    "beispiel": "In vielen Universitätsstädten hat sich die Wohnungsnot in den letzten Jahren weiter verschärft.",
+    "luecke": {
+      "satz": "Wenn nicht mehr gebaut wird, wird sich der Mangel an bezahlbaren Wohnungen weiter ___.",
+      "loesung": "verschärfen",
+      "optionen": [
+        "verschärfen",
+        "verschenken",
+        "verschieben",
+        "verschaffen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0499",
+    "wort": "sich abzeichnen",
+    "wortart": "Verb",
+    "formen": "zeichnet sich ab, zeichnete sich ab, hat sich abgezeichnet",
+    "thema": "demografie",
+    "register": "schriftlich",
+    "erklaerung": "Langsam sichtbar oder erkennbar werden.",
+    "synonyme": [
+      "sich andeuten",
+      "sich ankündigen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Zeichen",
+      "zeichnen"
+    ],
+    "kollokationen": [
+      "Ein Trend zeichnet sich ab.",
+      "Es zeichnet sich ab, dass …",
+      "sich deutlich abzeichnen"
+    ],
+    "beispiel": "Schon heute zeichnet sich ab, dass in vielen Regionen Pflegekräfte fehlen werden.",
+    "luecke": {
+      "satz": "Ein Ende des Bevölkerungsrückgangs auf dem Land hat sich bisher nicht ___.",
+      "loesung": "abgezeichnet",
+      "optionen": [
+        "ausgezeichnet",
+        "abgezahlt",
+        "aufgezeichnet",
+        "abgezeichnet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0500",
+    "wort": "sich etablieren",
+    "wortart": "Verb",
+    "formen": "etabliert sich, etablierte sich, hat sich etabliert",
+    "thema": "ki_digitalisierung",
+    "register": "schriftlich",
+    "erklaerung": "Sich einen festen Platz schaffen und allgemein anerkannt werden.",
+    "synonyme": [
+      "sich durchsetzen",
+      "Fuß fassen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "etabliert",
+      "die Etablierung"
+    ],
+    "kollokationen": [
+      "sich am Markt etablieren",
+      "sich als Standard etablieren",
+      "eine etablierte Methode"
+    ],
+    "beispiel": "Videokonferenzen haben sich in vielen Unternehmen als fester Bestandteil des Arbeitsalltags etabliert.",
+    "luecke": {
+      "satz": "Es ist noch offen, ob sich KI-gestützte Tutoren an den Hochschulen dauerhaft ___ werden.",
+      "loesung": "etablieren",
+      "optionen": [
+        "eliminieren",
+        "emigrieren",
+        "etablieren",
+        "evaluieren"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0501",
+    "wort": "sich bewähren",
+    "wortart": "Verb",
+    "formen": "bewährt sich, bewährte sich, hat sich bewährt",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Zeigen, dass man oder etwas gut geeignet und zuverlässig ist.",
+    "synonyme": [
+      "sich als geeignet erweisen"
+    ],
+    "antonyme": [
+      "versagen"
+    ],
+    "wortfamilie": [
+      "bewährt",
+      "die Bewährung"
+    ],
+    "kollokationen": [
+      "sich in der Praxis bewähren",
+      "eine bewährte Methode",
+      "sich als nützlich bewähren"
+    ],
+    "beispiel": "Das Konzept des Lerntagebuchs hat sich in vielen Kursen bewährt.",
+    "luecke": {
+      "satz": "Ob sich das neue Verfahren auch im Alltag der Kliniken ___, muss sich erst noch zeigen.",
+      "loesung": "bewährt",
+      "optionen": [
+        "bewahrt",
+        "bewährt",
+        "bewirbt",
+        "bewegt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0502",
+    "wort": "überwiegen",
+    "wortart": "Verb",
+    "formen": "überwiegt, überwog, hat überwogen",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Stärker, größer oder wichtiger sein als etwas anderes.",
+    "synonyme": [
+      "vorherrschen",
+      "dominieren"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "überwiegend",
+      "das Gewicht"
+    ],
+    "kollokationen": [
+      "Die Vorteile überwiegen.",
+      "überwiegend positiv"
+    ],
+    "beispiel": "Meiner Ansicht nach überwiegen die Vorteile des digitalen Unterrichts deutlich.",
+    "luecke": {
+      "satz": "Insgesamt haben in der Befragung die kritischen Stimmen ___.",
+      "loesung": "überwogen",
+      "optionen": [
+        "überwogen",
+        "überwunden",
+        "überzogen",
+        "überwiesen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0503",
+    "wort": "bemängeln",
+    "wortart": "Verb",
+    "formen": "bemängelt, bemängelte, hat bemängelt",
+    "thema": "bildung_hochschule",
+    "register": "schriftlich",
+    "erklaerung": "Sagen, dass etwas schlecht oder fehlerhaft ist.",
+    "synonyme": [
+      "kritisieren",
+      "beanstanden"
+    ],
+    "antonyme": [
+      "loben"
+    ],
+    "wortfamilie": [
+      "der Mangel",
+      "mangelhaft"
+    ],
+    "kollokationen": [
+      "fehlende Transparenz bemängeln",
+      "Kritiker bemängeln, dass …"
+    ],
+    "beispiel": "Die Gutachter bemängeln, dass die Stichprobe zu klein gewählt wurde.",
+    "luecke": {
+      "satz": "Viele Studierende ___ die schlechte Ausstattung der Bibliothek.",
+      "loesung": "bemängeln",
+      "optionen": [
+        "bemühen",
+        "bemalen",
+        "bemannen",
+        "bemängeln"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0504",
+    "wort": "erfassen",
+    "wortart": "Verb",
+    "formen": "erfasst, erfasste, hat erfasst",
+    "thema": "ki_digitalisierung",
+    "register": "schriftlich",
+    "erklaerung": "Daten sammeln und speichern; auch: etwas verstehen.",
+    "synonyme": [
+      "registrieren",
+      "aufnehmen",
+      "begreifen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Erfassung",
+      "fassen"
+    ],
+    "kollokationen": [
+      "Daten erfassen",
+      "statistisch erfassen",
+      "den Kern eines Problems erfassen"
+    ],
+    "beispiel": "Smartwatches erfassen rund um die Uhr Daten über Puls und Schlaf ihrer Nutzer.",
+    "luecke": {
+      "satz": "Viele Fälle von Cybermobbing werden statistisch gar nicht ___.",
+      "loesung": "erfasst",
+      "optionen": [
+        "erfunden",
+        "erfahren",
+        "erfasst",
+        "erfüllt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0505",
+    "wort": "ermitteln",
+    "wortart": "Verb",
+    "formen": "ermittelt, ermittelte, hat ermittelt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Durch Untersuchen oder Rechnen etwas herausfinden.",
+    "synonyme": [
+      "feststellen",
+      "herausfinden",
+      "bestimmen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Ermittlung",
+      "der Ermittler"
+    ],
+    "kollokationen": [
+      "den Durchschnitt ermitteln",
+      "die Ursachen ermitteln",
+      "Die Polizei ermittelt."
+    ],
+    "beispiel": "Mithilfe eines Fragebogens wurde ermittelt, wie viel Zeit Jugendliche täglich online verbringen.",
+    "luecke": {
+      "satz": "Die Forschenden haben die durchschnittliche Wartezeit auf einen Therapieplatz ___.",
+      "loesung": "ermittelt",
+      "optionen": [
+        "ermahnt",
+        "ermittelt",
+        "ermüdet",
+        "ermutigt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0506",
+    "wort": "belasten",
+    "wortart": "Verb",
+    "formen": "belastet, belastete, hat belastet",
+    "thema": "gesundheit",
+    "register": "neutral",
+    "erklaerung": "Für jemanden oder etwas eine Last, ein Problem oder einen Schaden sein.",
+    "synonyme": [
+      "beanspruchen",
+      "bedrücken"
+    ],
+    "antonyme": [
+      "entlasten"
+    ],
+    "wortfamilie": [
+      "die Last",
+      "die Belastung",
+      "belastbar"
+    ],
+    "kollokationen": [
+      "die Umwelt belasten",
+      "psychisch belastet sein",
+      "den Haushalt belasten"
+    ],
+    "beispiel": "Dauerhafter Lärm belastet nicht nur das Gehör, sondern auch das Herz-Kreislauf-System.",
+    "luecke": {
+      "satz": "Schichtarbeit kann die Gesundheit auf Dauer stark ___.",
+      "loesung": "belasten",
+      "optionen": [
+        "belasten",
+        "belassen",
+        "belauschen",
+        "belohnen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0507",
+    "wort": "verfolgen",
+    "wortart": "Verb",
+    "formen": "verfolgt, verfolgte, hat verfolgt",
+    "thema": "migration_interkulturalitaet",
+    "register": "neutral",
+    "erklaerung": "Ein Ziel oder eine Absicht haben und versuchen, es zu erreichen; auch: eine Entwicklung beobachten.",
+    "synonyme": [
+      "anstreben",
+      "beobachten"
+    ],
+    "antonyme": [
+      "aufgeben"
+    ],
+    "wortfamilie": [
+      "die Verfolgung",
+      "folgen"
+    ],
+    "kollokationen": [
+      "ein Ziel verfolgen",
+      "eine Strategie verfolgen",
+      "eine Debatte aufmerksam verfolgen"
+    ],
+    "beispiel": "Mit der Reform verfolgt die Regierung das Ziel, mehr ausländische Fachkräfte zu gewinnen.",
+    "luecke": {
+      "satz": "Welche Absicht ___ der Autor mit diesem provokanten Einstieg?",
+      "loesung": "verfolgt",
+      "optionen": [
+        "verfügt",
+        "verführt",
+        "verfehlt",
+        "verfolgt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0508",
+    "wort": "aufzeigen",
+    "wortart": "Verb",
+    "formen": "zeigt auf, zeigte auf, hat aufgezeigt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Deutlich zeigen oder auf etwas hinweisen.",
+    "synonyme": [
+      "darlegen",
+      "verdeutlichen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "zeigen",
+      "das Zeichen"
+    ],
+    "kollokationen": [
+      "Lösungswege aufzeigen",
+      "Probleme aufzeigen",
+      "Perspektiven aufzeigen"
+    ],
+    "beispiel": "Die Studie zeigt Wege auf, wie Hochschulen Studienabbrüche verringern können.",
+    "luecke": {
+      "satz": "Im letzten Teil meines Vortrags möchte ich mögliche Lösungen ___.",
+      "loesung": "aufzeigen",
+      "optionen": [
+        "aufziehen",
+        "aufzehren",
+        "aufzeigen",
+        "aufzwingen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0509",
+    "wort": "heranziehen",
+    "wortart": "Verb",
+    "formen": "zieht heran, zog heran, hat herangezogen",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Etwas als Quelle, Beispiel oder Hilfe benutzen.",
+    "synonyme": [
+      "hinzuziehen",
+      "verwenden"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "ziehen"
+    ],
+    "kollokationen": [
+      "Daten zum Vergleich heranziehen",
+      "eine Quelle heranziehen",
+      "als Beleg heranziehen"
+    ],
+    "beispiel": "Für die Analyse wurden Daten aus drei Jahrzehnten herangezogen.",
+    "luecke": {
+      "satz": "Als Beleg für seine These hat der Autor mehrere Langzeitstudien ___.",
+      "loesung": "herangezogen",
+      "optionen": [
+        "hereingezogen",
+        "herangezogen",
+        "heraufgezogen",
+        "herumgezogen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0510",
+    "wort": "einschätzen",
+    "wortart": "Verb",
+    "formen": "schätzt ein, schätzte ein, hat eingeschätzt",
+    "thema": "mobilitaet",
+    "register": "neutral",
+    "erklaerung": "Sich eine Meinung bilden, wie etwas ist oder sich entwickeln wird.",
+    "synonyme": [
+      "beurteilen",
+      "bewerten"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Einschätzung",
+      "schätzen"
+    ],
+    "kollokationen": [
+      "eine Lage richtig einschätzen",
+      "das Risiko einschätzen",
+      "sich selbst realistisch einschätzen"
+    ],
+    "beispiel": "Fachleute schätzen die Chancen, dass sich E-Autos auf dem Land schnell durchsetzen, eher gering ein.",
+    "luecke": {
+      "satz": "Viele Autofahrer haben die Kosten für ein E-Auto zunächst zu hoch ___.",
+      "loesung": "eingeschätzt",
+      "optionen": [
+        "eingeschätzt",
+        "eingeschenkt",
+        "eingeschult",
+        "eingeschaltet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0511",
+    "wort": "fordern",
+    "wortart": "Verb",
+    "formen": "fordert, forderte, hat gefordert",
+    "thema": "gleichberechtigung_diversitaet",
+    "register": "neutral",
+    "erklaerung": "Deutlich sagen, dass man etwas haben will oder dass etwas geschehen muss.",
+    "synonyme": [
+      "verlangen"
+    ],
+    "antonyme": [
+      "verzichten"
+    ],
+    "wortfamilie": [
+      "die Forderung",
+      "herausfordern",
+      "die Herausforderung"
+    ],
+    "kollokationen": [
+      "gleichen Lohn fordern",
+      "Konsequenzen fordern",
+      "lautstark fordern"
+    ],
+    "beispiel": "Frauenverbände fordern seit Jahren gleichen Lohn für gleichwertige Arbeit.",
+    "luecke": {
+      "satz": "Die Gewerkschaft ___ von der Regierung, dass Frauen und Männer gleich bezahlt werden.",
+      "loesung": "fordert",
+      "optionen": [
+        "fördert",
+        "forscht",
+        "folgert",
+        "fordert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0512",
+    "wort": "untergraben",
+    "wortart": "Verb",
+    "formen": "untergräbt, untergrub, hat untergraben",
+    "thema": "medien_desinformation",
+    "register": "schriftlich",
+    "erklaerung": "Etwas langsam und oft unbemerkt schwächen oder zerstören.",
+    "synonyme": [
+      "aushöhlen",
+      "schwächen"
+    ],
+    "antonyme": [
+      "stärken",
+      "festigen"
+    ],
+    "wortfamilie": [
+      "graben"
+    ],
+    "kollokationen": [
+      "das Vertrauen untergraben",
+      "die Glaubwürdigkeit untergraben",
+      "die Demokratie untergraben"
+    ],
+    "beispiel": "Gezielte Desinformation kann das Vertrauen in demokratische Institutionen untergraben.",
+    "luecke": {
+      "satz": "Ständige Falschmeldungen haben die Glaubwürdigkeit vieler Onlineportale ___.",
+      "loesung": "untergraben",
+      "optionen": [
+        "untergetaucht",
+        "untergegangen",
+        "untergraben",
+        "unterhalten"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0513",
+    "wort": "vorantreiben",
+    "wortart": "Verb",
+    "formen": "treibt voran, trieb voran, hat vorangetrieben",
+    "thema": "ki_digitalisierung",
+    "register": "schriftlich",
+    "erklaerung": "Dafür sorgen, dass sich etwas schneller entwickelt.",
+    "synonyme": [
+      "beschleunigen",
+      "forcieren"
+    ],
+    "antonyme": [
+      "bremsen",
+      "verzögern"
+    ],
+    "wortfamilie": [
+      "treiben",
+      "voran"
+    ],
+    "kollokationen": [
+      "die Digitalisierung vorantreiben",
+      "ein Projekt vorantreiben",
+      "die Forschung vorantreiben"
+    ],
+    "beispiel": "Die Pandemie hat die Digitalisierung der Schulen deutlich vorangetrieben.",
+    "luecke": {
+      "satz": "Der Staat sollte den Ausbau des Glasfasernetzes auf dem Land stärker ___.",
+      "loesung": "vorantreiben",
+      "optionen": [
+        "vorausahnen",
+        "vorantreiben",
+        "vorenthalten",
+        "vortäuschen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0514",
+    "wort": "gefährden",
+    "wortart": "Verb",
+    "formen": "gefährdet, gefährdete, hat gefährdet",
+    "thema": "klima_nachhaltigkeit",
+    "register": "neutral",
+    "erklaerung": "Etwas oder jemanden in Gefahr bringen.",
+    "synonyme": [
+      "bedrohen",
+      "aufs Spiel setzen"
+    ],
+    "antonyme": [
+      "schützen",
+      "sichern"
+    ],
+    "wortfamilie": [
+      "die Gefahr",
+      "gefährlich",
+      "die Gefährdung"
+    ],
+    "kollokationen": [
+      "die Gesundheit gefährden",
+      "Arbeitsplätze gefährden",
+      "vom Aussterben gefährdet"
+    ],
+    "beispiel": "Der Verlust von Lebensräumen gefährdet viele Tier- und Pflanzenarten.",
+    "luecke": {
+      "satz": "Wer betrunken Auto fährt, ___ nicht nur sich selbst, sondern auch andere.",
+      "loesung": "gefährdet",
+      "optionen": [
+        "gefährdet",
+        "gefällt",
+        "begleitet",
+        "befährt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0515",
+    "wort": "beschleunigen",
+    "wortart": "Verb",
+    "formen": "beschleunigt, beschleunigte, hat beschleunigt",
+    "thema": "mobilitaet",
+    "register": "neutral",
+    "erklaerung": "Etwas schneller machen.",
+    "synonyme": [
+      "vorantreiben",
+      "forcieren"
+    ],
+    "antonyme": [
+      "verlangsamen",
+      "bremsen",
+      "verzögern"
+    ],
+    "wortfamilie": [
+      "schnell",
+      "die Beschleunigung"
+    ],
+    "kollokationen": [
+      "einen Prozess beschleunigen",
+      "ein Verfahren beschleunigen",
+      "sich beschleunigen"
+    ],
+    "beispiel": "Digitale Anträge sollen die Genehmigung neuer Bahnstrecken beschleunigen.",
+    "luecke": {
+      "satz": "Durch den Ausbau der Ladestationen könnte der Umstieg auf E-Autos deutlich ___ werden.",
+      "loesung": "beschleunigt",
+      "optionen": [
+        "beschlossen",
+        "beschlagnahmt",
+        "beschützt",
+        "beschleunigt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0516",
+    "wort": "ausschöpfen",
+    "wortart": "Verb",
+    "formen": "schöpft aus, schöpfte aus, hat ausgeschöpft",
+    "thema": "arbeitswelt",
+    "register": "schriftlich",
+    "erklaerung": "Etwas vollständig nutzen.",
+    "synonyme": [
+      "voll nutzen",
+      "ausnutzen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "schöpfen"
+    ],
+    "kollokationen": [
+      "das Potenzial ausschöpfen",
+      "alle Möglichkeiten ausschöpfen",
+      "Ressourcen ausschöpfen"
+    ],
+    "beispiel": "Viele Unternehmen schöpfen das Potenzial älterer Beschäftigter nicht aus.",
+    "luecke": {
+      "satz": "Bevor man Personal entlässt, sollten alle anderen Möglichkeiten ___ werden.",
+      "loesung": "ausgeschöpft",
+      "optionen": [
+        "ausgeschüttet",
+        "ausgeschlafen",
+        "ausgeschöpft",
+        "ausgeschieden"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0517",
+    "wort": "berücksichtigen",
+    "wortart": "Verb",
+    "formen": "berücksichtigt, berücksichtigte, hat berücksichtigt",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "An etwas denken und es bei einer Entscheidung oder Bewertung beachten.",
+    "synonyme": [
+      "beachten",
+      "einbeziehen"
+    ],
+    "antonyme": [
+      "außer Acht lassen",
+      "vernachlässigen"
+    ],
+    "wortfamilie": [
+      "die Berücksichtigung",
+      "die Rücksicht"
+    ],
+    "kollokationen": [
+      "die Interessen aller berücksichtigen",
+      "bei der Planung berücksichtigen",
+      "unter Berücksichtigung von …"
+    ],
+    "beispiel": "Bei der Planung neuer Wohngebiete müssen auch die Bedürfnisse älterer Menschen berücksichtigt werden.",
+    "luecke": {
+      "satz": "Eine gute Erörterung ___ auch die Argumente der Gegenseite.",
+      "loesung": "berücksichtigt",
+      "optionen": [
+        "berauscht",
+        "berücksichtigt",
+        "berechtigt",
+        "berät"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0518",
+    "wort": "nachvollziehen",
+    "wortart": "Verb",
+    "formen": "vollzieht nach, vollzog nach, hat nachvollzogen",
+    "thema": "allgemein_akademisch",
+    "register": "neutral",
+    "erklaerung": "Die Gedanken oder Gründe eines anderen verstehen können.",
+    "synonyme": [
+      "verstehen",
+      "begreifen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "nachvollziehbar",
+      "vollziehen"
+    ],
+    "kollokationen": [
+      "eine Entscheidung nachvollziehen",
+      "gut nachvollziehbar",
+      "Ich kann nachvollziehen, dass …"
+    ],
+    "beispiel": "Man kann gut nachvollziehen, warum viele Eltern sich Sorgen um die Bildschirmzeit ihrer Kinder machen.",
+    "luecke": {
+      "satz": "Der Gedankengang des Autors lässt sich ohne Fachwissen kaum ___.",
+      "loesung": "nachvollziehen",
+      "optionen": [
+        "nachvollziehen",
+        "nachziehen",
+        "nachlassen",
+        "nachholen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0519",
+    "wort": "entkräften",
+    "wortart": "Verb",
+    "formen": "entkräftet, entkräftete, hat entkräftet",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Zeigen, dass ein Argument oder Vorwurf nicht stimmt oder schwach ist.",
+    "synonyme": [
+      "widerlegen",
+      "zurückweisen"
+    ],
+    "antonyme": [
+      "bestätigen",
+      "untermauern"
+    ],
+    "wortfamilie": [
+      "die Kraft",
+      "die Entkräftung"
+    ],
+    "kollokationen": [
+      "ein Argument entkräften",
+      "einen Vorwurf entkräften",
+      "Bedenken entkräften"
+    ],
+    "beispiel": "Mit aktuellen Zahlen gelingt es dem Verfasser, das wichtigste Gegenargument zu entkräften.",
+    "luecke": {
+      "satz": "Die neuen Messdaten haben den Verdacht, das Wasser sei verunreinigt, eindeutig ___.",
+      "loesung": "entkräftet",
+      "optionen": [
+        "entlastet",
+        "entfernt",
+        "entfaltet",
+        "entkräftet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0520",
+    "wort": "konkretisieren",
+    "wortart": "Verb",
+    "formen": "konkretisiert, konkretisierte, hat konkretisiert",
+    "thema": "allgemein_akademisch",
+    "register": "mündlich",
+    "erklaerung": "Etwas genauer und deutlicher beschreiben.",
+    "synonyme": [
+      "präzisieren",
+      "verdeutlichen"
+    ],
+    "antonyme": [
+      "verallgemeinern"
+    ],
+    "wortfamilie": [
+      "konkret",
+      "die Konkretisierung"
+    ],
+    "kollokationen": [
+      "Pläne konkretisieren",
+      "einen Vorschlag konkretisieren",
+      "an einem Beispiel konkretisieren"
+    ],
+    "beispiel": "Die Regierung will ihre Pläne für eine Reform der Pflegeversicherung bis zum Herbst konkretisieren.",
+    "luecke": {
+      "satz": "Könnten Sie Ihren Vorschlag etwas ___? Mir ist noch nicht klar, wie das funktionieren soll.",
+      "loesung": "konkretisieren",
+      "optionen": [
+        "kontrollieren",
+        "konkurrieren",
+        "konkretisieren",
+        "konzentrieren"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0521",
+    "wort": "zur Verfügung stellen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Jemandem etwas geben, damit er es benutzen kann.",
+    "synonyme": [
+      "bereitstellen",
+      "anbieten"
+    ],
+    "antonyme": [
+      "vorenthalten",
+      "entziehen"
+    ],
+    "wortfamilie": [
+      "die Verfügung",
+      "verfügen über + A"
+    ],
+    "kollokationen": [
+      "Mittel zur Verfügung stellen",
+      "kostenlos zur Verfügung stellen",
+      "jemandem Daten zur Verfügung stellen"
+    ],
+    "beispiel": "Der Bund stellt den Ländern zusätzliche Mittel für den Ausbau von Kitas zur Verfügung.",
+    "luecke": {
+      "satz": "Die Bibliothek ___ den Studierenden auch abends Arbeitsplätze zur Verfügung.",
+      "loesung": "stellt",
+      "optionen": [
+        "legt",
+        "setzt",
+        "stellt",
+        "gibt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0522",
+    "wort": "infrage stellen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "wissenschaft_ethik",
+    "register": "schriftlich",
+    "erklaerung": "Daran zweifeln, ob etwas richtig oder gültig ist (auch: in Frage stellen).",
+    "synonyme": [
+      "anzweifeln",
+      "bezweifeln"
+    ],
+    "antonyme": [
+      "bestätigen"
+    ],
+    "wortfamilie": [
+      "die Frage",
+      "fraglich",
+      "fragwürdig"
+    ],
+    "kollokationen": [
+      "etwas grundsätzlich infrage stellen",
+      "die Ergebnisse infrage stellen",
+      "die Glaubwürdigkeit infrage stellen"
+    ],
+    "beispiel": "Kritiker stellen die Aussagekraft der Umfrage infrage, weil die Stichprobe sehr klein war.",
+    "luecke": {
+      "satz": "Die neuen Messdaten ___ die bisherige Theorie grundlegend infrage.",
+      "loesung": "stellen",
+      "optionen": [
+        "stellen",
+        "setzen",
+        "legen",
+        "bringen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0523",
+    "wort": "Kritik üben an + D",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Etwas deutlich und meist öffentlich kritisieren.",
+    "synonyme": [
+      "kritisieren",
+      "bemängeln",
+      "beanstanden"
+    ],
+    "antonyme": [
+      "loben"
+    ],
+    "wortfamilie": [
+      "die Kritik",
+      "kritisch",
+      "kritisieren"
+    ],
+    "kollokationen": [
+      "scharfe Kritik üben an + D",
+      "öffentlich Kritik üben",
+      "Kritik an der Regierung üben"
+    ],
+    "beispiel": "Umweltverbände üben scharfe Kritik an den geplanten Lockerungen beim Naturschutz.",
+    "luecke": {
+      "satz": "Mehrere Fachverbände haben deutliche Kritik an dem Gesetzentwurf ___.",
+      "loesung": "geübt",
+      "optionen": [
+        "gemacht",
+        "getan",
+        "gestellt",
+        "geübt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0524",
+    "wort": "eine Entscheidung treffen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Sich nach einer Überlegung für eine von mehreren Möglichkeiten entscheiden.",
+    "synonyme": [
+      "entscheiden",
+      "sich entschließen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "entscheiden",
+      "entscheidend",
+      "die Entscheidungsfindung"
+    ],
+    "kollokationen": [
+      "eine schwierige Entscheidung treffen",
+      "eine Entscheidung fällen",
+      "eine Entscheidung vertagen"
+    ],
+    "beispiel": "Bevor die Stadt eine Entscheidung trifft, sollen die Bürgerinnen und Bürger befragt werden.",
+    "luecke": {
+      "satz": "Nach langer Diskussion hat der Senat der Universität endlich eine Entscheidung ___.",
+      "loesung": "getroffen",
+      "optionen": [
+        "gemacht",
+        "getroffen",
+        "gestellt",
+        "geführt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0525",
+    "wort": "zum Ausdruck bringen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Etwas deutlich zeigen oder in Worte fassen.",
+    "synonyme": [
+      "ausdrücken",
+      "äußern",
+      "zeigen"
+    ],
+    "antonyme": [
+      "verschweigen"
+    ],
+    "wortfamilie": [
+      "der Ausdruck",
+      "ausdrücken",
+      "ausdrücklich"
+    ],
+    "kollokationen": [
+      "seine Besorgnis zum Ausdruck bringen",
+      "deutlich zum Ausdruck bringen",
+      "seinen Dank zum Ausdruck bringen"
+    ],
+    "beispiel": "In der Umfrage brachten viele Beschäftigte ihre Unzufriedenheit mit den Arbeitszeiten zum Ausdruck.",
+    "luecke": {
+      "satz": "In ihrer Stellungnahme ___ die Forschenden ihre Sorge über die Kürzungen deutlich zum Ausdruck.",
+      "loesung": "bringen",
+      "optionen": [
+        "stellen",
+        "bringen",
+        "setzen",
+        "nehmen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0526",
+    "wort": "in Kauf nehmen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "wohnen_stadt",
+    "register": "neutral",
+    "erklaerung": "Einen Nachteil akzeptieren, um ein bestimmtes Ziel zu erreichen.",
+    "synonyme": [
+      "hinnehmen",
+      "akzeptieren"
+    ],
+    "antonyme": [
+      "vermeiden"
+    ],
+    "wortfamilie": [
+      "der Kauf",
+      "kaufen"
+    ],
+    "kollokationen": [
+      "Nachteile in Kauf nehmen",
+      "lange Wartezeiten in Kauf nehmen",
+      "bewusst in Kauf nehmen"
+    ],
+    "beispiel": "Für eine gut bezahlte Stelle nehmen viele Beschäftigte einen langen Arbeitsweg in Kauf.",
+    "luecke": {
+      "satz": "Viele Familien ___ höhere Mieten in Kauf, um in der Nähe guter Schulen zu wohnen.",
+      "loesung": "nehmen",
+      "optionen": [
+        "bringen",
+        "ziehen",
+        "stellen",
+        "nehmen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0527",
+    "wort": "Rücksicht nehmen auf + A",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "mobilitaet",
+    "register": "neutral",
+    "erklaerung": "Die Bedürfnisse oder Gefühle anderer Menschen beachten.",
+    "synonyme": [
+      "berücksichtigen",
+      "beachten"
+    ],
+    "antonyme": [
+      "ignorieren",
+      "missachten"
+    ],
+    "wortfamilie": [
+      "rücksichtsvoll",
+      "rücksichtslos",
+      "berücksichtigen"
+    ],
+    "kollokationen": [
+      "Rücksicht nehmen auf die Nachbarn",
+      "keine Rücksicht nehmen",
+      "besondere Rücksicht nehmen"
+    ],
+    "beispiel": "Bei der Stadtplanung muss stärker auf die Bedürfnisse von Menschen mit Behinderung Rücksicht genommen werden.",
+    "luecke": {
+      "satz": "Im Straßenverkehr sollte man besonders ___ auf Kinder und ältere Menschen nehmen.",
+      "loesung": "Rücksicht",
+      "optionen": [
+        "Rücksicht",
+        "Achtung",
+        "Vorsicht",
+        "Beachtung"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0528",
+    "wort": "in Betracht ziehen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Eine Möglichkeit überlegen und prüfen.",
+    "synonyme": [
+      "erwägen",
+      "berücksichtigen"
+    ],
+    "antonyme": [
+      "ausschließen"
+    ],
+    "wortfamilie": [
+      "betrachten",
+      "die Betrachtung"
+    ],
+    "kollokationen": [
+      "eine Alternative in Betracht ziehen",
+      "ernsthaft in Betracht ziehen",
+      "nicht in Betracht kommen"
+    ],
+    "beispiel": "Angesichts der hohen Kosten zieht die Gemeinde auch einen Verzicht auf den Neubau in Betracht.",
+    "luecke": {
+      "satz": "Die Kommission ___ auch die Möglichkeit eines Volksentscheids in Betracht.",
+      "loesung": "zieht",
+      "optionen": [
+        "nimmt",
+        "stellt",
+        "zieht",
+        "bringt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0529",
+    "wort": "Maßnahmen ergreifen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "klima_nachhaltigkeit",
+    "register": "schriftlich",
+    "erklaerung": "Konkrete Schritte unternehmen, um ein Problem zu lösen.",
+    "synonyme": [
+      "Maßnahmen treffen",
+      "handeln"
+    ],
+    "antonyme": [
+      "untätig bleiben"
+    ],
+    "wortfamilie": [
+      "die Maßnahme",
+      "ergreifen"
+    ],
+    "kollokationen": [
+      "geeignete Maßnahmen ergreifen",
+      "drastische Maßnahmen ergreifen",
+      "Maßnahmen gegen den Lärm ergreifen"
+    ],
+    "beispiel": "Die Regierung muss dringend Maßnahmen ergreifen, um den Ausstoß von Treibhausgasen zu senken.",
+    "luecke": {
+      "satz": "Die Stadt hat umfassende Maßnahmen ___, um die Luftqualität zu verbessern.",
+      "loesung": "ergriffen",
+      "optionen": [
+        "gegriffen",
+        "gefasst",
+        "gestellt",
+        "ergriffen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0530",
+    "wort": "zur Sprache bringen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Ein Thema in einem Gespräch ansprechen.",
+    "synonyme": [
+      "ansprechen",
+      "thematisieren"
+    ],
+    "antonyme": [
+      "verschweigen"
+    ],
+    "wortfamilie": [
+      "die Sprache",
+      "sprechen"
+    ],
+    "kollokationen": [
+      "ein Problem zur Sprache bringen",
+      "offen zur Sprache bringen",
+      "zur Sprache kommen"
+    ],
+    "beispiel": "In der Teamsitzung wurde endlich die hohe Arbeitsbelastung zur Sprache gebracht.",
+    "luecke": {
+      "satz": "Auf der Versammlung ___ eine Studentin das Problem der fehlenden Wohnheimplätze zur Sprache.",
+      "loesung": "brachte",
+      "optionen": [
+        "stellte",
+        "brachte",
+        "legte",
+        "setzte"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0531",
+    "wort": "Bezug nehmen auf + A",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Sich in einem Text oder Gespräch ausdrücklich auf etwas beziehen.",
+    "synonyme": [
+      "sich beziehen auf + A",
+      "verweisen auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Bezug",
+      "sich beziehen",
+      "bezüglich"
+    ],
+    "kollokationen": [
+      "auf eine Studie Bezug nehmen",
+      "direkt Bezug nehmen",
+      "Bezug nehmend auf Ihr Schreiben"
+    ],
+    "beispiel": "In der Erörterung sollte man ausdrücklich auf die Grafik im Aufgabentext Bezug nehmen.",
+    "luecke": {
+      "satz": "In ihrem Essay nimmt die Autorin mehrfach ___ auf aktuelle Studien.",
+      "loesung": "Bezug",
+      "optionen": [
+        "Stellung",
+        "Anteil",
+        "Bezug",
+        "Abschied"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0532",
+    "wort": "Stellung nehmen zu + D",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Seine Meinung zu einem Thema offiziell sagen oder schreiben.",
+    "synonyme": [
+      "sich äußern zu + D",
+      "Position beziehen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Stellungnahme",
+      "die Stellung"
+    ],
+    "kollokationen": [
+      "ausführlich Stellung nehmen",
+      "zu den Vorwürfen Stellung nehmen",
+      "kritisch Stellung nehmen"
+    ],
+    "beispiel": "Im Prüfungsteil Schreiben sollen die Kandidatinnen und Kandidaten zu einer These Stellung nehmen.",
+    "luecke": {
+      "satz": "Die Hochschulleitung wollte zu den Vorwürfen zunächst nicht ___ nehmen.",
+      "loesung": "Stellung",
+      "optionen": [
+        "Stellung",
+        "Haltung",
+        "Meinung",
+        "Anteil"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0533",
+    "wort": "Einfluss nehmen auf + A",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "medien_desinformation",
+    "register": "schriftlich",
+    "erklaerung": "Versuchen, etwas oder jemanden in eine bestimmte Richtung zu lenken.",
+    "synonyme": [
+      "beeinflussen",
+      "einwirken auf + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Einfluss",
+      "beeinflussen",
+      "einflussreich"
+    ],
+    "kollokationen": [
+      "gezielt Einfluss nehmen",
+      "politisch Einfluss nehmen",
+      "Einfluss nehmen auf eine Entscheidung"
+    ],
+    "beispiel": "Soziale Medien nehmen zunehmend Einfluss auf die politische Meinungsbildung junger Menschen.",
+    "luecke": {
+      "satz": "Lobbygruppen versuchen, gezielt Einfluss auf Gesetzgebungsverfahren zu ___.",
+      "loesung": "nehmen",
+      "optionen": [
+        "geben",
+        "machen",
+        "nehmen",
+        "stellen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0534",
+    "wort": "eine Rolle spielen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Für etwas wichtig sein oder eine Bedeutung haben.",
+    "synonyme": [
+      "von Bedeutung sein",
+      "ins Gewicht fallen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Rolle",
+      "spielen"
+    ],
+    "kollokationen": [
+      "eine entscheidende Rolle spielen",
+      "keine Rolle spielen",
+      "eine untergeordnete Rolle spielen"
+    ],
+    "beispiel": "Bei der Wahl des Studienorts spielen die Lebenshaltungskosten eine immer größere Rolle.",
+    "luecke": {
+      "satz": "Bei der Berufswahl ___ das Einkommen oft eine entscheidende Rolle.",
+      "loesung": "spielt",
+      "optionen": [
+        "spielt",
+        "macht",
+        "nimmt",
+        "trägt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0535",
+    "wort": "in Anspruch nehmen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "bildung_hochschule",
+    "register": "schriftlich",
+    "erklaerung": "Ein Angebot oder eine Leistung nutzen; auch: Zeit oder Kraft brauchen.",
+    "synonyme": [
+      "nutzen",
+      "beanspruchen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Anspruch",
+      "beanspruchen",
+      "anspruchsvoll"
+    ],
+    "kollokationen": [
+      "Hilfe in Anspruch nehmen",
+      "viel Zeit in Anspruch nehmen",
+      "eine Beratung in Anspruch nehmen"
+    ],
+    "beispiel": "Die Auswertung der Daten wird voraussichtlich mehrere Wochen in Anspruch nehmen.",
+    "luecke": {
+      "satz": "Immer mehr Studierende ___ die psychologische Beratung ihrer Hochschule in Anspruch.",
+      "loesung": "nehmen",
+      "optionen": [
+        "ziehen",
+        "stellen",
+        "bringen",
+        "nehmen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0536",
+    "wort": "zur Kenntnis nehmen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Eine Information bewusst wahrnehmen.",
+    "synonyme": [
+      "registrieren",
+      "wahrnehmen"
+    ],
+    "antonyme": [
+      "ignorieren",
+      "übergehen"
+    ],
+    "wortfamilie": [
+      "die Kenntnis",
+      "kennen",
+      "die Kenntnisnahme"
+    ],
+    "kollokationen": [
+      "etwas mit Bedauern zur Kenntnis nehmen",
+      "etwas kommentarlos zur Kenntnis nehmen"
+    ],
+    "beispiel": "Die Behörde hat die Beschwerde der Anwohner zur Kenntnis genommen, aber noch nicht darauf reagiert.",
+    "luecke": {
+      "satz": "Die Ergebnisse der Umfrage wurden von der Politik kaum zur ___ genommen.",
+      "loesung": "Kenntnis",
+      "optionen": [
+        "Kunde",
+        "Kenntnis",
+        "Wissen",
+        "Erkenntnis"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0537",
+    "wort": "Verantwortung übernehmen für + A",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "wirtschaft",
+    "register": "neutral",
+    "erklaerung": "Bereit sein, für etwas zu sorgen und für die Folgen einzustehen.",
+    "synonyme": [
+      "Verantwortung tragen",
+      "einstehen für + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Verantwortung",
+      "verantwortlich",
+      "verantworten"
+    ],
+    "kollokationen": [
+      "die volle Verantwortung übernehmen",
+      "gesellschaftliche Verantwortung übernehmen",
+      "Verantwortung für die Folgen übernehmen"
+    ],
+    "beispiel": "Unternehmen sollen mehr Verantwortung für die Arbeitsbedingungen in ihren Lieferketten übernehmen.",
+    "luecke": {
+      "satz": "Nach dem Datenleck wollte niemand die Verantwortung für den Fehler ___.",
+      "loesung": "übernehmen",
+      "optionen": [
+        "nehmen",
+        "übernehmen",
+        "ergreifen",
+        "ziehen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0538",
+    "wort": "einen Beitrag leisten zu + D",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "klima_nachhaltigkeit",
+    "register": "schriftlich",
+    "erklaerung": "Bei etwas mithelfen und so zu einem Ergebnis beitragen.",
+    "synonyme": [
+      "beitragen zu + D",
+      "mitwirken an + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Beitrag",
+      "beitragen"
+    ],
+    "kollokationen": [
+      "einen wichtigen Beitrag leisten",
+      "einen Beitrag zum Klimaschutz leisten",
+      "einen entscheidenden Beitrag leisten"
+    ],
+    "beispiel": "Auch kleine Veränderungen im Alltag können einen Beitrag zum Klimaschutz leisten.",
+    "luecke": {
+      "satz": "Ehrenamtliche ___ einen unverzichtbaren Beitrag zum gesellschaftlichen Zusammenhalt.",
+      "loesung": "leisten",
+      "optionen": [
+        "machen",
+        "geben",
+        "tun",
+        "leisten"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0539",
+    "wort": "Anwendung finden",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "ki_digitalisierung",
+    "register": "schriftlich",
+    "erklaerung": "Benutzt oder in der Praxis eingesetzt werden.",
+    "synonyme": [
+      "angewendet werden",
+      "zum Einsatz kommen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "anwenden",
+      "die Anwendung",
+      "anwendbar"
+    ],
+    "kollokationen": [
+      "breite Anwendung finden",
+      "in der Praxis Anwendung finden"
+    ],
+    "beispiel": "Künstliche Intelligenz findet inzwischen auch in der medizinischen Diagnostik Anwendung.",
+    "luecke": {
+      "satz": "Das neue Verfahren ___ bislang vor allem in der Industrie Anwendung.",
+      "loesung": "findet",
+      "optionen": [
+        "findet",
+        "nimmt",
+        "macht",
+        "hat"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0540",
+    "wort": "zur Diskussion stellen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "bildung_hochschule",
+    "register": "schriftlich",
+    "erklaerung": "Etwas vorstellen, damit andere darüber sprechen und es bewerten.",
+    "synonyme": [
+      "zur Debatte stellen",
+      "vorschlagen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Diskussion",
+      "diskutieren"
+    ],
+    "kollokationen": [
+      "einen Vorschlag zur Diskussion stellen",
+      "Thesen zur Diskussion stellen",
+      "zur Diskussion stehen"
+    ],
+    "beispiel": "Am Ende des Referats stellt die Vortragende drei Thesen zur Diskussion.",
+    "luecke": {
+      "satz": "Die Forschungsgruppe ___ ihre vorläufigen Ergebnisse auf der Tagung zur Diskussion.",
+      "loesung": "stellte",
+      "optionen": [
+        "legte",
+        "setzte",
+        "stellte",
+        "nahm"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0541",
+    "wort": "Bedenken äußern",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "ki_digitalisierung",
+    "register": "neutral",
+    "erklaerung": "Sagen, dass man Zweifel oder Sorgen wegen einer Sache hat.",
+    "synonyme": [
+      "Zweifel anmelden",
+      "Einwände erheben"
+    ],
+    "antonyme": [
+      "zustimmen"
+    ],
+    "wortfamilie": [
+      "bedenken",
+      "bedenklich",
+      "die Äußerung"
+    ],
+    "kollokationen": [
+      "ernsthafte Bedenken äußern",
+      "Bedenken gegen + A äußern",
+      "datenschutzrechtliche Bedenken äußern"
+    ],
+    "beispiel": "Mehrere Eltern äußerten Bedenken gegen die Nutzung von Tablets in der Grundschule.",
+    "luecke": {
+      "satz": "Datenschützer haben erhebliche Bedenken gegen die neue Gesundheits-App ___.",
+      "loesung": "geäußert",
+      "optionen": [
+        "gesprochen",
+        "gesagt",
+        "gestellt",
+        "geäußert"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0542",
+    "wort": "einen Antrag stellen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "bildung_hochschule",
+    "register": "schriftlich",
+    "erklaerung": "Bei einer Behörde oder Institution offiziell um etwas bitten.",
+    "synonyme": [
+      "beantragen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Antrag",
+      "beantragen",
+      "der Antragsteller"
+    ],
+    "kollokationen": [
+      "einen Antrag auf + A stellen",
+      "einen Antrag einreichen",
+      "einen Antrag ablehnen"
+    ],
+    "beispiel": "Wer mehr Zeit für die Abschlussarbeit benötigt, muss rechtzeitig einen Antrag beim Prüfungsamt stellen.",
+    "luecke": {
+      "satz": "Für die Anerkennung des Abschlusses muss man einen schriftlichen Antrag ___.",
+      "loesung": "stellen",
+      "optionen": [
+        "legen",
+        "stellen",
+        "führen",
+        "setzen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0543",
+    "wort": "Abhilfe schaffen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "wohnen_stadt",
+    "register": "schriftlich",
+    "erklaerung": "Ein Problem beseitigen oder eine schlechte Situation verbessern.",
+    "synonyme": [
+      "beheben",
+      "beseitigen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "abhelfen",
+      "die Hilfe"
+    ],
+    "kollokationen": [
+      "rasch Abhilfe schaffen",
+      "für Abhilfe sorgen"
+    ],
+    "beispiel": "Gegen die überfüllten Hörsäle soll ein zusätzlicher Neubau Abhilfe schaffen.",
+    "luecke": {
+      "satz": "Mehr Wohnheimplätze könnten bei der Wohnungsnot von Studierenden rasch Abhilfe ___.",
+      "loesung": "schaffen",
+      "optionen": [
+        "machen",
+        "geben",
+        "schaffen",
+        "tun"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0544",
+    "wort": "Gebrauch machen von + D",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "arbeitswelt",
+    "register": "schriftlich",
+    "erklaerung": "Eine Möglichkeit oder ein Recht nutzen.",
+    "synonyme": [
+      "nutzen",
+      "in Anspruch nehmen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Gebrauch",
+      "gebrauchen",
+      "gebräuchlich"
+    ],
+    "kollokationen": [
+      "von seinem Recht Gebrauch machen",
+      "regen Gebrauch machen von + D"
+    ],
+    "beispiel": "Nur ein Drittel der Wahlberechtigten machte von seinem Stimmrecht Gebrauch.",
+    "luecke": {
+      "satz": "Bisher machen nur wenige Beschäftigte von der Möglichkeit ___, im Homeoffice zu arbeiten.",
+      "loesung": "Gebrauch",
+      "optionen": [
+        "Gebrauch",
+        "Nutzen",
+        "Verwendung",
+        "Anwendung"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0545",
+    "wort": "unter Druck setzen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Jemanden stark drängen, etwas Bestimmtes zu tun oder zu leisten.",
+    "synonyme": [
+      "bedrängen",
+      "Druck ausüben auf + A"
+    ],
+    "antonyme": [
+      "entlasten"
+    ],
+    "wortfamilie": [
+      "der Druck",
+      "drücken"
+    ],
+    "kollokationen": [
+      "jemanden massiv unter Druck setzen",
+      "sich selbst unter Druck setzen",
+      "unter Druck geraten"
+    ],
+    "beispiel": "Der Fachkräftemangel setzt viele Betriebe zunehmend unter Druck.",
+    "luecke": {
+      "satz": "Viele Studierende ___ sich vor Prüfungen selbst zu sehr unter Druck.",
+      "loesung": "setzen",
+      "optionen": [
+        "stellen",
+        "legen",
+        "setzen",
+        "bringen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0546",
+    "wort": "in Erwägung ziehen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "wohnen_stadt",
+    "register": "schriftlich",
+    "erklaerung": "Über eine Möglichkeit ernsthaft nachdenken.",
+    "synonyme": [
+      "erwägen",
+      "in Betracht ziehen"
+    ],
+    "antonyme": [
+      "verwerfen",
+      "ausschließen"
+    ],
+    "wortfamilie": [
+      "erwägen",
+      "die Erwägung"
+    ],
+    "kollokationen": [
+      "ernsthaft in Erwägung ziehen",
+      "einen Umzug in Erwägung ziehen"
+    ],
+    "beispiel": "Wegen der hohen Energiepreise ziehen viele Hausbesitzer den Einbau einer Wärmepumpe in Erwägung.",
+    "luecke": {
+      "satz": "Angesichts der hohen Mieten ziehen viele Familien einen Umzug ins Umland in ___.",
+      "loesung": "Erwägung",
+      "optionen": [
+        "Erwägung",
+        "Betrachtung",
+        "Überlegung",
+        "Erinnerung"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0547",
+    "wort": "Konsequenzen ziehen aus + D",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Aus einem Ergebnis oder einer Erfahrung lernen und daraufhin handeln.",
+    "synonyme": [
+      "Lehren ziehen aus + D",
+      "Folgerungen ziehen aus + D"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Konsequenz",
+      "konsequent"
+    ],
+    "kollokationen": [
+      "die richtigen Konsequenzen ziehen",
+      "personelle Konsequenzen ziehen"
+    ],
+    "beispiel": "Aus dem schlechten Abschneiden bei der Vergleichsstudie will das Ministerium nun Konsequenzen ziehen.",
+    "luecke": {
+      "satz": "Aus den Ergebnissen der Untersuchung müssen politische Konsequenzen ___ werden.",
+      "loesung": "gezogen",
+      "optionen": [
+        "genommen",
+        "gemacht",
+        "getroffen",
+        "gezogen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0548",
+    "wort": "einen Kompromiss schließen",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "wirtschaft",
+    "register": "neutral",
+    "erklaerung": "Sich mit jemandem einigen, wobei jede Seite ein wenig nachgibt.",
+    "synonyme": [
+      "sich einigen",
+      "einen Kompromiss eingehen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "kompromissbereit",
+      "kompromisslos"
+    ],
+    "kollokationen": [
+      "einen tragfähigen Kompromiss schließen",
+      "einen Kompromiss aushandeln",
+      "zu einem Kompromiss bereit sein"
+    ],
+    "beispiel": "Nach wochenlangen Verhandlungen schlossen Gewerkschaft und Arbeitgeber einen Kompromiss.",
+    "luecke": {
+      "satz": "Nach zähen Verhandlungen haben die Koalitionspartner einen Kompromiss ___.",
+      "loesung": "geschlossen",
+      "optionen": [
+        "gestellt",
+        "geschlossen",
+        "gelegt",
+        "geleistet"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0549",
+    "wort": "Wert legen auf + A",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Etwas für besonders wichtig halten.",
+    "synonyme": [
+      "für wichtig halten",
+      "schätzen"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Wert",
+      "wertvoll",
+      "wertschätzen"
+    ],
+    "kollokationen": [
+      "großen Wert legen auf + A",
+      "besonderen Wert legen auf + A"
+    ],
+    "beispiel": "Viele Arbeitgeber legen großen Wert auf Teamfähigkeit und Eigeninitiative.",
+    "luecke": {
+      "satz": "Bei der Bewertung legt die Jury besonderen ___ auf die Originalität der Beiträge.",
+      "loesung": "Wert",
+      "optionen": [
+        "Preis",
+        "Wert",
+        "Bedeutung",
+        "Rücksicht"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0550",
+    "wort": "Voraussetzungen schaffen für + A",
+    "wortart": "Ausdruck",
+    "formen": "",
+    "thema": "wohnen_stadt",
+    "register": "schriftlich",
+    "erklaerung": "Dafür sorgen, dass etwas möglich wird.",
+    "synonyme": [
+      "ermöglichen",
+      "den Weg ebnen für + A"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Voraussetzung",
+      "voraussetzen"
+    ],
+    "kollokationen": [
+      "die rechtlichen Voraussetzungen schaffen",
+      "die nötigen Voraussetzungen schaffen"
+    ],
+    "beispiel": "Mit dem neuen Gesetz sollen die rechtlichen Voraussetzungen für digitale Behördengänge geschaffen werden.",
+    "luecke": {
+      "satz": "Der Staat muss die Voraussetzungen für bezahlbaren Wohnraum ___.",
+      "loesung": "schaffen",
+      "optionen": [
+        "machen",
+        "stellen",
+        "leisten",
+        "schaffen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0551",
+    "wort": "die Nachhaltigkeit",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "klima_nachhaltigkeit",
+    "register": "neutral",
+    "erklaerung": "Ein Prinzip, nach dem man Ressourcen so nutzt, dass auch künftige Generationen gut leben können.",
+    "synonyme": [
+      "die Zukunftsfähigkeit"
+    ],
+    "antonyme": [
+      "der Raubbau",
+      "die Verschwendung"
+    ],
+    "wortfamilie": [
+      "nachhaltig"
+    ],
+    "kollokationen": [
+      "auf Nachhaltigkeit achten",
+      "ökologische Nachhaltigkeit",
+      "die Nachhaltigkeit fördern"
+    ],
+    "beispiel": "Viele Hochschulen haben Nachhaltigkeit inzwischen als festes Ziel in ihr Leitbild aufgenommen.",
+    "luecke": {
+      "satz": "Beim Kauf von Kleidung achten immer mehr Menschen auf ___ statt nur auf den Preis.",
+      "loesung": "Nachhaltigkeit",
+      "optionen": [
+        "Nachhaltigkeit",
+        "Nachlässigkeit",
+        "Nachgiebigkeit",
+        "Nachsichtigkeit"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0552",
+    "wort": "die Akzeptanz",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "ki_digitalisierung",
+    "register": "schriftlich",
+    "erklaerung": "Die Bereitschaft, etwas anzunehmen und gutzuheißen.",
+    "synonyme": [
+      "die Zustimmung",
+      "die Billigung"
+    ],
+    "antonyme": [
+      "die Ablehnung"
+    ],
+    "wortfamilie": [
+      "akzeptieren",
+      "akzeptabel"
+    ],
+    "kollokationen": [
+      "auf breite Akzeptanz stoßen",
+      "die Akzeptanz erhöhen",
+      "gesellschaftliche Akzeptanz"
+    ],
+    "beispiel": "Neue Technologien setzen sich nur durch, wenn sie in der Bevölkerung auf Akzeptanz stoßen.",
+    "luecke": {
+      "satz": "Die geplanten Windräder stoßen bei den Anwohnern bisher kaum auf ___.",
+      "loesung": "Akzeptanz",
+      "optionen": [
+        "Akzent",
+        "Abstinenz",
+        "Akzeptanz",
+        "Distanz"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0553",
+    "wort": "die Herausforderung",
+    "wortart": "Nomen",
+    "formen": "die Herausforderungen",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Eine schwierige Aufgabe, die viel Kraft oder Können verlangt.",
+    "synonyme": [
+      "die Aufgabe",
+      "die Schwierigkeit"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "herausfordern",
+      "herausfordernd"
+    ],
+    "kollokationen": [
+      "eine Herausforderung meistern",
+      "vor einer großen Herausforderung stehen",
+      "sich einer Herausforderung stellen"
+    ],
+    "beispiel": "Die Einbindung digitaler Medien in den Unterricht stellt viele Schulen vor große Herausforderungen.",
+    "luecke": {
+      "satz": "Der demografische Wandel ist eine der größten ___ für die Rentenversicherung.",
+      "loesung": "Herausforderungen",
+      "optionen": [
+        "Herausgaben",
+        "Heraufsetzungen",
+        "Hervorhebungen",
+        "Herausforderungen"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0554",
+    "wort": "die Digitalisierung",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "ki_digitalisierung",
+    "register": "neutral",
+    "erklaerung": "Der Prozess, bei dem analoge Abläufe und Informationen auf digitale Technik umgestellt werden.",
+    "synonyme": [
+      "der digitale Wandel"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "digital",
+      "digitalisieren"
+    ],
+    "kollokationen": [
+      "die Digitalisierung vorantreiben",
+      "im Zuge der Digitalisierung",
+      "die Digitalisierung der Verwaltung"
+    ],
+    "beispiel": "Die Digitalisierung der Verwaltung soll viele Behördengänge in Zukunft überflüssig machen.",
+    "luecke": {
+      "satz": "Im Zuge der ___ verändern sich viele Berufsbilder grundlegend.",
+      "loesung": "Digitalisierung",
+      "optionen": [
+        "Dramatisierung",
+        "Digitalisierung",
+        "Disziplinierung",
+        "Diagnostizierung"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0555",
+    "wort": "die Eigenverantwortung",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "bildung_hochschule",
+    "register": "schriftlich",
+    "erklaerung": "Die Verantwortung, die man selbst für sein Handeln und seine Entscheidungen trägt.",
+    "synonyme": [
+      "die Selbstverantwortung"
+    ],
+    "antonyme": [
+      "die Fremdbestimmung"
+    ],
+    "wortfamilie": [
+      "eigenverantwortlich",
+      "die Verantwortung"
+    ],
+    "kollokationen": [
+      "Eigenverantwortung übernehmen",
+      "an die Eigenverantwortung appellieren",
+      "in Eigenverantwortung handeln"
+    ],
+    "beispiel": "Im Studium wird beim Lernen deutlich mehr Eigenverantwortung erwartet als in der Schule.",
+    "luecke": {
+      "satz": "Die Regierung appellierte an die ___ der Bürgerinnen und Bürger, im Winter Energie zu sparen.",
+      "loesung": "Eigenverantwortung",
+      "optionen": [
+        "Eigenart",
+        "Eigenwerbung",
+        "Eigenverantwortung",
+        "Eigenleistung"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0556",
+    "wort": "der Datenschutz",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "ki_digitalisierung",
+    "register": "neutral",
+    "erklaerung": "Der Schutz persönlicher Daten vor Missbrauch und unerlaubter Nutzung.",
+    "synonyme": [],
+    "antonyme": [],
+    "wortfamilie": [
+      "datenschutzrechtlich",
+      "der Datenschützer",
+      "die Daten"
+    ],
+    "kollokationen": [
+      "den Datenschutz gewährleisten",
+      "gegen den Datenschutz verstoßen",
+      "aus Gründen des Datenschutzes"
+    ],
+    "beispiel": "Aus Gründen des Datenschutzes dürfen die Namen der Teilnehmenden nicht veröffentlicht werden.",
+    "luecke": {
+      "satz": "Die App wurde vom Markt genommen, weil sie gegen den ___ verstieß.",
+      "loesung": "Datenschutz",
+      "optionen": [
+        "Datenschutz",
+        "Datenträger",
+        "Datensatz",
+        "Datenverkehr"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0557",
+    "wort": "die Wechselwirkung",
+    "wortart": "Nomen",
+    "formen": "die Wechselwirkungen",
+    "thema": "gesundheit",
+    "register": "schriftlich",
+    "erklaerung": "Eine gegenseitige Beeinflussung von zwei oder mehr Dingen.",
+    "synonyme": [
+      "die Wechselbeziehung",
+      "die Interaktion"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "wechselseitig",
+      "wirken"
+    ],
+    "kollokationen": [
+      "in Wechselwirkung stehen mit + D",
+      "Wechselwirkungen mit anderen Medikamenten",
+      "eine Wechselwirkung untersuchen"
+    ],
+    "beispiel": "Vor der Einnahme sollte man prüfen, ob es Wechselwirkungen mit anderen Medikamenten gibt.",
+    "luecke": {
+      "satz": "Armut und Krankheit stehen oft in enger ___ miteinander.",
+      "loesung": "Wechselwirkung",
+      "optionen": [
+        "Wechselstube",
+        "Wechselschicht",
+        "Wechselwirkung",
+        "Wechselgeld"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0558",
+    "wort": "der Leistungsdruck",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "bildung_hochschule",
+    "register": "neutral",
+    "erklaerung": "Der starke Zwang, gute Ergebnisse zu erzielen.",
+    "synonyme": [
+      "der Erfolgsdruck"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Leistung",
+      "leisten",
+      "der Druck"
+    ],
+    "kollokationen": [
+      "unter Leistungsdruck stehen",
+      "dem Leistungsdruck standhalten",
+      "den Leistungsdruck erhöhen"
+    ],
+    "beispiel": "Viele Schülerinnen und Schüler leiden schon in der Grundschule unter hohem Leistungsdruck.",
+    "luecke": {
+      "satz": "In Prüfungsphasen stehen viele Studierende unter enormem ___.",
+      "loesung": "Leistungsdruck",
+      "optionen": [
+        "Leistungsdruck",
+        "Leistungsnachweis",
+        "Leistungskurs",
+        "Leistungsträger"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0559",
+    "wort": "die Erkenntnis",
+    "wortart": "Nomen",
+    "formen": "die Erkenntnisse",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Ein neues Wissen, das man durch Nachdenken, Forschung oder Erfahrung gewonnen hat.",
+    "synonyme": [
+      "die Einsicht"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "erkennen",
+      "der Erkenntnisgewinn"
+    ],
+    "kollokationen": [
+      "neue Erkenntnisse gewinnen",
+      "zu der Erkenntnis gelangen, dass …",
+      "wissenschaftliche Erkenntnisse"
+    ],
+    "beispiel": "Neue wissenschaftliche Erkenntnisse zeigen, dass ausreichender Schlaf für das Lernen entscheidend ist.",
+    "luecke": {
+      "satz": "Nach langer Analyse gelangte das Team zu der ___, dass die Methode fehlerhaft war.",
+      "loesung": "Erkenntnis",
+      "optionen": [
+        "Erkennung",
+        "Kenntnisnahme",
+        "Bekenntnis",
+        "Erkenntnis"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0560",
+    "wort": "der Forschungsstand",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "Das Wissen, das zu einem bestimmten Zeitpunkt in einem Fachgebiet vorhanden ist.",
+    "synonyme": [
+      "der Wissensstand"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Forschung",
+      "forschen"
+    ],
+    "kollokationen": [
+      "der aktuelle Forschungsstand",
+      "den Forschungsstand darstellen",
+      "nach derzeitigem Forschungsstand"
+    ],
+    "beispiel": "In der Einleitung einer Hausarbeit wird zunächst der aktuelle Forschungsstand dargestellt.",
+    "luecke": {
+      "satz": "Nach derzeitigem ___ ist das Verfahren für Menschen unbedenklich.",
+      "loesung": "Forschungsstand",
+      "optionen": [
+        "Forschungsauftrag",
+        "Forschungsstand",
+        "Forschungszweck",
+        "Forschungsantrag"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0561",
+    "wort": "die Ungleichheit",
+    "wortart": "Nomen",
+    "formen": "die Ungleichheiten",
+    "thema": "gleichberechtigung_diversitaet",
+    "register": "schriftlich",
+    "erklaerung": "Ein Zustand, in dem Menschen oder Gruppen nicht die gleichen Rechte, Chancen oder Mittel haben.",
+    "synonyme": [
+      "die Ungerechtigkeit",
+      "das Ungleichgewicht"
+    ],
+    "antonyme": [
+      "die Gleichheit"
+    ],
+    "wortfamilie": [
+      "ungleich",
+      "die Gleichheit"
+    ],
+    "kollokationen": [
+      "soziale Ungleichheit",
+      "die Ungleichheit verringern",
+      "Ungleichheiten abbauen"
+    ],
+    "beispiel": "Studien zeigen, dass soziale Ungleichheit sich stark auf den Bildungserfolg auswirkt.",
+    "luecke": {
+      "satz": "Die Reform soll die wachsende ___ zwischen Arm und Reich verringern.",
+      "loesung": "Ungleichheit",
+      "optionen": [
+        "Ungleichung",
+        "Ungleichheit",
+        "Ungeduld",
+        "Unwissenheit"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0562",
+    "wort": "das Ehrenamt",
+    "wortart": "Nomen",
+    "formen": "die Ehrenämter",
+    "thema": "arbeitswelt",
+    "register": "neutral",
+    "erklaerung": "Eine Tätigkeit, die man freiwillig und ohne Bezahlung für die Gemeinschaft ausübt.",
+    "synonyme": [
+      "die Freiwilligenarbeit"
+    ],
+    "antonyme": [
+      "das Hauptamt"
+    ],
+    "wortfamilie": [
+      "ehrenamtlich",
+      "die Ehrenamtlichen"
+    ],
+    "kollokationen": [
+      "ein Ehrenamt ausüben",
+      "sich im Ehrenamt engagieren",
+      "das Ehrenamt stärken"
+    ],
+    "beispiel": "Ohne das Ehrenamt könnten viele Sportvereine ihr Angebot nicht aufrechterhalten.",
+    "luecke": {
+      "satz": "Viele Rentnerinnen und Rentner engagieren sich im ___ bei der örtlichen Tafel.",
+      "loesung": "Ehrenamt",
+      "optionen": [
+        "Ehrenwort",
+        "Ehrgeiz",
+        "Ehrenmal",
+        "Ehrenamt"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0563",
+    "wort": "der Klimawandel",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "klima_nachhaltigkeit",
+    "register": "neutral",
+    "erklaerung": "Die langfristige Veränderung des Klimas auf der Erde, vor allem durch menschliche Einflüsse.",
+    "synonyme": [
+      "die Klimaveränderung"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Klima",
+      "klimatisch"
+    ],
+    "kollokationen": [
+      "den Klimawandel bekämpfen",
+      "die Folgen des Klimawandels",
+      "den Klimawandel bremsen"
+    ],
+    "beispiel": "Die Folgen des Klimawandels zeigen sich bereits heute in häufigeren Hitzewellen.",
+    "luecke": {
+      "satz": "Um den ___ zu bremsen, müssen die Emissionen drastisch sinken.",
+      "loesung": "Klimawandel",
+      "optionen": [
+        "Klimawandel",
+        "Klimagipfel",
+        "Klimavertrag",
+        "Klimabeirat"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0564",
+    "wort": "das Wohlbefinden",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "gesundheit",
+    "register": "neutral",
+    "erklaerung": "Der Zustand, in dem man sich körperlich und seelisch gut fühlt.",
+    "synonyme": [
+      "das Wohlergehen"
+    ],
+    "antonyme": [
+      "das Unwohlsein"
+    ],
+    "wortfamilie": [
+      "sich wohlfühlen",
+      "wohl"
+    ],
+    "kollokationen": [
+      "das seelische Wohlbefinden",
+      "das Wohlbefinden steigern",
+      "zum Wohlbefinden beitragen"
+    ],
+    "beispiel": "Regelmäßige Bewegung trägt nachweislich zum seelischen Wohlbefinden bei.",
+    "luecke": {
+      "satz": "Eine angenehme Arbeitsatmosphäre wirkt sich positiv auf das ___ der Beschäftigten aus.",
+      "loesung": "Wohlbefinden",
+      "optionen": [
+        "Wohnrecht",
+        "Wohlgeruch",
+        "Wohlbefinden",
+        "Wohnmobil"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0565",
+    "wort": "die Lebensqualität",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "wohnen_stadt",
+    "register": "neutral",
+    "erklaerung": "Wie gut die Lebensbedingungen eines Menschen insgesamt sind.",
+    "synonyme": [],
+    "antonyme": [],
+    "wortfamilie": [
+      "das Leben",
+      "die Qualität"
+    ],
+    "kollokationen": [
+      "die Lebensqualität verbessern",
+      "eine hohe Lebensqualität",
+      "an Lebensqualität gewinnen"
+    ],
+    "beispiel": "Mehr Grünflächen würden die Lebensqualität in der Innenstadt deutlich erhöhen.",
+    "luecke": {
+      "satz": "Eine gute Schmerztherapie kann die ___ chronisch kranker Menschen erheblich verbessern.",
+      "loesung": "Lebensqualität",
+      "optionen": [
+        "Lebensgefahr",
+        "Lebensweisheit",
+        "Lebensversicherung",
+        "Lebensqualität"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0566",
+    "wort": "der Bewegungsmangel",
+    "wortart": "Nomen",
+    "formen": "nur Singular",
+    "thema": "gesundheit",
+    "register": "neutral",
+    "erklaerung": "Ein Zustand, in dem sich jemand zu wenig körperlich bewegt.",
+    "synonyme": [],
+    "antonyme": [],
+    "wortfamilie": [
+      "die Bewegung",
+      "sich bewegen",
+      "der Mangel"
+    ],
+    "kollokationen": [
+      "unter Bewegungsmangel leiden",
+      "dem Bewegungsmangel vorbeugen",
+      "die Folgen von Bewegungsmangel"
+    ],
+    "beispiel": "Bewegungsmangel gilt als einer der wichtigsten Risikofaktoren für Herz-Kreislauf-Erkrankungen.",
+    "luecke": {
+      "satz": "Wer den ganzen Tag am Schreibtisch sitzt, sollte dem ___ durch regelmäßigen Sport entgegenwirken.",
+      "loesung": "Bewegungsmangel",
+      "optionen": [
+        "Bewegungsmelder",
+        "Bewegungsmangel",
+        "Bewegungsablauf",
+        "Bewegungsspielraum"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0567",
+    "wort": "nachvollziehbar",
+    "wortart": "Adjektiv",
+    "formen": "nachvollziehbarer, am nachvollziehbarsten",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "So klar und logisch, dass man es verstehen und gedanklich mitverfolgen kann.",
+    "synonyme": [
+      "verständlich",
+      "einleuchtend"
+    ],
+    "antonyme": [
+      "unverständlich",
+      "undurchsichtig"
+    ],
+    "wortfamilie": [
+      "nachvollziehen",
+      "die Nachvollziehbarkeit"
+    ],
+    "kollokationen": [
+      "gut nachvollziehbar",
+      "eine nachvollziehbare Begründung",
+      "für alle nachvollziehbar sein"
+    ],
+    "beispiel": "Die Gründe für die Ablehnung des Antrags sind für die Betroffenen kaum nachvollziehbar.",
+    "luecke": {
+      "satz": "Eine gute Argumentation muss für die Leserinnen und Leser logisch und ___ sein.",
+      "loesung": "nachvollziehbar",
+      "optionen": [
+        "nachträglich",
+        "nachlässig",
+        "nachvollziehbar",
+        "nachrangig"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0568",
+    "wort": "umstritten",
+    "wortart": "Adjektiv",
+    "formen": "",
+    "thema": "ki_digitalisierung",
+    "register": "neutral",
+    "erklaerung": "So, dass verschiedene Menschen ganz unterschiedliche Meinungen dazu haben.",
+    "synonyme": [
+      "strittig",
+      "kontrovers"
+    ],
+    "antonyme": [
+      "unumstritten",
+      "unbestritten"
+    ],
+    "wortfamilie": [
+      "streiten",
+      "der Streit"
+    ],
+    "kollokationen": [
+      "politisch umstritten",
+      "nicht unumstritten sein",
+      "eine umstrittene Entscheidung"
+    ],
+    "beispiel": "Der Einsatz von Gesichtserkennung im öffentlichen Raum ist politisch stark umstritten.",
+    "luecke": {
+      "satz": "Die Wirksamkeit der Methode ist unter Fachleuten nach wie vor ___.",
+      "loesung": "umstritten",
+      "optionen": [
+        "umstritten",
+        "umgangen",
+        "umgeben",
+        "umworben"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0569",
+    "wort": "zwangsläufig",
+    "wortart": "Adjektiv",
+    "formen": "",
+    "thema": "allgemein_akademisch",
+    "register": "schriftlich",
+    "erklaerung": "So, dass es nicht anders kommen kann und notwendig daraus folgt.",
+    "synonyme": [
+      "unweigerlich",
+      "unvermeidlich",
+      "automatisch"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Zwang",
+      "zwingen"
+    ],
+    "kollokationen": [
+      "zwangsläufig dazu führen, dass …",
+      "nicht zwangsläufig",
+      "eine zwangsläufige Folge"
+    ],
+    "beispiel": "Ein hoher Schulabschluss führt nicht zwangsläufig zu einem höheren Einkommen.",
+    "luecke": {
+      "satz": "Wenn die Mieten weiter steigen, werden ___ mehr Menschen an den Stadtrand ziehen.",
+      "loesung": "zwangsläufig",
+      "optionen": [
+        "zwanghaft",
+        "zwanglos",
+        "zwangsläufig",
+        "zwiespältig"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0570",
+    "wort": "unabdingbar",
+    "wortart": "Adjektiv",
+    "formen": "",
+    "thema": "bildung_hochschule",
+    "register": "schriftlich",
+    "erklaerung": "So notwendig, dass man auf keinen Fall darauf verzichten kann.",
+    "synonyme": [
+      "unerlässlich",
+      "unverzichtbar"
+    ],
+    "antonyme": [
+      "entbehrlich",
+      "verzichtbar"
+    ],
+    "wortfamilie": [
+      "die Unabdingbarkeit"
+    ],
+    "kollokationen": [
+      "eine unabdingbare Voraussetzung",
+      "für etwas unabdingbar sein"
+    ],
+    "beispiel": "Gute Deutschkenntnisse sind für ein Studium an einer deutschen Hochschule unabdingbar.",
+    "luecke": {
+      "satz": "Eine solide Finanzierung ist eine ___ Voraussetzung für den Erfolg des Projekts.",
+      "loesung": "unabdingbare",
+      "optionen": [
+        "unabdingbare",
+        "unabsichtliche",
+        "unabsehbare",
+        "unabwendbare"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0571",
+    "wort": "nachhaltig",
+    "wortart": "Adjektiv",
+    "formen": "nachhaltiger, am nachhaltigsten",
+    "thema": "klima_nachhaltigkeit",
+    "register": "neutral",
+    "erklaerung": "So, dass Ressourcen geschont werden; auch: so, dass eine Wirkung lange anhält.",
+    "synonyme": [
+      "umweltverträglich",
+      "dauerhaft"
+    ],
+    "antonyme": [
+      "kurzfristig",
+      "verschwenderisch"
+    ],
+    "wortfamilie": [
+      "die Nachhaltigkeit"
+    ],
+    "kollokationen": [
+      "nachhaltig wirtschaften",
+      "etwas nachhaltig verbessern",
+      "eine nachhaltige Entwicklung"
+    ],
+    "beispiel": "Das Unternehmen will künftig nachhaltiger produzieren und auf Plastikverpackungen verzichten.",
+    "luecke": {
+      "satz": "Die Fördermittel sollen die Situation an den Schulen ___ verbessern und nicht nur kurzfristig.",
+      "loesung": "nachhaltig",
+      "optionen": [
+        "nachgiebig",
+        "nachsichtig",
+        "nachlässig",
+        "nachhaltig"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0572",
+    "wort": "kontrovers",
+    "wortart": "Adjektiv",
+    "formen": "",
+    "thema": "biotechnologie",
+    "register": "schriftlich",
+    "erklaerung": "So, dass dabei gegensätzliche Meinungen aufeinandertreffen.",
+    "synonyme": [
+      "strittig",
+      "umstritten"
+    ],
+    "antonyme": [
+      "einvernehmlich",
+      "unstrittig"
+    ],
+    "wortfamilie": [
+      "die Kontroverse"
+    ],
+    "kollokationen": [
+      "kontrovers diskutieren",
+      "eine kontroverse Debatte",
+      "kontroverse Positionen"
+    ],
+    "beispiel": "Über die Einführung eines allgemeinen Tempolimits wird seit Jahren kontrovers diskutiert.",
+    "luecke": {
+      "satz": "Das Thema Gentechnik wurde in der Podiumsdiskussion äußerst ___ debattiert.",
+      "loesung": "kontrovers",
+      "optionen": [
+        "konkav",
+        "kontrovers",
+        "kostspielig",
+        "konform"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0573",
+    "wort": "tiefgreifend",
+    "wortart": "Adjektiv",
+    "formen": "tiefgreifender, am tiefgreifendsten",
+    "thema": "arbeitswelt",
+    "register": "schriftlich",
+    "erklaerung": "Sehr stark und grundlegend in seiner Wirkung.",
+    "synonyme": [
+      "grundlegend",
+      "einschneidend",
+      "umfassend"
+    ],
+    "antonyme": [
+      "oberflächlich",
+      "geringfügig"
+    ],
+    "wortfamilie": [
+      "tief",
+      "greifen"
+    ],
+    "kollokationen": [
+      "tiefgreifende Veränderungen",
+      "ein tiefgreifender Wandel",
+      "tiefgreifende Reformen"
+    ],
+    "beispiel": "Die Digitalisierung hat die Arbeitswelt in den letzten Jahren tiefgreifend verändert.",
+    "luecke": {
+      "satz": "Die Pandemie hatte ___ Folgen für das gesamte Bildungssystem.",
+      "loesung": "tiefgreifende",
+      "optionen": [
+        "tiefgekühlte",
+        "tiefgreifende",
+        "tiefblaue",
+        "tiefstehende"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0574",
+    "wort": "unverzichtbar",
+    "wortart": "Adjektiv",
+    "formen": "",
+    "thema": "gesundheit",
+    "register": "neutral",
+    "erklaerung": "So wichtig, dass man nicht darauf verzichten kann.",
+    "synonyme": [
+      "unentbehrlich",
+      "unerlässlich"
+    ],
+    "antonyme": [
+      "verzichtbar",
+      "entbehrlich"
+    ],
+    "wortfamilie": [
+      "verzichten",
+      "der Verzicht"
+    ],
+    "kollokationen": [
+      "ein unverzichtbarer Bestandteil",
+      "für etwas unverzichtbar sein"
+    ],
+    "beispiel": "Pflegekräfte sind für ein funktionierendes Gesundheitssystem unverzichtbar.",
+    "luecke": {
+      "satz": "Für die meisten Studierenden ist der Laptop heute ein ___ Arbeitsmittel.",
+      "loesung": "unverzichtbares",
+      "optionen": [
+        "unverbindliches",
+        "unverständliches",
+        "unverzeihliches",
+        "unverzichtbares"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0575",
+    "wort": "zukunftsfähig",
+    "wortart": "Adjektiv",
+    "formen": "zukunftsfähiger, am zukunftsfähigsten",
+    "thema": "demografie",
+    "register": "schriftlich",
+    "erklaerung": "So, dass etwas auch in Zukunft gut funktionieren und bestehen kann.",
+    "synonyme": [
+      "zukunftssicher",
+      "nachhaltig"
+    ],
+    "antonyme": [
+      "veraltet"
+    ],
+    "wortfamilie": [
+      "die Zukunft",
+      "die Zukunftsfähigkeit"
+    ],
+    "kollokationen": [
+      "zukunftsfähige Arbeitsplätze",
+      "das Rentensystem zukunftsfähig machen",
+      "eine zukunftsfähige Stadt"
+    ],
+    "beispiel": "Die Region will mit Investitionen in erneuerbare Energien zukunftsfähige Arbeitsplätze schaffen.",
+    "luecke": {
+      "satz": "Um das Rentensystem ___ zu machen, sind grundlegende Reformen nötig.",
+      "loesung": "zukunftsfähig",
+      "optionen": [
+        "zukunftsfähig",
+        "zukünftig",
+        "zuständig",
+        "zutraulich"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0576",
+    "wort": "gravierend",
+    "wortart": "Adjektiv",
+    "formen": "gravierender, am gravierendsten",
+    "thema": "mobilitaet",
+    "register": "schriftlich",
+    "erklaerung": "Sehr schwer und mit ernsten Folgen.",
+    "synonyme": [
+      "schwerwiegend",
+      "erheblich"
+    ],
+    "antonyme": [
+      "geringfügig",
+      "unbedeutend"
+    ],
+    "wortfamilie": [],
+    "kollokationen": [
+      "gravierende Mängel",
+      "gravierende Folgen",
+      "ein gravierender Fehler"
+    ],
+    "beispiel": "Bei der Überprüfung der Brücke wurden gravierende Mängel festgestellt.",
+    "luecke": {
+      "satz": "Der Gutachter stellte in der Studie ___ methodische Fehler fest.",
+      "loesung": "gravierende",
+      "optionen": [
+        "graziöse",
+        "gravitätische",
+        "gravierende",
+        "grafische"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0577",
+    "wort": "plausibel",
+    "wortart": "Adjektiv",
+    "formen": "plausibler, am plausibelsten",
+    "thema": "wissenschaft_ethik",
+    "register": "schriftlich",
+    "erklaerung": "So logisch, dass man es gut verstehen und glauben kann.",
+    "synonyme": [
+      "einleuchtend",
+      "schlüssig",
+      "glaubhaft"
+    ],
+    "antonyme": [
+      "unplausibel",
+      "unglaubwürdig"
+    ],
+    "wortfamilie": [
+      "die Plausibilität"
+    ],
+    "kollokationen": [
+      "eine plausible Erklärung",
+      "plausibel erscheinen",
+      "etwas plausibel machen"
+    ],
+    "beispiel": "Die Forschenden konnten keine plausible Erklärung für die abweichenden Messwerte finden.",
+    "luecke": {
+      "satz": "Die Begründung der Behörde klingt auf den ersten Blick durchaus ___.",
+      "loesung": "plausibel",
+      "optionen": [
+        "flexibel",
+        "sensibel",
+        "penibel",
+        "plausibel"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0578",
+    "wort": "vielschichtig",
+    "wortart": "Adjektiv",
+    "formen": "",
+    "thema": "migration_interkulturalitaet",
+    "register": "schriftlich",
+    "erklaerung": "Mit vielen verschiedenen Aspekten und daher nicht einfach zu erklären.",
+    "synonyme": [
+      "komplex",
+      "facettenreich"
+    ],
+    "antonyme": [
+      "eindimensional",
+      "einfach"
+    ],
+    "wortfamilie": [
+      "die Vielschichtigkeit",
+      "die Schicht"
+    ],
+    "kollokationen": [
+      "ein vielschichtiges Problem",
+      "vielschichtige Ursachen"
+    ],
+    "beispiel": "Die Ursachen für Schulabbrüche sind vielschichtig und lassen sich nicht auf einen Faktor reduzieren.",
+    "luecke": {
+      "satz": "Migration ist ein ___ Phänomen, das man aus verschiedenen Perspektiven betrachten muss.",
+      "loesung": "vielschichtiges",
+      "optionen": [
+        "vierstöckiges",
+        "vielschichtiges",
+        "vielköpfiges",
+        "vielsagendes"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0579",
+    "wort": "wegweisend",
+    "wortart": "Adjektiv",
+    "formen": "",
+    "thema": "wissenschaft_ethik",
+    "register": "schriftlich",
+    "erklaerung": "So neu und wichtig, dass es eine künftige Entwicklung stark prägt.",
+    "synonyme": [
+      "richtungsweisend",
+      "bahnbrechend"
+    ],
+    "antonyme": [],
+    "wortfamilie": [
+      "der Weg",
+      "weisen",
+      "der Wegweiser"
+    ],
+    "kollokationen": [
+      "eine wegweisende Entscheidung",
+      "ein wegweisendes Urteil",
+      "als wegweisend gelten"
+    ],
+    "beispiel": "Das Urteil des Gerichts gilt als wegweisend für den Schutz von Beschäftigtendaten.",
+    "luecke": {
+      "satz": "Die Entdeckung des Penicillins war ___ für die moderne Medizin.",
+      "loesung": "wegweisend",
+      "optionen": [
+        "weitschweifig",
+        "wegwerfend",
+        "wegweisend",
+        "wehleidig"
+      ]
+    },
+    "bezug": false
+  },
+  {
+    "id": "w0580",
+    "wort": "verbindlich",
+    "wortart": "Adjektiv",
+    "formen": "verbindlicher, am verbindlichsten",
+    "thema": "klima_nachhaltigkeit",
+    "register": "schriftlich",
+    "erklaerung": "So festgelegt, dass man sich daran halten muss.",
+    "synonyme": [
+      "bindend",
+      "verpflichtend",
+      "obligatorisch"
+    ],
+    "antonyme": [
+      "unverbindlich",
+      "freiwillig"
+    ],
+    "wortfamilie": [
+      "binden",
+      "die Verbindlichkeit"
+    ],
+    "kollokationen": [
+      "eine verbindliche Zusage",
+      "verbindliche Regeln",
+      "rechtlich verbindlich"
+    ],
+    "beispiel": "Für die Anmeldung zur Prüfung gilt eine verbindliche Frist.",
+    "luecke": {
+      "satz": "Das Klimaabkommen enthält erstmals rechtlich ___ Ziele für alle Unterzeichnerstaaten.",
+      "loesung": "verbindliche",
+      "optionen": [
+        "verbindliche",
+        "verbündete",
+        "verbotene",
+        "verblüffende"
+      ]
+    },
+    "bezug": false
+  }
+]

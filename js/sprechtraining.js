@@ -19,7 +19,8 @@ import { praesentation, diskussion } from "./sprechen.js";
 
 const PHASE2 = "2026-11-26", PHASE3 = "2026-12-03";
 export function sprechPhase(d = dayKey()) {
-  return d < PHASE2 ? 1 : d < PHASE3 ? 2 : 3;
+  // nach der Prüfung (ab 13.12.) wieder Phase 2: kürzer, ohne 50-Minuten-Durchläufe
+  return d < PHASE2 ? 1 : d < PHASE3 ? 2 : d < "2026-12-13" ? 3 : 2;
 }
 
 // ---------- Stand (synchronisiert) ----------

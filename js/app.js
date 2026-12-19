@@ -12,7 +12,7 @@ import { totalXp, levelInfo, streakInfo, todayXp, weekXp, daysUntilExam, studyMi
 import { confetti, modal } from "./ui.js";
 import { srsStats } from "./srs.js";
 import { forecast, GROUPS, groupAccuracy, errorCategories, dueErrors, PASS, TEILE } from "./analytics.js";
-import { lernpfad, currentDay, dayDone, unlockedUpTo, runDay, runStep, stepLabel, bonusRound, strategieKarte, einstufung, endspurtDay, endspurtPlanAktiv } from "./session.js";
+import { lernpfad, currentDay, dayDone, unlockedUpTo, runDay, runStep, stepLabel, bonusRound, strategieKarte, einstufung, endspurtDay, endspurtPlanAktiv, weiterModus, weiterDay, weiterFokusVorschlag, weiterHeuteGeschafft, WEITER_FOKUS } from "./session.js";
 import { srsRound, browseList, satzWerkstatt, matchRound } from "./vocab.js";
 import { sbExam, drillRound, grammarCard } from "./sb.js";
 import { lesenExam } from "./lesen.js";
@@ -97,10 +97,15 @@ function sprechKarte() {
 async function viewHome() {
   const days = await lernpfad();
   const allDone = days.every((d) => dayDone(d.tag));
-  const endspurt = endspurtPlanAktiv() || (allDone && daysUntilExam() > 0);
-  const day = endspurt ? endspurtDay(daysUntilExam()) : currentDay(days);
+  const weiter = weiterModus();
+  const endspurt = !weiter && (endspurtPlanAktiv() || (allDone && daysUntilExam() > 0));
+  const fokus = weiter ? (localStorage.getItem("weiterFokus:" + dayKey()) || weiterFokusVorschlag()) : null;
+  const day = weiter ? weiterDay(fokus) : endspurt ? endspurtDay(daysUntilExam()) : currentDay(days);
   const goal = store.settings.dailyGoalXp;
-  const xpT = todayXp();
+  // Weiterüben: Tagessession geschafft = Tagesziel erreicht (auch wenn die XP-Zahl darunter liegt)
+  const sessionZiel = weiter && weiterHeuteGeschafft();
+  const xpRaw = todayXp();
+  const xpT = sessionZiel ? Math.max(xpRaw, goal) : xpRaw;
   const s = streakInfo();
   const done = !store.attempts.some((a) => a.modul === "einstufung");
   const due = dueErrors().length;
@@ -108,21 +113,22 @@ async function viewHome() {
   const greet = new Date().getHours() < 11 ? "Guten Morgen" : new Date().getHours() < 18 ? "Hallo" : "Guten Abend";
   clear(main).append(
     topbar(),
-    tarsiSays(greetingLine({ name: store.settings.name, streak: s.streak, activeToday: s.activeToday, xpToday: xpT, goal, dayNum: day.tag, daysLeft: daysUntilExam(), firstTime: done }), s.activeToday && xpT >= goal ? "cheer" : done ? "wave" : "happy"),
+    tarsiSays(greetingLine({ name: store.settings.name, streak: s.streak, activeToday: s.activeToday, xpToday: xpT, goal, dayNum: day.tag, daysLeft: weiter ? -1 : daysUntilExam(), firstTime: done }), s.activeToday && xpT >= goal ? "cheer" : done ? "wave" : "happy"),
     h("button.card.progress-hero", { onclick: () => showProgressDetails() }, progressRing(overallProgress().pct),
-      h("div", h("strong", "Dein Weg zur Prüfung"), h("p.small.muted", (() => { const done = new Set(store.attempts.filter((x) => x.modul === "lektion" && /^tag-\d+$/.test(x.itemId)).map((x) => x.itemId)).size; const rest = Math.max(0, 20 - done); if (endspurt && rest) return `Endspurt-Plan bis zur Prüfung am 12.12. – noch ${Math.max(0, daysUntilExam())} Tage. Lernpfad: ${done} von 20 Tagen geschafft.`; return rest ? `Lernpfad: noch ${rest} von 20 Tagen (bis 1.12.). Prüfung am 12.12. – in ${Math.max(0, daysUntilExam())} Tagen.` : `Lernpfad geschafft! Endspurt bis zur Prüfung am 12.12. – noch ${Math.max(0, daysUntilExam())} Tage.`; })()), h("span.small.link", "Details ansehen →"))),
+      h("div", h("strong", "Dein Weg zur Prüfung"), h("p.small.muted", (() => { const done = new Set(store.attempts.filter((x) => x.modul === "lektion" && /^tag-\d+$/.test(x.itemId)).map((x) => x.itemId)).size; const rest = Math.max(0, 20 - done); if (weiter) return "Prüfung geschrieben ✓ – jetzt entspannt weiterüben: ein Bereich pro Tag."; if (endspurt && rest) return `Endspurt-Plan bis zur Prüfung am 12.12. – noch ${Math.max(0, daysUntilExam())} Tage. Lernpfad: ${done} von 20 Tagen geschafft.`; return rest ? `Lernpfad: noch ${rest} von 20 Tagen (bis 1.12.). Prüfung am 12.12. – in ${Math.max(0, daysUntilExam())} Tagen.` : `Lernpfad geschafft! Endspurt bis zur Prüfung am 12.12. – noch ${Math.max(0, daysUntilExam())} Tage.`; })()), h("span.small.link", "Details ansehen →"))),
     h("div.card.goal",
-      h("div.row.between", h("strong", "Tagesziel"), h("span", `${xpT} / ${goal} XP`)),
+      h("div.row.between", h("strong", "Tagesziel"), h("span", sessionZiel ? "✓ geschafft" : `${xpT} / ${goal} XP`)),
       progressBar(xpT, goal, xpT >= goal ? "good" : ""),
-      h("div.small.muted", xpT >= goal ? "✓ Tagesziel erreicht – stark!" : s.activeToday ? "Weiter so!" : "Heute noch nicht gelernt – deine Flamme wartet. 🔥")),
+      h("div.small.muted", sessionZiel ? "✓ Tagessession geschafft – Tagesziel erreicht!" : xpT >= goal ? "✓ Tagesziel erreicht – stark!" : weiter ? "Eine Tagessession reicht für dein Tagesziel." : s.activeToday ? "Weiter so!" : "Heute noch nicht gelernt – deine Flamme wartet. 🔥")),
     done
       ? h("div.card.hero", h("h2", "🧭 Starte mit dem Einstufungstest"), h("p", "Ca. 25 Minuten. Danach weiß die App, worauf es bei dir ankommt."), h("button.btn.primary.wide", { onclick: () => nav("#/tag/1") }, "Tag 1 starten"))
       : h("div.card.hero",
-          h("div.small.muted", day.endspurt ? `Endspurt · noch ${daysUntilExam()} Tage bis zur Prüfung` : `Lernpfad · Phase ${day.woche} · Tag ${day.tag} von ${days.length}`),
+          h("div.small.muted", day.weiter ? `Weiterüben · ${day.dauer}` : day.endspurt ? `Endspurt · noch ${daysUntilExam()} Tage bis zur Prüfung` : `Lernpfad · Phase ${day.woche} · Tag ${day.tag} von ${days.length}`),
           h("h2", day.titel),
           h("ul.mini-steps", day.schritte.map((st) => h("li", stepLabel(st)))),
-          h("button.btn.primary.wide", { onclick: () => nav(day.endspurt ? "#/endspurt" : "#/tag/" + day.tag) }, dayDone(day.tag) ? (day.endspurt ? "Noch eine Runde" : "Wiederholen") : "▶︎ Tagessession starten"),
-          h("p.small.muted.center", day.endspurt ? (day.hinweis || "") : "Aufwärmen → Hauptteil & Schreiben → Sprechen → Fehlerwiederholung")),
+          h("button.btn.primary.wide", { onclick: () => nav(day.weiter ? "#/weiter/" + day.fokus : day.endspurt ? "#/endspurt" : "#/tag/" + day.tag) }, dayDone(day.tag) ? (day.endspurt || day.weiter ? "Noch eine Runde" : "Wiederholen") : "▶︎ Tagessession starten"),
+          day.weiter ? h("div.chips.center", h("span.small.muted", "Heute lieber: "), WEITER_FOKUS.map((f) => h("button.chip" + (f.key === day.fokus ? ".on" : ""), { onclick: () => { localStorage.setItem("weiterFokus:" + dayKey(), f.key); viewHome(); } }, f.icon + " " + f.name))) : null,
+          h("p.small.muted.center", day.weiter || day.endspurt ? (day.hinweis || "") : "Aufwärmen → Hauptteil & Schreiben → Sprechen → Fehlerwiederholung")),
     sprechKarte(),
     h("div.grid2",
       h("button.tile", { onclick: () => nav("#/fehler/wiederholen") }, h("div.tile-ico", "🛠️"), h("div", "Fehler"), h("div.small.muted", `${due} fällig`)),
@@ -306,8 +312,10 @@ async function viewVocab(kind) {
   const all = await load(kind);
   clear(main).append(topbar(), h("h1", kind === "wortschatz" ? "Akademischer Wortschatz" : "Redewendungen & Redemittel"),
     h("div.stat-row", h("div.stat", h("b", st.learned), h("span", "gelernt")), h("div.stat", h("b", st.seen - st.learned), h("span", "im Training")), h("div.stat", h("b", all.length - st.seen), h("span", "neu"))),
-    h("button.btn.primary.wide", { onclick: () => nav(`#/${kind}/runde`) }, `▶︎ Runde starten (${st.due} fällig)`));
+    h("button.btn.primary.wide", { onclick: () => nav(`#/${kind}/runde`) }, kind === "wortschatz" ? (st.due ? `▶︎ Runde starten (${st.due} fällig)` : "▶︎ Runde starten – geht immer") : `▶︎ Runde starten (${st.due} fällig)`));
   if (kind === "wortschatz") {
+    const ART = [["Verben", (w) => w.wortart === "Verb"], ["Verben mit Präposition", (w) => w.wortart === "Verb" && /\+ ?[AD]\b/.test(w.wort)], ["Nomen-Verb-Verbindungen", (w) => w.wortart === "Ausdruck"], ["Nomen", (w) => w.wortart === "Nomen"], ["Adjektive", (w) => w.wortart === "Adjektiv"]];
+    main.append(h("h2", "Nach Wortart"), h("div.chips", ART.filter(([, f]) => all.some(f)).map(([v, f]) => h("button.chip", { onclick: () => exercise(() => srsRound(main, "wort", { filter: f, title: v }), "#/wortschatz") }, `${v} (${all.filter(f).length})`))));
     main.append(h("h2", "Nach Thema"), h("div.chips", Object.entries(THEMEN).filter(([k]) => all.some((w) => w.thema === k)).map(([k, v]) => h("button.chip", { onclick: () => exercise(() => srsRound(main, "wort", { filter: (w) => w.thema === k, title: v }), "#/wortschatz") }, v))));
     main.append(h("button.btn.wide", { onclick: () => exercise(() => matchRound(main, "wort"), "#/wortschatz") }, "🔗 Zuordnen"));
     main.append(h("button.btn.wide", { onclick: async () => { const learned = all.filter((w) => store.card(w.id)?.seen); const w = learned.length ? learned[Math.floor(Math.random() * learned.length)] : all[0]; exercise(() => satzWerkstatt(main, "wort", w), "#/wortschatz"); } }, "✍️ Eigenen Satz bilden"));
@@ -597,6 +605,7 @@ async function route() {
       case "pfad": return viewPfad();
       case "tag": { const days = await lernpfad(); const d = days.find((x) => x.tag === +b); if (!d || d.tag > unlockedUpTo(days)) return nav("#/pfad"); return exercise(() => runDay(main, d, nav), "#/"); }
       case "endspurt": return exercise(() => runDay(main, endspurtDay(daysUntilExam()), nav), "#/");
+      case "weiter": return exercise(() => runDay(main, weiterDay(b), nav), "#/");
       case "ueben": return viewUeben();
       case "sb": return viewList("sb");
       case "lesen": return viewList("lesen");

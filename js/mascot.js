@@ -105,6 +105,11 @@ export function greetingLine({ name, streak, activeToday, xpToday, goal, dayNum,
   if (firstTime) return `Hallo${n}! Ich bin Tarsi, ein Koboldmaki von den Philippinen. Ich begleite dich bis zur Prüfung. Fangen wir mit einem kleinen Test an? 🧭`;
   if (daysLeft === 0) return `Heute ist der große Tag${n}! Atme tief durch – du bist so gut vorbereitet. Ich drück dir alle zehn Finger! 🍀`;
   if (daysLeft === 1) return `Morgen ist Prüfung! Heute nur noch locker wiederholen und früh schlafen. Du schaffst das! 💛`;
+  if (daysLeft < 0) {
+    if (xpToday >= goal) return pick([`Für heute geschafft${n}! Jetzt ist Pause. ☕`, `Super gemacht${n} – Schritt für Schritt bleibt das Deutsch frisch. ✨`]);
+    if (activeToday) return `Schön, dass du da bist${n}! Eine Tagessession reicht für heute. 💪`;
+    return pick([`Hallo${n}! Heute ganz entspannt: ein Bereich, ein bisschen Wortschatz. 😊`, `Hallo${n}! Eine kleine Runde für heute? Ich bin dabei. 💛`, `Schön, dass du dranbleibst${n}! 🌱`]);
+  }
   if (xpToday >= goal) return pick([`Tagesziel geschafft${n}! Ich bin so stolz auf dich. 🎉`, `Wow, heute warst du richtig fleißig! Gönn dir eine Pause. ☕`, `Ziel erreicht! Jede Übung bringt dich näher an den 12.12. ✨`]);
   if (activeToday) return pick([`Schön, dass du wieder da bist${n}! Noch ${goal - xpToday} XP bis zum Tagesziel. 💪`, `Weiter geht's! Wir sind heute schon gut unterwegs. 🚀`]);
   if (streak >= 3) return `${streak} Tage am Stück${n}! Lass die Flamme heute nicht ausgehen. 🔥`;

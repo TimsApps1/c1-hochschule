@@ -112,6 +112,51 @@ export function endspurtDay(daysLeft) {
   }
   return { tag: "E-" + today, datum: today, woche: 4, titel, schritte, hinweis, endspurt: true };
 }
+// ---------- Weiterüben (nach der Prüfung, ab 13.12.) ----------
+// Wunsch der Lernerin (19.12.): weniger intensiv. Pro Tag EIN Bereich (rotierend, frei wählbar), kurzes Aufwärmen,
+// keine Fehlerwiederholung am Ende, kein automatisches „Heute sprechen“. Die Tagessession erfüllt das Tagesziel.
+export const WEITER_AB = "2026-12-13";
+export function weiterModus(today = dayKey()) {
+  return today >= WEITER_AB;
+}
+export const WEITER_FOKUS = [
+  { key: "lesen", name: "Lesen", icon: "📖" },
+  { key: "schreiben", name: "Schreiben", icon: "✍️" },
+  { key: "hoeren", name: "Hören", icon: "🎧" },
+  { key: "sprechen", name: "Sprechen", icon: "🎤" },
+  { key: "sb", name: "Grammatik", icon: "🧩" },
+  { key: "wortschatz", name: "Wortschatz", icon: "📚", nurWahl: true }, // nicht in der Reihum-Folge, aber jederzeit wählbar
+];
+const REIHUM = WEITER_FOKUS.filter((f) => !f.nurWahl);
+const tageSeit = (a, b) => Math.round((new Date(b + "T12:00:00") - new Date(a + "T12:00:00")) / 864e5);
+/** Vorschlag für heute: Bereiche reihum, Tag für Tag. */
+export function weiterFokusVorschlag(today = dayKey()) {
+  return REIHUM[((tageSeit(WEITER_AB, today) % REIHUM.length) + REIHUM.length) % REIHUM.length].key;
+}
+/** Wurde heute schon eine Weiterüben-Session abgeschlossen (egal welcher Bereich)? */
+export function weiterHeuteGeschafft(today = dayKey()) {
+  return store.attempts.some((a) => a.modul === "lektion" && String(a.itemId).startsWith("tag-W-" + today));
+}
+export function weiterDay(fokus = weiterFokusVorschlag()) {
+  const today = dayKey();
+  const f = WEITER_FOKUS.find((x) => x.key === fokus) || WEITER_FOKUS[0];
+  const runde = Math.floor(tageSeit(WEITER_AB, today) / REIHUM.length); // jede Runde ein anderer Teil
+  const reihum = (arr) => arr[((runde % arr.length) + arr.length) % arr.length];
+  const minis = ["einleitung", "zitate", "argument", "gegenargument", "schluss", "umformen"];
+  const schritte = {
+    lesen: [W("lesen", { teil: reihum(["lv1", "lv2", "lv3"]) })],
+    hoeren: [W("hoeren", { teil: reihum(["hv1", "hv2", "hv3"]) })],
+    // abwechselnd zwei Kurz-Schreiben oder ein ganzer Text im Übungsmodus (ohne Uhr, mit Ideen und Gerüst)
+    schreiben: runde % 2 === 0 ? [W("schreiben_mini", { art: reihum(minis) }), W("schreiben_mini", { art: minis[(minis.indexOf(reihum(minis)) + 3) % minis.length] })] : [W("schreiben", { modus: "uebung" })],
+    sprechen: [W("sprechtraining")],
+    sb: [runde % 2 === 0 ? W("grammatik", { kategorie: weakestGrammar() }) : W("sb", { modus: "uebung" })],
+    wortschatz: [W("wortschatz"), W("wortschatz")],
+  }[f.key];
+  const dauer = f.key === "schreiben" && runde % 2 === 1 ? "ca. 60 Min." : "ca. 20–30 Min.";
+  return { tag: `W-${today}-${f.key}`, datum: today, woche: 4, weiter: true, fokus: f.key, ohneHeuteSprechen: true, leicht: true, nurWortAufwaermen: true, ohneAufwaermen: f.key === "wortschatz",
+    titel: `${f.icon} Heute: ${f.name}`, schritte, dauer,
+    hinweis: `Ein Bereich pro Tag, ${dauer}. Kurz aufwärmen, dann ${f.name} – fertig. Damit ist dein Tagesziel erreicht.` };
+}
 const AUTO_STEP = { typ: "auto" };
 
 // ---------- Items auswählen ----------
@@ -316,7 +361,7 @@ export function sessionSteps(day, { sprech = false, order = ORDER } = {}) {
   // „Heute sprechen“ – nicht an Test-Tagen und nicht, wenn der Tag schon Sprechen enthält.
   // Nur für Tage, die nach dem Update begonnen wurden (sprech), damit begonnene Tage ihren Stand behalten.
   const sp = sprech && !big && !day.ohneHeuteSprechen && !day.schritte.some((s) => s.typ === "sprechen" || s.typ === "teiltest") ? [{ typ: "sprechtraining" }] : [];
-  const warm = big || day.ohneAufwaermen ? [] : [{ typ: "warmup" }, { typ: "warmup_rw" }];
+  const warm = big || day.ohneAufwaermen ? [] : day.nurWortAufwaermen ? [{ typ: "warmup" }] : [{ typ: "warmup" }, { typ: "warmup_rw" }];
   const tail = big || day.leicht || day.schritte.some((s) => s.typ === "fehler") ? [] : [{ typ: "fehler" }];
   // „Aufgaben verstehen“ am Ende (Woche 1–3) – nur noch in alten Reihenfolgen (1, 2); seit Reihenfolge 3 gestrichen (Wunsch der Lernerin, 25.11.)
   const verstehen = order < 3 && !big && day.woche <= 3 ? [{ typ: "aufgaben", n: 3 }] : [];
@@ -356,7 +401,7 @@ export async function runDay(el, day, nav) {
   const overview = () => new Promise((resolve) => {
     clear(el);
     const doneCount = state.done.length;
-    el.append(h("div.ex-head", h("button.icon-btn", { onclick: () => resolve("exit") }, "✕"), h("div", h("strong", day.endspurt ? day.titel : `Tag ${day.tag}: ${day.titel}`), h("div.muted.small", day.endspurt ? "Endspurt" : `Phase ${day.woche}`)), h("span")),
+    el.append(h("div.ex-head", h("button.icon-btn", { onclick: () => resolve("exit") }, "✕"), h("div", h("strong", day.endspurt || day.weiter ? day.titel : `Tag ${day.tag}: ${day.titel}`), h("div.muted.small", day.weiter ? "Weiterüben" : day.endspurt ? "Endspurt" : `Phase ${day.woche}`)), h("span")),
       day.hinweis ? h("p.callout", day.hinweis) : null,
       h("ol.steps", steps.map((s, i) => h("li" + (state.done.includes(i) ? ".done" : ""), h("span", stepLabel(state.resolved[i] || s)), state.done.includes(i) ? h("span", "✓") : null))),
       h("button.btn.primary.wide", { onclick: () => resolve("go") }, doneCount ? "Weiter lernen" : "Los geht's"),
@@ -379,7 +424,7 @@ export async function runDay(el, day, nav) {
   clear(el);
   const s = streakInfo();
   await new Promise((resolve) => el.append(h("div.result",
-    mascot("cheer", 140, "bounce"), h("h2", day.endspurt ? "Endspurt-Tag geschafft!" : `Tag ${day.tag} geschafft!`), h("div.xp-pill", "+20 XP Tagesbonus"),
+    mascot("cheer", 140, "bounce"), h("h2", day.weiter ? "Für heute geschafft! 🎉" : day.endspurt ? "Endspurt-Tag geschafft!" : `Tag ${day.tag} geschafft!`), h("div.xp-pill", "+20 XP Tagesbonus"),
     h("p", `🔥 Streak: ${s.streak} Tag(e)`),
     s.freezes < MAX_FREEZES ? h("button.btn.wide", { onclick: () => { resolve(); nav("#/bonus"); } }, "❄️ Bonusrunde (5 Min.) – Streak-Freeze verdienen") : h("p.muted.small", "Du hast schon 2 Streak-Freezes."),
     h("button.btn.primary.wide", { onclick: () => { resolve(); nav("#/"); } }, "Zur Startseite"))));
