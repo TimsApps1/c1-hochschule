@@ -1,6 +1,6 @@
 # Plan & Entscheidungen – Lern-App „C1 Hochschule“
 
-Stand: 12.11.2026 · Prüfung: 12.12.2026 · Lernerin: Lehrkraft mit ausländischem Abschluss (B2/C1, Schwächen: Sprachbausteine/Grammatik, Schreiben, Hören)
+Stand: 12.11.2026 · Prüfung: 12.12.2026 · Zielgruppe: Lernende auf B2/C1-Niveau
 
 ## Wichtige Korrekturen aus der Recherche (Phase 0)
 
@@ -48,7 +48,7 @@ Siehe `docs/PRUEFUNGSFORMAT.md` (mit Quellen, Unsicheres mit ⚠ markiert). Abwe
 | Strategiekarten + Checkliste Prüfungstag | ~13 | – |
 | Echte Audios (nur verlinkt, geprüft 12.11.) | 45 | – |
 
-Etwa ein Drittel der Inhalte hat Bezug zur Lernerin (Lehramt, Biologie, Anerkennung, Leben in Deutschland).
+Etwa ein Drittel der Inhalte hat Bezug zur Zielgruppe (Lehramt, Anerkennung, Leben in Deutschland).
 Alle Texte und Aufgaben sind selbst geschrieben; telc-Materialien dienten nur der Formatanalyse.
 
 ## Lernpfad (20 Tage, `scripts/build-lernpfad.mjs`) – geändert am 16.11. auf Wunsch der Lernerin

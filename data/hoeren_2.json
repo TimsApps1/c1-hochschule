@@ -279,7 +279,7 @@
     "skript": [
       {
         "sp": "A",
-        "text": "Guten Abend und willkommen bei „Campus und Karriere“. Kaum ein Thema beschäftigt Schulen, Eltern und Bildungspolitik so sehr wie der Mangel an Lehrkräften. Nach manchen Berechnungen könnten in Deutschland bis Mitte der dreißiger Jahre mehrere zehntausend Lehrerinnen und Lehrer fehlen. Gleichzeitig leben hier viele ausgebildete Lehrkräfte aus dem Ausland, die oft lange auf ihre Anerkennung warten. Darüber spreche ich heute mit der Bildungsforscherin Sabine Hollmann und mit Marisol Reyes, die in Chile Lehrerin war und seit einigen Jahren in Nordrhein-Westfalen unterrichtet. Frau Hollmann, fangen wir mit Ihnen an: Wie groß ist das Problem wirklich?"
+        "text": "Guten Abend und willkommen bei „Campus und Karriere“. Kaum ein Thema beschäftigt Schulen, Eltern und Bildungspolitik so sehr wie der Mangel an Lehrkräften. Nach manchen Berechnungen könnten in Deutschland bis Mitte der dreißiger Jahre mehrere zehntausend Lehrerinnen und Lehrer fehlen. Gleichzeitig leben hier viele ausgebildete Lehrkräfte aus dem Ausland, die oft lange auf ihre Anerkennung warten. Darüber spreche ich heute mit der Bildungsforscherin Sabine Hollmann und mit Marisol Reyes, die in Chile Lehrerin war und seit einigen Jahren an einer deutschen Schule unterrichtet. Frau Hollmann, fangen wir mit Ihnen an: Wie groß ist das Problem wirklich?"
       },
       {
         "sp": "B",
@@ -973,7 +973,7 @@
       },
       {
         "sp": "B",
-        "text": "Das ist wohl der verbreitetste Mythos überhaupt. Kinder sind von Natur aus darauf eingestellt, mit mehreren Sprachen umzugehen; weltweit ist Mehrsprachigkeit ja eher die Regel als die Ausnahme. Denken Sie an Länder wie Indien oder die Philippinen, wo viele Kinder ganz selbstverständlich mit drei Sprachen aufwachsen. Was stimmt, ist Folgendes: Wenn man nur eine der Sprachen betrachtet, haben mehrsprachige Kinder oft einen etwas kleineren Wortschatz als gleichaltrige einsprachige Kinder. Rechnet man aber beide Sprachen zusammen, ist der Wortschatz vergleichbar groß. Wer also nur in einer Sprache zählt, sieht ein Defizit, das eigentlich keins ist."
+        "text": "Das ist wohl der verbreitetste Mythos überhaupt. Kinder sind von Natur aus darauf eingestellt, mit mehreren Sprachen umzugehen; weltweit ist Mehrsprachigkeit ja eher die Regel als die Ausnahme. Denken Sie an Länder wie Indien oder Nigeria, wo viele Kinder ganz selbstverständlich mit drei Sprachen aufwachsen. Was stimmt, ist Folgendes: Wenn man nur eine der Sprachen betrachtet, haben mehrsprachige Kinder oft einen etwas kleineren Wortschatz als gleichaltrige einsprachige Kinder. Rechnet man aber beide Sprachen zusammen, ist der Wortschatz vergleichbar groß. Wer also nur in einer Sprache zählt, sieht ein Defizit, das eigentlich keins ist."
       },
       {
         "sp": "A",
@@ -1859,7 +1859,7 @@
     "bezug": true,
     "pruefung": 2,
     "niveau": "C1",
-    "situation": "Sie hören eine Sendung aus der Reihe „Arbeitswelt im Wandel“ mit einer Arbeitsmarktforscherin und einem Pflegefachmann, der von den Philippinen nach Deutschland gekommen ist.",
+    "situation": "Sie hören eine Sendung aus der Reihe „Arbeitswelt im Wandel“ mit einer Arbeitsmarktforscherin und einem Pflegefachmann, der aus Indien nach Deutschland gekommen ist.",
     "rollen": [
       {
         "sp": "A",
@@ -1871,13 +1871,13 @@
       },
       {
         "sp": "C",
-        "name": "Jerome Santos, Pflegefachmann auf einer Intensivstation"
+        "name": "Joseph Varghese, Pflegefachmann auf einer Intensivstation"
       }
     ],
     "skript": [
       {
         "sp": "A",
-        "text": "Herzlich willkommen bei „Arbeitswelt im Wandel“. Ob im Krankenhaus, im Handwerk oder in der Kita: Überall fehlen Fachkräfte. Nach manchen Schätzungen bräuchte Deutschland jedes Jahr mehrere hunderttausend Menschen aus dem Ausland, nur um die Zahl der Erwerbstätigen stabil zu halten. Die Politik hat die Regeln für die Einwanderung in den letzten Jahren deutlich gelockert. Aber reicht das? Darüber spreche ich mit der Arbeitsmarktforscherin Katharina Vogt und mit Jerome Santos. Er ist vor sechs Jahren von den Philippinen gekommen und arbeitet heute als Pflegefachmann auf einer Intensivstation. Frau Vogt, ist Zuwanderung die Lösung für den Fachkräftemangel?"
+        "text": "Herzlich willkommen bei „Arbeitswelt im Wandel“. Ob im Krankenhaus, im Handwerk oder in der Kita: Überall fehlen Fachkräfte. Nach manchen Schätzungen bräuchte Deutschland jedes Jahr mehrere hunderttausend Menschen aus dem Ausland, nur um die Zahl der Erwerbstätigen stabil zu halten. Die Politik hat die Regeln für die Einwanderung in den letzten Jahren deutlich gelockert. Aber reicht das? Darüber spreche ich mit der Arbeitsmarktforscherin Katharina Vogt und mit Joseph Varghese. Er ist vor sechs Jahren aus Indien gekommen und arbeitet heute als Pflegefachmann auf einer Intensivstation. Frau Vogt, ist Zuwanderung die Lösung für den Fachkräftemangel?"
       },
       {
         "sp": "B",
@@ -1885,11 +1885,11 @@
       },
       {
         "sp": "A",
-        "text": "Herr Santos, wie sind Sie nach Deutschland gekommen?"
+        "text": "Herr Varghese, wie sind Sie nach Deutschland gekommen?"
       },
       {
         "sp": "C",
-        "text": "Über ein Anwerbeprogramm. Mehrere deutsche Kliniken haben damals gezielt Pflegekräfte auf den Philippinen gesucht. Ich hatte dort vier Jahre Krankenpflege studiert und schon drei Jahre in einem großen Krankenhaus in Manila gearbeitet. Das Programm hat den Sprachkurs bezahlt, man braucht für die Pflege mindestens das Niveau B zwei, und hat bei den Formalitäten geholfen. Das war ein großes Glück, ohne diese Unterstützung hätte ich das wahrscheinlich nicht geschafft. Wir waren damals eine Gruppe von zwölf Leuten und haben uns gegenseitig sehr geholfen. Mit einigen bin ich bis heute eng befreundet."
+        "text": "Über ein Anwerbeprogramm. Mehrere deutsche Kliniken haben damals gezielt Pflegekräfte in Indien gesucht, vor allem im Bundesstaat Kerala. Ich hatte dort vier Jahre Krankenpflege studiert und schon drei Jahre in einem großen Krankenhaus in Kochi gearbeitet. Das Programm hat den Sprachkurs bezahlt, man braucht für die Pflege mindestens das Niveau B zwei, und hat bei den Formalitäten geholfen. Das war ein großes Glück, ohne diese Unterstützung hätte ich das wahrscheinlich nicht geschafft. Wir waren damals eine Gruppe von zwölf Leuten und haben uns gegenseitig sehr geholfen. Mit einigen bin ich bis heute eng befreundet."
       },
       {
         "sp": "A",
@@ -1905,7 +1905,7 @@
       },
       {
         "sp": "C",
-        "text": "Oh ja. Auf den Philippinen ist die Pflege ein Studienberuf mit viel Prestige. Die Körperpflege, also Patienten waschen, beim Essen helfen, das machen dort oft die Angehörigen. Hier gehört das ganz selbstverständlich zu unseren Aufgaben. Ich gebe zu, am Anfang war ich ein bisschen gekränkt. Ich dachte: Dafür habe ich vier Jahre studiert? Bei einigen medizinischen Aufgaben ist die Arbeit zwischen Ärzten und Pflege hier auch etwas anders verteilt, aber daran gewöhnt man sich schnell. Inzwischen sehe ich das mit der Körperpflege ganz anders. Gerade dabei merkt man, wie es einem Patienten wirklich geht. Heute arbeite ich auf der Intensivstation und leite selbst neue Kolleginnen und Kollegen an."
+        "text": "Oh ja. In Indien ist die Pflege für viele ein Studienberuf mit Bachelorabschluss. Die Körperpflege, also Patienten waschen, beim Essen helfen, das machen dort im Krankenhaus oft die Angehörigen. Hier gehört das ganz selbstverständlich zu unseren Aufgaben. Ich gebe zu, am Anfang war ich ein bisschen gekränkt. Ich dachte: Dafür habe ich vier Jahre studiert? Bei einigen medizinischen Aufgaben ist die Arbeit zwischen Ärzten und Pflege hier auch etwas anders verteilt, aber daran gewöhnt man sich schnell. Inzwischen sehe ich das mit der Körperpflege ganz anders. Gerade dabei merkt man, wie es einem Patienten wirklich geht. Heute arbeite ich auf der Intensivstation und leite selbst neue Kolleginnen und Kollegen an."
       },
       {
         "sp": "A",
@@ -1921,15 +1921,15 @@
       },
       {
         "sp": "B",
-        "text": "Das ist eine sehr berechtigte Frage. Die Weltgesundheitsorganisation führt eine Liste von Ländern mit einem kritischen Mangel an Gesundheitspersonal. Aus diesen Ländern soll nicht aktiv angeworben werden, und Deutschland hält sich daran. Die Philippinen stehen nicht auf dieser Liste. Das Land bildet seit Jahrzehnten ganz bewusst mehr Pflegekräfte aus, als es selbst beschäftigt, auch weil die Geldüberweisungen der Menschen im Ausland für viele Familien wichtig sind. Trotzdem fehlen auch dort, vor allem auf dem Land, Fachkräfte. Man macht es sich also zu einfach, wenn man sagt, dabei würden alle Seiten nur gewinnen."
+        "text": "Das ist eine sehr berechtigte Frage. Die Weltgesundheitsorganisation führt eine Liste von Ländern mit einem kritischen Mangel an Gesundheitspersonal. Aus diesen Ländern soll nicht aktiv angeworben werden, und Deutschland hält sich daran. Indien steht nicht auf dieser Liste. Vor allem im Bundesstaat Kerala werden seit Jahrzehnten sehr viele Pflegekräfte ausgebildet, auch mit Blick auf das Ausland, weil die Geldüberweisungen der Menschen im Ausland für viele Familien wichtig sind. Trotzdem fehlen auch dort, vor allem auf dem Land, Fachkräfte. Man macht es sich also zu einfach, wenn man sagt, dabei würden alle Seiten nur gewinnen."
       },
       {
         "sp": "C",
-        "text": "Darf ich dazu etwas sagen? Meine Mutter sagt mir am Telefon oft, dass ich ihr fehle. Und meinem alten Krankenhaus in Manila fehle ich bestimmt auch. Gleichzeitig unterstütze ich mit meinem Gehalt meine ganze Familie, meine jüngere Schwester konnte damit studieren. Es ist kompliziert, und ich glaube, das muss man auch so stehen lassen."
+        "text": "Darf ich dazu etwas sagen? Meine Mutter sagt mir am Telefon oft, dass ich ihr fehle. Und meinem alten Krankenhaus in Kochi fehle ich bestimmt auch. Gleichzeitig unterstütze ich mit meinem Gehalt meine ganze Familie, meine jüngere Schwester konnte damit studieren. Es ist kompliziert, und ich glaube, das muss man auch so stehen lassen."
       },
       {
         "sp": "A",
-        "text": "Was war für Sie persönlich die größte Hürde, Herr Santos? Die Sprache?"
+        "text": "Was war für Sie persönlich die größte Hürde, Herr Varghese? Die Sprache?"
       },
       {
         "sp": "C",
@@ -1937,7 +1937,7 @@
       },
       {
         "sp": "B",
-        "text": "Das, was Herr Santos beschreibt, ist leider kein Einzelfall. Wir wissen aus Befragungen, dass ein erheblicher Teil der zugewanderten Fachkräfte Deutschland nach einigen Jahren wieder verlässt. Das Gehalt spielt dabei so gut wie keine Rolle. Häufig genannt werden Diskriminierung im Alltag, Schwierigkeiten, die Familie nachzuholen, und eine Bürokratie, die als abweisend erlebt wird. Willkommenskultur ist deshalb kein Schlagwort für Sonntagsreden. Sie entscheidet ganz praktisch darüber, ob die Menschen bleiben."
+        "text": "Das, was Herr Varghese beschreibt, ist leider kein Einzelfall. Wir wissen aus Befragungen, dass ein erheblicher Teil der zugewanderten Fachkräfte Deutschland nach einigen Jahren wieder verlässt. Das Gehalt spielt dabei so gut wie keine Rolle. Häufig genannt werden Diskriminierung im Alltag, Schwierigkeiten, die Familie nachzuholen, und eine Bürokratie, die als abweisend erlebt wird. Willkommenskultur ist deshalb kein Schlagwort für Sonntagsreden. Sie entscheidet ganz praktisch darüber, ob die Menschen bleiben."
       },
       {
         "sp": "A",
@@ -1949,7 +1949,7 @@
       },
       {
         "sp": "A",
-        "text": "Herr Santos, und was raten Sie Menschen, die jetzt überlegen, nach Deutschland zu kommen?"
+        "text": "Herr Varghese, und was raten Sie Menschen, die jetzt überlegen, nach Deutschland zu kommen?"
       },
       {
         "sp": "C",
@@ -1957,7 +1957,7 @@
       },
       {
         "sp": "A",
-        "text": "Katharina Vogt und Jerome Santos, vielen Dank für das Gespräch."
+        "text": "Katharina Vogt und Joseph Varghese, vielen Dank für das Gespräch."
       }
     ],
     "items": [
@@ -1974,18 +1974,18 @@
       },
       {
         "nr": 2,
-        "stamm": "Herr Santos kam nach Deutschland, …",
+        "stamm": "Herr Varghese kam nach Deutschland, …",
         "optionen": [
           "über ein Programm deutscher Kliniken zur Anwerbung von Pflegekräften.",
           "um hier Krankenpflege zu studieren.",
           "weil Angehörige von ihm bereits hier lebten."
         ],
         "loesung": 0,
-        "erklaerung": "Er kam „über ein Anwerbeprogramm“ deutscher Kliniken. Krankenpflege hatte er bereits vier Jahre auf den Philippinen studiert."
+        "erklaerung": "Er kam „über ein Anwerbeprogramm“ deutscher Kliniken. Krankenpflege hatte er bereits vier Jahre in Indien studiert."
       },
       {
         "nr": 3,
-        "stamm": "Während des Anerkennungsverfahrens arbeitete Herr Santos …",
+        "stamm": "Während des Anerkennungsverfahrens arbeitete Herr Varghese …",
         "optionen": [
           "bereits auf der Intensivstation.",
           "als Anleiter für neue Kollegen.",
@@ -1996,14 +1996,14 @@
       },
       {
         "nr": 4,
-        "stamm": "Am Anfang war Herr Santos gekränkt, weil …",
+        "stamm": "Am Anfang war Herr Varghese gekränkt, weil …",
         "optionen": [
           "auch die Körperpflege der Patienten zu seinen Aufgaben gehörte.",
           "seine Kollegen ihn fachlich nicht ernst nahmen.",
           "er weniger verdiente, als ihm versprochen worden war."
         ],
         "loesung": 0,
-        "erklaerung": "Auf den Philippinen übernehmen oft Angehörige das Waschen und Essen; hier gehört es zur Pflege. „Dafür habe ich vier Jahre studiert?“ Die andere Aufgabenverteilung bei medizinischen Aufgaben fand er dagegen leicht."
+        "erklaerung": "In Indien übernehmen im Krankenhaus oft Angehörige das Waschen und Essen; hier gehört es zur Pflege. „Dafür habe ich vier Jahre studiert?“ Die andere Aufgabenverteilung bei medizinischen Aufgaben fand er dagegen leicht."
       },
       {
         "nr": 5,
@@ -2032,15 +2032,15 @@
         "stamm": "Zur Anwerbung aus Ländern mit eigenem Personalmangel sagt Frau Vogt, dass …",
         "optionen": [
           "sie für alle Beteiligten ein Gewinn ist.",
-          "die Philippinen auf der Liste der Weltgesundheitsorganisation stehen.",
+          "Indien auf der Liste der Weltgesundheitsorganisation steht.",
           "aus bestimmten Ländern nicht aktiv angeworben werden soll."
         ],
         "loesung": 2,
-        "erklaerung": "Aus Ländern auf der Liste der Weltgesundheitsorganisation „soll nicht aktiv angeworben werden“. Die Philippinen stehen nicht darauf, und dass alle Seiten nur gewinnen, hält sie für zu einfach."
+        "erklaerung": "Aus Ländern auf der Liste der Weltgesundheitsorganisation „soll nicht aktiv angeworben werden“. Indien steht nicht darauf, und dass alle Seiten nur gewinnen, hält sie für zu einfach."
       },
       {
         "nr": 8,
-        "stamm": "Am schwierigsten war für Herrn Santos …",
+        "stamm": "Am schwierigsten war für Herrn Varghese …",
         "optionen": [
           "die deutsche Fachsprache im Krankenhaus.",
           "die Einsamkeit im ersten Winter und die Wohnungssuche.",
@@ -2058,11 +2058,11 @@
           "des kalten und dunklen Winters."
         ],
         "loesung": 0,
-        "erklaerung": "Genannt werden Diskriminierung, Probleme beim Familiennachzug und abweisende Bürokratie. Das Gehalt spielt „so gut wie keine Rolle“. Den Winter erwähnt nur Herr Santos für sich selbst."
+        "erklaerung": "Genannt werden Diskriminierung, Probleme beim Familiennachzug und abweisende Bürokratie. Das Gehalt spielt „so gut wie keine Rolle“. Den Winter erwähnt nur Herr Varghese für sich selbst."
       },
       {
         "nr": 10,
-        "stamm": "Neuen Fachkräften rät Herr Santos unter anderem, …",
+        "stamm": "Neuen Fachkräften rät Herr Varghese unter anderem, …",
         "optionen": [
           "nur so viel Deutsch zu lernen, wie die Prüfung verlangt.",
           "sich auch außerhalb der Arbeit Kontakte zu suchen.",

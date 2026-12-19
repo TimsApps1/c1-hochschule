@@ -485,7 +485,7 @@
     ],
     "loesung": 2,
     "erklaerung": "Perfekt Passiv: „sein + Partizip II + worden“. Im Passiv heißt das Partizip von „werden“ immer „worden“, nicht „geworden“.",
-    "beispiel": "Mein Abschluss **ist** im Mai als gleichwertig **anerkannt worden**."
+    "beispiel": "Ihr Abschluss **ist** im Mai als gleichwertig **anerkannt worden**."
   },
   {
     "id": "dr_passiv_d06",
@@ -588,7 +588,7 @@
     "kategorie": "passiv",
     "niveau": "C1",
     "bezug": true,
-    "satz": "Ich habe erfahren, dass mein Abschluss bereits ___.",
+    "satz": "Sie hat erfahren, dass ihr Abschluss bereits ___.",
     "optionen": [
       "ist anerkannt worden",
       "worden anerkannt ist",
@@ -872,7 +872,7 @@
     "kategorie": "relativsatz",
     "niveau": "B2+",
     "bezug": true,
-    "satz": "Ich ziehe nach Münster, ___ ich eine Stelle als Biologielehrerin bekommen habe.",
+    "satz": "Ich ziehe nach Leipzig, ___ ich eine Stelle als Biologielehrerin bekommen habe.",
     "optionen": [
       "wo",
       "wohin",
@@ -1042,7 +1042,7 @@
     "kategorie": "pronomen",
     "niveau": "B2+",
     "bezug": true,
-    "satz": "Seit Monaten warte ich ___, dass mein Abschluss anerkannt wird.",
+    "satz": "Seit Monaten wartet er ___, dass sein Abschluss anerkannt wird.",
     "optionen": [
       "darüber",
       "worauf",
@@ -1122,7 +1122,7 @@
     "kategorie": "pronomen",
     "niveau": "C1",
     "bezug": true,
-    "satz": "___ fehlen an vielen Schulen in NRW Lehrkräfte für Naturwissenschaften.",
+    "satz": "___ fehlen an vielen Schulen in Deutschland Lehrkräfte für Naturwissenschaften.",
     "optionen": [
       "Das",
       "Sie",
@@ -1315,7 +1315,7 @@
     ],
     "loesung": 3,
     "erklaerung": "Vergangenheit in der indirekten Rede: Konjunktiv I von „haben“ + Partizip II. „schicken“ bildet das Perfekt mit „haben“ → „er habe … geschickt“.",
-    "beispiel": "Sie erzählte, sie **habe** in Manila Biologie **studiert**."
+    "beispiel": "Sie erzählte, sie **habe** in Krakau Biologie **studiert**."
   },
   {
     "id": "dr_konjunktiv_d04",
@@ -1436,8 +1436,8 @@
     "bezug": true,
     "typ": "umformung",
     "aufgabe": "Geben Sie die Aussage in indirekter Rede wieder (Konjunktiv I).",
-    "ausgang": "Frau Reyes sagt: „Ich unterrichte seit zehn Jahren Biologie.“",
-    "vorgabe": "Frau Reyes sagt, sie ___.",
+    "ausgang": "Frau Petrović sagt: „Ich unterrichte seit zehn Jahren Biologie.“",
+    "vorgabe": "Frau Petrović sagt, sie ___.",
     "loesung": "unterrichte seit zehn Jahren Biologie",
     "akzeptiert": [],
     "erklaerung": "„ich“ wird zu „sie“. Konjunktiv I 3. Person Singular: Stamm + „-e“ → „sie unterrichte“ (unterscheidet sich vom Indikativ „unterrichtet“).",
@@ -1794,7 +1794,7 @@
     "kategorie": "partizip",
     "niveau": "B2+",
     "bezug": true,
-    "satz": "Der ___ Antrag wurde an die Bezirksregierung weitergeleitet.",
+    "satz": "Der ___ Antrag wurde an die zuständige Behörde weitergeleitet.",
     "optionen": [
       "einreichende",
       "eingereichten",

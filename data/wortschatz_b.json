@@ -20,9 +20,9 @@
       "ein Anerkennungsverfahren einleiten",
       "das Anerkennungsverfahren durchlaufen"
     ],
-    "beispiel": "Für das Anerkennungsverfahren muss ich beglaubigte Kopien meiner philippinischen Zeugnisse einreichen.",
+    "beispiel": "Für das Anerkennungsverfahren muss man beglaubigte Kopien der ausländischen Zeugnisse einreichen.",
     "luecke": {
-      "satz": "Das ___ für ausländische Lehramtsabschlüsse dauert in NRW oft mehrere Monate.",
+      "satz": "Das ___ für ausländische Lehramtsabschlüsse dauert oft mehrere Monate.",
       "loesung": "Anerkennungsverfahren",
       "optionen": [
         "Anerkennungsverfahren",
@@ -262,7 +262,7 @@
       "Mehrsprachigkeit fördern",
       "individuelle Mehrsprachigkeit"
     ],
-    "beispiel": "Auf den Philippinen ist Mehrsprachigkeit normal: Viele Kinder wachsen mit einer Regionalsprache, Filipino und Englisch auf.",
+    "beispiel": "In Nigeria ist Mehrsprachigkeit normal: Viele Kinder wachsen mit einer Regionalsprache wie Yoruba oder Hausa und mit Englisch auf.",
     "luecke": {
       "satz": "Schulen sollten die ___ ihrer Schülerinnen und Schüler als Ressource sehen, nicht als Problem.",
       "loesung": "Mehrsprachigkeit",
@@ -470,11 +470,11 @@
     "wortfamilie": [],
     "kollokationen": [
       "in der Diaspora leben",
-      "die philippinische Diaspora"
+      "die polnische Diaspora"
     ],
-    "beispiel": "Die philippinische Diaspora in Deutschland organisiert viele Kultur- und Kirchenfeste.",
+    "beispiel": "Die polnische Diaspora in Deutschland organisiert viele Kultur- und Kirchenfeste.",
     "luecke": {
-      "satz": "Millionen Filipinos leben in der ___ und halten über soziale Medien engen Kontakt zu ihren Familien.",
+      "satz": "Millionen Inderinnen und Inder leben in der ___ und halten über soziale Medien engen Kontakt zu ihren Familien.",
       "loesung": "Diaspora",
       "optionen": [
         "Diagnose",
@@ -505,9 +505,9 @@
       "Rücküberweisungen in die Heimat",
       "von Rücküberweisungen abhängen"
     ],
-    "beispiel": "Rücküberweisungen von Filipinos im Ausland machen einen bedeutenden Teil der philippinischen Wirtschaftsleistung aus.",
+    "beispiel": "Rücküberweisungen von Migrantinnen und Migranten machen in manchen Ländern einen bedeutenden Teil der Wirtschaftsleistung aus.",
     "luecke": {
-      "satz": "Viele Familien auf den Philippinen finanzieren mit ___ aus dem Ausland das Studium ihrer Kinder.",
+      "satz": "Viele Familien in Nepal finanzieren mit ___ aus dem Ausland das Studium ihrer Kinder.",
       "loesung": "Rücküberweisungen",
       "optionen": [
         "Rückfahrkarten",
@@ -648,7 +648,7 @@
       "in die Zuständigkeit fallen",
       "die Zuständigkeit klären"
     ],
-    "beispiel": "Die Anerkennung von Lehramtsabschlüssen fällt in NRW in die Zuständigkeit einer Bezirksregierung.",
+    "beispiel": "Die Anerkennung von Lehramtsabschlüssen fällt in die Zuständigkeit einer Landesbehörde.",
     "luecke": {
       "satz": "Da Bildung Ländersache ist, liegt die ___ für die Anerkennung von Lehrkräften bei den Bundesländern.",
       "loesung": "Zuständigkeit",
@@ -685,7 +685,7 @@
     ],
     "beispiel": "Seit der Reform von 2024 erlaubt Deutschland grundsätzlich die doppelte Staatsangehörigkeit.",
     "luecke": {
-      "satz": "Nach der Einbürgerung besitzt sie neben der philippinischen auch die deutsche ___.",
+      "satz": "Nach der Einbürgerung besitzt sie neben der brasilianischen auch die deutsche ___.",
       "loesung": "Staatsangehörigkeit",
       "optionen": [
         "Staatsangehörigkeit",
@@ -828,7 +828,7 @@
       "Nachweise vorlegen",
       "ein Zeugnis im Original vorlegen"
     ],
-    "beispiel": "Bei der Bezirksregierung musste sie ihre Originalzeugnisse aus Manila vorlegen.",
+    "beispiel": "Bei der Behörde musste sie ihre Originalzeugnisse aus dem Ausland vorlegen.",
     "luecke": {
       "satz": "Bei der Einschreibung muss man das Abiturzeugnis im Original ___.",
       "loesung": "vorlegen",
@@ -1338,9 +1338,9 @@
       "hierzulande üblich sein",
       "hierzulande lebende Menschen"
     ],
-    "beispiel": "Auf den Philippinen tragen fast alle Schülerinnen eine Schuluniform, hierzulande ist das eher selten.",
+    "beispiel": "In Großbritannien tragen fast alle Schülerinnen und Schüler eine Schuluniform, hierzulande ist das eher selten.",
     "luecke": {
-      "satz": "Das Schuljahr beginnt auf den Philippinen im Juni, ___ dagegen nach den Sommerferien im August oder September.",
+      "satz": "Das Schuljahr beginnt in Japan im April, ___ dagegen nach den Sommerferien im August oder September.",
       "loesung": "hierzulande",
       "optionen": [
         "landeinwärts",
@@ -1480,7 +1480,7 @@
       "den Lehrkräftemangel bekämpfen",
       "akuter Lehrkräftemangel"
     ],
-    "beispiel": "Wegen des Lehrkräftemangels fällt an manchen Schulen in NRW regelmäßig Biologieunterricht aus.",
+    "beispiel": "Wegen des Lehrkräftemangels fällt an manchen Schulen regelmäßig Biologieunterricht aus.",
     "luecke": {
       "satz": "Der ___ trifft vor allem Grundschulen und die naturwissenschaftlichen Fächer.",
       "loesung": "Lehrkräftemangel",
@@ -1549,7 +1549,7 @@
       "die Unterrichtsverpflichtung erhöhen",
       "eine reduzierte Unterrichtsverpflichtung"
     ],
-    "beispiel": "Eine Vollzeitlehrkraft am Gymnasium in NRW hat eine Unterrichtsverpflichtung von gut 25 Wochenstunden.",
+    "beispiel": "Eine Vollzeitlehrkraft am Gymnasium hat je nach Bundesland eine Unterrichtsverpflichtung von etwa 23 bis 27 Wochenstunden.",
     "luecke": {
       "satz": "Als Ausgleich für ihre Aufgaben in der Schulleitung wurde ihre ___ um sechs Stunden reduziert.",
       "loesung": "Unterrichtsverpflichtung",
@@ -1866,7 +1866,7 @@
       "einen Tarifvertrag aushandeln",
       "nach Tarifvertrag bezahlt werden"
     ],
-    "beispiel": "Angestellte Lehrkräfte werden in NRW nach dem Tarifvertrag für den öffentlichen Dienst der Länder bezahlt.",
+    "beispiel": "Angestellte Lehrkräfte werden in den meisten Bundesländern nach dem Tarifvertrag für den öffentlichen Dienst der Länder bezahlt.",
     "luecke": {
       "satz": "Gewerkschaft und Arbeitgeber haben sich auf einen neuen ___ mit höheren Löhnen geeinigt.",
       "loesung": "Tarifvertrag",
@@ -2040,7 +2040,7 @@
       "ein qualifiziertes Arbeitszeugnis",
       "ein Arbeitszeugnis ausstellen"
     ],
-    "beispiel": "Für die Anerkennung reichte sie auch Arbeitszeugnisse ihrer Schule in Manila ein, die ihre Berufserfahrung belegen.",
+    "beispiel": "Für die Anerkennung reichte sie auch Arbeitszeugnisse ihrer früheren Schule im Ausland ein, die ihre Berufserfahrung belegen.",
     "luecke": {
       "satz": "Nach dem Ende des Arbeitsverhältnisses hat jede Beschäftigte Anspruch auf ein ___.",
       "loesung": "Arbeitszeugnis",
@@ -2112,7 +2112,7 @@
       "Fachkräfte im Ausland anwerben",
       "gezielt anwerben"
     ],
-    "beispiel": "Deutsche Kliniken werben seit Jahren Pflegekräfte von den Philippinen an.",
+    "beispiel": "Deutsche Kliniken werben seit Jahren Pflegekräfte aus Indien an.",
     "luecke": {
       "satz": "In den 1960er-Jahren hat die Bundesrepublik Arbeitskräfte aus Südeuropa und der Türkei ___.",
       "loesung": "angeworben",
@@ -2825,7 +2825,7 @@
       "eine Zusage unter Vorbehalt",
       "unter Vorbehalt zustimmen"
     ],
-    "beispiel": "Die Schule stellte sie unter Vorbehalt ein, bis die Bezirksregierung über ihre Anerkennung entschieden hatte.",
+    "beispiel": "Die Schule stellte sie unter Vorbehalt ein, bis die Behörde über ihre Anerkennung entschieden hatte.",
     "luecke": {
       "satz": "Die Zulassung erfolgt unter dem ___, dass das Sprachzertifikat bis Oktober nachgereicht wird.",
       "loesung": "Vorbehalt",
@@ -2961,7 +2961,7 @@
       "das Bruttoinlandsprodukt wächst",
       "gemessen am Bruttoinlandsprodukt"
     ],
-    "beispiel": "Die Geldsendungen von Filipinos im Ausland entsprechen fast einem Zehntel des philippinischen Bruttoinlandsprodukts.",
+    "beispiel": "In Nepal entsprechen die Geldsendungen von Arbeitskräften im Ausland etwa einem Viertel des Bruttoinlandsprodukts.",
     "luecke": {
       "satz": "Gemessen am ___ gibt Deutschland weniger für Bildung aus als viele andere Industrieländer.",
       "loesung": "Bruttoinlandsprodukt",
@@ -2997,7 +2997,7 @@
       "regionale Wertschöpfung",
       "die Wertschöpfung steigern"
     ],
-    "beispiel": "Wenn Kokosnüsse vor Ort zu Öl verarbeitet werden, bleibt mehr Wertschöpfung auf den Philippinen.",
+    "beispiel": "Wenn Kakaobohnen vor Ort zu Schokolade verarbeitet werden, bleibt mehr Wertschöpfung in Westafrika.",
     "luecke": {
       "satz": "Die Industrie trägt in Deutschland rund ein Fünftel zur gesamten ___ bei.",
       "loesung": "Wertschöpfung",
@@ -3171,7 +3171,7 @@
       "das Lohngefälle",
       "ein starkes Gefälle zwischen Stadt und Land"
     ],
-    "beispiel": "Das Lohngefälle zwischen Deutschland und den Philippinen ist ein Grund, warum viele Pflegekräfte auswandern.",
+    "beispiel": "Das Lohngefälle zwischen Deutschland und vielen Herkunftsländern ist ein Grund, warum viele Pflegekräfte auswandern.",
     "luecke": {
       "satz": "Zwischen West- und Ostdeutschland besteht beim Vermögen noch immer ein deutliches ___.",
       "loesung": "Gefälle",
@@ -3531,7 +3531,7 @@
       "in Bildung investieren",
       "Milliarden investieren"
     ],
-    "beispiel": "Das Land NRW will mehr in die Ausstattung von Biologie- und Chemieräumen an Schulen investieren.",
+    "beispiel": "Die Landesregierung will mehr in die Ausstattung von Biologie- und Chemieräumen an Schulen investieren.",
     "luecke": {
       "satz": "Wer in die Weiterbildung seiner Mitarbeitenden ___, bindet sie langfristig an das Unternehmen.",
       "loesung": "investiert",
@@ -3567,7 +3567,7 @@
       "die Produktion ins Ausland auslagern",
       "Dienstleistungen auslagern"
     ],
-    "beispiel": "Viele internationale Firmen haben ihre Kundenservice-Hotlines auf die Philippinen ausgelagert.",
+    "beispiel": "Viele internationale Firmen haben ihre Kundenservice-Hotlines nach Indien ausgelagert.",
     "luecke": {
       "satz": "Um Kosten zu sparen, hat die Bank ihre IT-Abteilung an einen externen Dienstleister ___.",
       "loesung": "ausgelagert",
@@ -3640,7 +3640,7 @@
       "sich von der Krise erholen",
       "sich langsam erholen"
     ],
-    "beispiel": "Der Tourismus auf den Philippinen hat sich von der Pandemie weitgehend erholt.",
+    "beispiel": "Der Tourismus in Thailand hat sich von der Pandemie weitgehend erholt.",
     "luecke": {
       "satz": "Die Aktienkurse haben sich ___ dem Einbruch im Frühjahr schnell erholt.",
       "loesung": "von",
@@ -4140,7 +4140,7 @@
       "eine sinkende Geburtenrate",
       "die Geburtenrate steigern"
     ],
-    "beispiel": "Auch auf den Philippinen ist die Geburtenrate in den letzten Jahrzehnten deutlich gesunken.",
+    "beispiel": "Auch in Indien ist die Geburtenrate in den letzten Jahrzehnten deutlich gesunken.",
     "luecke": {
       "satz": "Mit etwa 1,35 Kindern pro Frau ist die ___ in Deutschland seit Jahren niedrig.",
       "loesung": "Geburtenrate",
@@ -4207,7 +4207,7 @@
       "die Alterspyramide kippt",
       "eine Alterspyramide auswerten"
     ],
-    "beispiel": "Die Alterspyramide der Philippinen hat noch eine breite Basis, die deutsche gleicht dagegen eher einer Urne.",
+    "beispiel": "Die Alterspyramide Nigerias hat noch eine breite Basis, die deutsche gleicht dagegen eher einer Urne.",
     "luecke": {
       "satz": "In der Grafik sieht man, dass die ___ Deutschlands längst keine Pyramidenform mehr hat.",
       "loesung": "Alterspyramide",
@@ -4384,7 +4384,7 @@
       "laut einer Hochrechnung",
       "eine Hochrechnung erstellen"
     ],
-    "beispiel": "Hochrechnungen zufolge fehlen in NRW in den nächsten Jahren Tausende Lehrkräfte, vor allem in den MINT-Fächern.",
+    "beispiel": "Hochrechnungen zufolge fehlen bundesweit in den nächsten Jahren Tausende Lehrkräfte, vor allem in den MINT-Fächern.",
     "luecke": {
       "satz": "Nach der ersten ___ am Wahlabend liegt die Partei bei 24 Prozent.",
       "loesung": "Hochrechnung",
@@ -4560,7 +4560,7 @@
       "die Landflucht stoppen",
       "unter Landflucht leiden"
     ],
-    "beispiel": "Die Landflucht auf den Philippinen lässt den Großraum Manila immer weiter wachsen.",
+    "beispiel": "Die Landflucht in Indonesien lässt den Großraum Jakarta immer weiter wachsen.",
     "luecke": {
       "satz": "Wegen der ___ stehen in manchen Dörfern ganze Straßenzüge leer.",
       "loesung": "Landflucht",
@@ -4594,7 +4594,7 @@
       "eine hohe Bevölkerungsdichte",
       "die Bevölkerungsdichte nimmt ab"
     ],
-    "beispiel": "Manila hat eine der höchsten Bevölkerungsdichten der Welt.",
+    "beispiel": "Dhaka hat eine der höchsten Bevölkerungsdichten der Welt.",
     "luecke": {
       "satz": "Das Ruhrgebiet hat eine deutlich höhere ___ als die Eifel.",
       "loesung": "Bevölkerungsdichte",
@@ -5306,7 +5306,7 @@
       "marode Infrastruktur",
       "in die Infrastruktur investieren"
     ],
-    "beispiel": "Viele Brücken in NRW sind marode, weil jahrelang zu wenig in die Infrastruktur investiert wurde.",
+    "beispiel": "Viele Brücken in Deutschland sind marode, weil jahrelang zu wenig in die Infrastruktur investiert wurde.",
     "luecke": {
       "satz": "Das Geld soll vor allem in Schienen, Brücken und andere ___ fließen.",
       "loesung": "Infrastruktur",
@@ -6116,7 +6116,7 @@
       "die Mietpreisbremse verlängern",
       "gegen die Mietpreisbremse verstoßen"
     ],
-    "beispiel": "In vielen Großstädten in NRW gilt die Mietpreisbremse, das hilft auch zugewanderten Lehrkräften bei der Wohnungssuche.",
+    "beispiel": "In vielen deutschen Großstädten gilt die Mietpreisbremse, das hilft auch zugewanderten Lehrkräften bei der Wohnungssuche.",
     "luecke": {
       "satz": "Die ___ soll verhindern, dass die Mieten bei Neuvermietungen zu stark steigen.",
       "loesung": "Mietpreisbremse",
@@ -6708,7 +6708,7 @@
       "sich in einer Stadt niederlassen",
       "sich als Ärztin niederlassen"
     ],
-    "beispiel": "Nach dem Sprachkurs in Berlin ließ sie sich schließlich in Nordrhein-Westfalen nieder.",
+    "beispiel": "Nach dem Sprachkurs in Berlin ließ sie sich schließlich in Hamburg nieder.",
     "luecke": {
       "satz": "Viele junge Ärztinnen wollen sich nicht auf dem Land ___, weil dort die Infrastruktur fehlt.",
       "loesung": "niederlassen",
@@ -7003,9 +7003,9 @@
       "ein dicht besiedeltes Land",
       "dicht besiedelte Regionen"
     ],
-    "beispiel": "Nordrhein-Westfalen ist das am dichtesten besiedelte Flächenland Deutschlands.",
+    "beispiel": "Monaco ist der am dichtesten besiedelte Staat der Welt.",
     "luecke": {
-      "satz": "Die Philippinen gehören zu den am ___ besiedelten Ländern Asiens.",
+      "satz": "Die Niederlande gehören zu den am ___ besiedelten Ländern Europas.",
       "loesung": "dichtesten",
       "optionen": [
         "dicksten",
@@ -7035,7 +7035,7 @@
     "kollokationen": [
       "gang und gäbe sein"
     ],
-    "beispiel": "Auf den Philippinen ist es gang und gäbe, dass mehrere Generationen in einem Haus leben.",
+    "beispiel": "In vielen Ländern Südeuropas ist es gang und gäbe, dass erwachsene Kinder lange bei ihren Eltern wohnen.",
     "luecke": {
       "satz": "In deutschen Universitätsstädten ist es gang und ___, dass sich Studierende eine Wohnung teilen.",
       "loesung": "gäbe",
@@ -7072,7 +7072,7 @@
       "auf engstem Raum leben",
       "auf engstem Raum zusammenarbeiten"
     ],
-    "beispiel": "In Manila leben viele Familien auf engstem Raum zusammen.",
+    "beispiel": "In Mumbai leben viele Familien auf engstem Raum zusammen.",
     "luecke": {
       "satz": "In den Altbauwohnungen lebten früher oft sechs Personen auf ___ Raum.",
       "loesung": "engstem",

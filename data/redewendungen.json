@@ -625,7 +625,7 @@
     "typ": "idiom",
     "funktion": "allgemein",
     "bedeutung": "etwas planen oder als Möglichkeit ernsthaft überlegen",
-    "beispiel": "Nach der Anerkennung fasse ich eine Stelle an einem Gymnasium in Düsseldorf ins Auge.",
+    "beispiel": "Nach der Anerkennung fasse ich eine Stelle an einem Gymnasium in Hannover ins Auge.",
     "register": "neutral",
     "pruefung": "beides",
     "luecke": {
@@ -811,7 +811,7 @@
     "typ": "idiom",
     "funktion": "allgemein",
     "bedeutung": "etwas organisieren und damit beginnen",
-    "beispiel": "Die Bezirksregierung hat das Anerkennungsverfahren inzwischen in die Wege geleitet.",
+    "beispiel": "Die zuständige Behörde hat das Anerkennungsverfahren inzwischen in die Wege geleitet.",
     "register": "neutral",
     "pruefung": "beides",
     "luecke": {
@@ -997,7 +997,7 @@
     "typ": "idiom",
     "funktion": "allgemein",
     "bedeutung": "sich an einem neuen Ort oder in einem neuen Bereich einleben und dort etablieren",
-    "beispiel": "Nach zwei Jahren in Bochum habe ich beruflich und privat gut Fuß gefasst.",
+    "beispiel": "Nach zwei Jahren in Hamburg habe ich beruflich und privat gut Fuß gefasst.",
     "register": "neutral",
     "pruefung": "beides",
     "luecke": {
@@ -1183,7 +1183,7 @@
     "typ": "idiom",
     "funktion": "allgemein",
     "bedeutung": "etwas vorläufig stoppen und nicht weiterführen",
-    "beispiel": "Wegen fehlender Gelder wurde das Austauschprogramm mit den Philippinen vorerst auf Eis gelegt.",
+    "beispiel": "Wegen fehlender Gelder wurde das Austauschprogramm mit Brasilien vorerst auf Eis gelegt.",
     "register": "neutral",
     "pruefung": "beides",
     "luecke": {
@@ -1989,7 +1989,7 @@
     "typ": "feste_wendung",
     "funktion": "allgemein",
     "bedeutung": "sich auf etwas beziehen; etwas erwähnen und daran anknüpfen",
-    "beispiel": "In meinem Antrag nehme ich Bezug auf das Schreiben der Bezirksregierung vom 3. März.",
+    "beispiel": "In meinem Antrag nehme ich Bezug auf das Schreiben der Behörde vom 3. März.",
     "register": "schriftlich",
     "pruefung": "schreiben",
     "luecke": {
@@ -2330,7 +2330,7 @@
     "typ": "feste_wendung",
     "funktion": "allgemein",
     "bedeutung": "offiziell und schriftlich um etwas bitten",
-    "beispiel": "Ich habe bei der Bezirksregierung einen Antrag auf Anerkennung meines Lehramtsstudiums gestellt.",
+    "beispiel": "Sie hat bei der zuständigen Behörde einen Antrag auf Anerkennung ihres Lehramtsstudiums gestellt.",
     "register": "schriftlich",
     "pruefung": "beides",
     "luecke": {
@@ -2361,7 +2361,7 @@
     "typ": "feste_wendung",
     "funktion": "allgemein",
     "bedeutung": "alle nötigen Bedingungen haben",
-    "beispiel": "Um als Lehrkraft in NRW zu arbeiten, muss ich bestimmte sprachliche Voraussetzungen erfüllen.",
+    "beispiel": "Um in Deutschland als Lehrkraft zu arbeiten, muss man bestimmte sprachliche Voraussetzungen erfüllen.",
     "register": "schriftlich",
     "pruefung": "beides",
     "luecke": {
@@ -2857,7 +2857,7 @@
     "typ": "feste_wendung",
     "funktion": "vergleichen",
     "bedeutung": "Dinge miteinander vergleichen (formell)",
-    "beispiel": "Wenn man einen Vergleich zwischen dem deutschen und dem philippinischen Schulsystem anstellt, fallen viele Unterschiede auf.",
+    "beispiel": "Wenn man einen Vergleich zwischen dem deutschen und dem finnischen Schulsystem anstellt, fallen viele Unterschiede auf.",
     "register": "schriftlich",
     "pruefung": "schreiben",
     "luecke": {
@@ -3260,7 +3260,7 @@
     "typ": "redemittel",
     "funktion": "grafik_beschreiben",
     "bedeutung": "nennt das Thema einer Grafik",
-    "beispiel": "Die Grafik gibt Auskunft über die Zahl der anerkannten ausländischen Lehramtsabschlüsse in NRW.",
+    "beispiel": "Die Grafik gibt Auskunft über die Zahl der anerkannten ausländischen Lehramtsabschlüsse in Deutschland.",
     "register": "schriftlich",
     "pruefung": "beides",
     "luecke": {
@@ -3570,7 +3570,7 @@
     "typ": "redemittel",
     "funktion": "vergleichen",
     "bedeutung": "stellt zwei Dinge einander gegenüber",
-    "beispiel": "Im Vergleich zu den Philippinen beginnt das Schuljahr in Deutschland erst im Spätsommer.",
+    "beispiel": "Im Vergleich zu Japan beginnt das Schuljahr in Deutschland erst im Spätsommer.",
     "register": "neutral",
     "pruefung": "beides",
     "luecke": {
@@ -3601,7 +3601,7 @@
     "typ": "redemittel",
     "funktion": "vergleichen",
     "bedeutung": "zeigt einen Gegensatz zwischen zwei Ländern, Gruppen oder Entwicklungen",
-    "beispiel": "Während Biologie in Deutschland ein eigenes Fach ist, wird sie auf den Philippinen in der Mittelstufe meist im Fach Science unterrichtet.",
+    "beispiel": "Während Biologie in Deutschland ein eigenes Fach ist, wird sie in England in der Mittelstufe meist im Fach Science unterrichtet.",
     "register": "neutral",
     "pruefung": "beides",
     "luecke": {
@@ -3632,7 +3632,7 @@
     "typ": "redemittel",
     "funktion": "vergleichen",
     "bedeutung": "nennt den wichtigsten Unterschied",
-    "beispiel": "Das deutsche Referendariat unterscheidet sich von der Lehrerausbildung auf den Philippinen vor allem dadurch, dass es eine lange bezahlte Praxisphase ist.",
+    "beispiel": "Das deutsche Referendariat unterscheidet sich von der Lehrerausbildung in vielen anderen Ländern vor allem dadurch, dass es eine lange bezahlte Praxisphase ist.",
     "register": "schriftlich",
     "pruefung": "beides",
     "luecke": {
@@ -4066,7 +4066,7 @@
     "typ": "redemittel",
     "funktion": "beispiel_geben",
     "bedeutung": "nennt ein konkretes Beispiel",
-    "beispiel": "Ein gutes Beispiel dafür ist das Programm „Lehrkräfte Plus“, das zugewanderte Lehrkräfte in NRW unterstützt.",
+    "beispiel": "Ein gutes Beispiel dafür ist ein Programm an mehreren Universitäten, das zugewanderte Lehrkräfte auf den Schuldienst vorbereitet.",
     "register": "neutral",
     "pruefung": "beides",
     "luecke": {

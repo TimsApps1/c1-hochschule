@@ -3,7 +3,7 @@
     "id": "dr_konnektoren_01",
     "kategorie": "konnektoren",
     "niveau": "B2+",
-    "satz": "___ das Anerkennungsverfahren läuft, kann Maria schon als Vertretungslehrerin arbeiten.",
+    "satz": "___ das Anerkennungsverfahren läuft, kann Frau Novak schon als Vertretungslehrerin arbeiten.",
     "optionen": [
       "Während",
       "Wegen",
@@ -203,9 +203,9 @@
     "niveau": "C1+",
     "typ": "umformung",
     "aufgabe": "Verbinden Sie die Sätze mit „sowohl … als auch“.",
-    "ausgang": "Die Lehrerin spricht Tagalog. Sie spricht auch Deutsch.",
+    "ausgang": "Die Lehrerin spricht Spanisch. Sie spricht auch Deutsch.",
     "vorgabe": "Die Lehrerin spricht ___.",
-    "loesung": "sowohl Tagalog als auch Deutsch",
+    "loesung": "sowohl Spanisch als auch Deutsch",
     "akzeptiert": [],
     "erklaerung": "„sowohl … als auch“ verbindet zwei gleichwertige Satzteile (= beides). Das Verb steht nur einmal."
   },

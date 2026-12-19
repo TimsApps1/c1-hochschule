@@ -282,9 +282,9 @@
       },
       {
         "nr": 4,
-        "name": "Maricel Santos, Lehrerin aus den Philippinen im Anerkennungsverfahren",
+        "name": "Thi Lan Nguyen, Lehrerin aus Vietnam im Anerkennungsverfahren",
         "sp": "A",
-        "text": "Ich habe auf den Philippinen zwölf Jahre Biologie unterrichtet, und für meine Anerkennung mache ich gerade einen Anpassungslehrgang an einer Realschule hier. Fachlich ist das kein Problem für mich. Was mich am Anfang wirklich überrascht hat, ist das Verhältnis zwischen Lehrkräften und Jugendlichen. Bei uns stehen die Schüler auf, wenn die Lehrerin hereinkommt, und man widerspricht ihr nicht. Hier sagt ein Vierzehnjähriger ganz selbstverständlich: Frau Santos, das sehe ich anders. In der ersten Woche dachte ich, das ist respektlos. Inzwischen verstehe ich, dass das hier gewünscht ist, die Schüler sollen ja lernen, ihre Meinung zu begründen. Aber ich musste meine eigene Rolle wirklich neu denken."
+        "text": "Ich habe in Vietnam fünfzehn Jahre Mathematik unterrichtet, und für meine Anerkennung mache ich gerade einen Anpassungslehrgang an einer Realschule hier. Fachlich ist das kein Problem für mich. Was mich am Anfang wirklich überrascht hat, ist das Verhältnis zwischen Lehrkräften und Jugendlichen. Bei uns stehen die Schüler auf, wenn die Lehrerin hereinkommt, und man widerspricht ihr nicht. Hier sagt ein Vierzehnjähriger ganz selbstverständlich: Frau Nguyen, das sehe ich anders. In der ersten Woche dachte ich, das ist respektlos. Inzwischen verstehe ich, dass das hier gewünscht ist, die Schüler sollen ja lernen, ihre Meinung zu begründen. Aber ich musste meine eigene Rolle wirklich neu denken."
       },
       {
         "nr": 5,
@@ -367,7 +367,7 @@
       "1": "Lea hatte vorher „ziemlich Angst“, jetzt geht sie „mit viel mehr Sicherheit“ weiter. Das ist d. Moritz will auch Lehrer bleiben, aber er hatte keine Angst am Anfang.",
       "2": "Niklas wechselt in einen Master „ohne Lehramt“ und ist „erleichtert“: „Lieber merke ich das jetzt.“ Das ist i. Nicht b: Er sagt nicht, dass das Praxissemester früher sein soll.",
       "3": "Frau Weiß bekommt „keine einzige Stunde weniger Unterricht“ und macht alles „in meiner Freizeit“. Das ist f. Sie spricht über Geld für Mentoren, nicht für Studierende (j).",
-      "4": "Frau Santos erzählt, dass Schüler hier sagen „das sehe ich anders“; sie musste ihre „Rolle wirklich neu denken“. Das ist c.",
+      "4": "Frau Nguyen erzählt, dass Schüler hier sagen „das sehe ich anders“; sie musste ihre „Rolle wirklich neu denken“. Das ist c.",
       "5": "Professor Brandt sagt, viele Studierende „übernehmen … eins zu eins, was ihr Mentor macht“. Das ist a. Nicht g: Er verteidigt die Begleitseminare, er kritisiert sie nicht.",
       "6": "Elif hatte „fünf Monate ohne Einkommen“ und fragt, warum es keine „Vergütung“ gibt. Das ist j. Frau Weiß will dagegen Geld für die Mentoren (f).",
       "7": "Frau Vogel spricht gute Studierende an: „kommen Sie nach dem Referendariat zu uns“. Das ist e.",
@@ -642,9 +642,9 @@
     "sprecher": [
       {
         "nr": 1,
-        "name": "Ligaya, Pflegefachkraft aus den Philippinen",
+        "name": "Ana, Pflegefachkraft aus Brasilien",
         "sp": "A",
-        "text": "Ich habe auf den Philippinen vier Jahre Pflege studiert und danach sechs Jahre auf einer Intensivstation gearbeitet. Als ich nach Deutschland kam, habe ich sofort alle Unterlagen eingereicht, übersetzt und beglaubigt. Und dann habe ich gewartet, fast eineinhalb Jahre. In dieser Zeit durfte ich nur als Pflegehelferin arbeiten, also Betten machen, Essen verteilen, aber keine Medikamente geben, obwohl ich das jahrelang selbstständig gemacht habe. Ich verstehe ja, dass man prüfen muss, wer hier mit Patienten arbeitet, das ist völlig richtig. Aber in dieser langen Zeit habe ich viel verlernt, und mein Selbstvertrauen hat wirklich gelitten. Ich hatte das Gefühl, meine Karriere steht einfach still, und ich werde jeden Monat ein bisschen kleiner."
+        "text": "Ich habe in Brasilien vier Jahre Pflege studiert und danach sechs Jahre auf einer Intensivstation gearbeitet. Als ich nach Deutschland kam, habe ich sofort alle Unterlagen eingereicht, übersetzt und beglaubigt. Und dann habe ich gewartet, fast eineinhalb Jahre. In dieser Zeit durfte ich nur als Pflegehelferin arbeiten, also Betten machen, Essen verteilen, aber keine Medikamente geben, obwohl ich das jahrelang selbstständig gemacht habe. Ich verstehe ja, dass man prüfen muss, wer hier mit Patienten arbeitet, das ist völlig richtig. Aber in dieser langen Zeit habe ich viel verlernt, und mein Selbstvertrauen hat wirklich gelitten. Ich hatte das Gefühl, meine Karriere steht einfach still, und ich werde jeden Monat ein bisschen kleiner."
       },
       {
         "nr": 2,
@@ -656,7 +656,7 @@
         "nr": 3,
         "name": "Oksana, Lehrerin aus der Ukraine",
         "sp": "C",
-        "text": "Ich bin Mathematiklehrerin und habe in Charkiw fünfzehn Jahre an einem Gymnasium unterrichtet. In der Ukraine studiert man auf Lehramt normalerweise nur ein Fach, und genau das ist hier mein Problem. In Nordrhein-Westfalen braucht man zwei Fächer, und deshalb gilt meine Ausbildung nur als teilweise gleichwertig. Ich soll jetzt also ein zweites Fach nachstudieren, Physik vielleicht, mit Mitte vierzig, neben Familie und Deutschkurs. Dabei war ich in meinem Fach wirklich gut, meine Schüler haben Wettbewerbe gewonnen. Es geht also gar nicht darum, ob ich unterrichten kann, sondern darum, dass mein Abschluss nicht in das deutsche Schema passt. Das finde ich, ehrlich gesagt, ziemlich absurd, gerade wenn überall Lehrkräfte fehlen."
+        "text": "Ich bin Mathematiklehrerin und habe in Charkiw fünfzehn Jahre an einem Gymnasium unterrichtet. In der Ukraine studiert man auf Lehramt normalerweise nur ein Fach, und genau das ist hier mein Problem. In Deutschland braucht man in der Regel zwei Fächer, und deshalb gilt meine Ausbildung nur als teilweise gleichwertig. Ich soll jetzt also ein zweites Fach nachstudieren, Physik vielleicht, mit Mitte vierzig, neben Familie und Deutschkurs. Dabei war ich in meinem Fach wirklich gut, meine Schüler haben Wettbewerbe gewonnen. Es geht also gar nicht darum, ob ich unterrichten kann, sondern darum, dass mein Abschluss nicht in das deutsche Schema passt. Das finde ich, ehrlich gesagt, ziemlich absurd, gerade wenn überall Lehrkräfte fehlen."
       },
       {
         "nr": 4,
@@ -680,7 +680,7 @@
         "nr": 7,
         "name": "Sabine Ott, Mitarbeiterin im International Office",
         "sp": "A",
-        "text": "Viele Menschen, die zu uns in die Sprechstunde kommen, sind vor allem eines: völlig verwirrt. Für den einen Beruf ist die Bezirksregierung zuständig, für den nächsten die Handwerkskammer, für ein Studium wieder die Hochschule selbst. Jedes Bundesland hat eigene Regeln, jede Stelle eigene Formulare. Die Gebühren sind dabei gar nicht das Hauptproblem, die sind meistens überschaubar. Das Problem ist, dass man monatelang von einer Behörde zur nächsten geschickt wird. Ich wünsche mir wirklich, dass es irgendwann eine einzige Stelle gibt, bei der man seine Unterlagen abgibt und die sich dann um alles kümmert. Andere Länder, Kanada zum Beispiel, zeigen ja, dass das funktionieren kann. Warum sollte das bei uns unmöglich sein?"
+        "text": "Viele Menschen, die zu uns in die Sprechstunde kommen, sind vor allem eines: völlig verwirrt. Für den einen Beruf ist eine Landesbehörde zuständig, für den nächsten die Handwerkskammer, für ein Studium wieder die Hochschule selbst. Jedes Bundesland hat eigene Regeln, jede Stelle eigene Formulare. Die Gebühren sind dabei gar nicht das Hauptproblem, die sind meistens überschaubar. Das Problem ist, dass man monatelang von einer Behörde zur nächsten geschickt wird. Ich wünsche mir wirklich, dass es irgendwann eine einzige Stelle gibt, bei der man seine Unterlagen abgibt und die sich dann um alles kümmert. Andere Länder, Kanada zum Beispiel, zeigen ja, dass das funktionieren kann. Warum sollte das bei uns unmöglich sein?"
       },
       {
         "nr": 8,
@@ -742,7 +742,7 @@
       "8": "f"
     },
     "erklaerungen": {
-      "1": "Ligaya sagt: „habe ich viel verlernt, und mein Selbstvertrauen hat wirklich gelitten“. Das ist b. Nicht c: Sie findet die Prüfung „völlig richtig“.",
+      "1": "Ana sagt: „habe ich viel verlernt, und mein Selbstvertrauen hat wirklich gelitten“. Das ist b. Nicht c: Sie findet die Prüfung „völlig richtig“.",
       "2": "Herr Feld antwortet auf den „Vorwurf“, man sei zu langsam, und erklärt, warum die Prüfung nötig ist. Das ist g.",
       "3": "Oksana hat nur ein Fach studiert, darum gilt ihr Abschluss nur „teilweise“ – obwohl sie „fünfzehn Jahre“ unterrichtet hat. Das ist e.",
       "4": "Professorin Neumann lobt ihr Programm („wirklich erfreulich“) und will alle „ermutigen, sich bei uns zu bewerben“. Das ist i.",
@@ -752,7 +752,7 @@
       "8": "Herr Hoffmann sagt: „ich lerne mindestens genauso viel von ihr wie sie von mir“. Das ist f."
     },
     "distraktoren": {
-      "c": "Ligaya ärgert sich über die Wartezeit, sagt aber ausdrücklich, dass man prüfen muss. Herr Feld will gründlich prüfen.",
+      "c": "Ana ärgert sich über die Wartezeit, sagt aber ausdrücklich, dass man prüfen muss. Herr Feld will gründlich prüfen.",
       "j": "Frau Ott erwähnt die Gebühren, sagt aber, sie sind „meistens überschaubar“."
     }
   },

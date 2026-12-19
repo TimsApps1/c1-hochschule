@@ -3,7 +3,7 @@
 //   data/audio/kv_<thema>.mp3         gekürzte Mustervorträge für 1B („Zuhörende“)
 // und trägt sie in data/audio/index.json ein.
 // Schlüssel NIE ins Repo – gelesen aus AZURE_SPEECH_KEY/AZURE_SPEECH_REGION oder %USERPROFILE%\.c1-azure.env (KEY=…, REGION=…).
-// Aufruf: node scripts/tts-sprechen.mjs [--force] [--dry-run]
+// Aufruf: node scripts/tts-sprechen.mjs [--force] [--dry-run] [--only kv_mp01-0,ks05]
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -13,6 +13,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = join(root, "data", "audio");
 const FORCE = process.argv.includes("--force");
 const DRY = process.argv.includes("--dry-run");
+const ONLY = (() => { const i = process.argv.indexOf("--only"); return i >= 0 ? new Set(process.argv[i + 1].split(",")) : null; })();
 
 function credentials() {
   let key = process.env.AZURE_SPEECH_KEY, region = process.env.AZURE_SPEECH_REGION;
@@ -64,6 +65,7 @@ if (DRY) process.exit(0);
 const cred = credentials();
 for (const j of jobs) {
   const file = j.id + ".mp3";
+  if (ONLY && !ONLY.has(j.id)) continue;
   if (!FORCE && existsSync(join(outDir, file)) && index[j.id]) continue;
   const buf = await synth(cred, j.ssml);
   writeFileSync(join(outDir, file), buf);

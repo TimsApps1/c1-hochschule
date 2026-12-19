@@ -1,6 +1,6 @@
 # Konzept: Sprechen besser üben (telc C1 Hochschule, mündlicher Teil) – Version 2
 
-Stand 18.11.2026 · Prüfung 12.12. · Lernerin: Lehrkraft (Biologie) mit ausländischem Abschluss, B2/C1.
+Stand 18.11.2026 · Prüfung 12.12. · Zielgruppe: Lernende auf B2/C1-Niveau.
 Version 1 wurde unabhängig begutachtet (Note 2,4). Alle Kritikpunkte sind hier eingearbeitet (siehe Abschnitt 7).
 
 ## 1. Ausgangslage

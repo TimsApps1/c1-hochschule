@@ -463,7 +463,7 @@ async function viewMehr() {
     h("h2", "Profil"),
     h("div.card",
       h("label.field", h("span", "Dein Vorname (für die Begrüßung)"), h("input", { type: "text", value: s.name, placeholder: "z. B. Anna", onchange: (e) => store.saveSettings({ name: e.target.value.trim() }) })),
-      h("label.field", h("span", "Über mich (hilft der KI beim Feedback)"), h("textarea.answer", { rows: 3, placeholder: "z. B. Biologielehrerin aus …, möchte meinen Abschluss in NRW anerkennen lassen", onchange: (e) => store.saveSettings({ profil: e.target.value.trim() }) }, s.profil || ""))),
+      h("label.field", h("span", "Über mich (hilft der KI beim Feedback)"), h("textarea.answer", { rows: 3, placeholder: "z. B. Beruf, Fach, Ziel der Prüfung", onchange: (e) => store.saveSettings({ profil: e.target.value.trim() }) }, s.profil || ""))),
 
     h("h2", "💬 Meine Fragen an Tarsi"),
     h("div.card", questionsList()),

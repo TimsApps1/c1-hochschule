@@ -1,4 +1,4 @@
-// Tarsi – das Maskottchen der App: ein Koboldmaki (Tarsier) von den Philippinen mit riesigen Augen.
+// Tarsi – das Maskottchen der App: ein Koboldmaki (Tarsier) mit riesigen Augen.
 // Reines Inline-SVG, Stimmungen: happy, cheer, think, sad, sleep, wave, proud.
 import { h } from "./ui.js";
 
@@ -102,7 +102,7 @@ const pick = (a) => a[Math.floor(Math.random() * a.length)];
 export function greetingLine({ name, streak, activeToday, xpToday, goal, dayNum, daysLeft, firstTime }) {
   const n = name ? `, ${name}` : "";
   const hour = new Date().getHours();
-  if (firstTime) return `Hallo${n}! Ich bin Tarsi, ein Koboldmaki von den Philippinen. Ich begleite dich bis zur Prüfung. Fangen wir mit einem kleinen Test an? 🧭`;
+  if (firstTime) return `Hallo${n}! Ich bin Tarsi, ein kleiner Koboldmaki. Ich begleite dich bis zur Prüfung. Fangen wir mit einem kleinen Test an? 🧭`;
   if (daysLeft === 0) return `Heute ist der große Tag${n}! Atme tief durch – du bist so gut vorbereitet. Ich drück dir alle zehn Finger! 🍀`;
   if (daysLeft === 1) return `Morgen ist Prüfung! Heute nur noch locker wiederholen und früh schlafen. Du schaffst das! 💛`;
   if (daysLeft < 0) {

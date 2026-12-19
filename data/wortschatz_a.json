@@ -55,7 +55,7 @@
       "eine Erhebung durchführen",
       "laut einer aktuellen Erhebung"
     ],
-    "beispiel": "Die Erhebung wurde an 25 Gesamtschulen in Nordrhein-Westfalen durchgeführt.",
+    "beispiel": "Die Erhebung wurde an 25 Gesamtschulen in Hessen durchgeführt.",
     "luecke": {
       "satz": "Für die ___ der Daten wurden 500 Studierende online befragt.",
       "loesung": "Erhebung",
@@ -120,7 +120,7 @@
       "eine repräsentative Stichprobe",
       "eine Stichprobe ziehen"
     ],
-    "beispiel": "Für ihre Abschlussarbeit befragte sie eine Stichprobe von 120 Lehrkräften aus NRW.",
+    "beispiel": "Für ihre Abschlussarbeit befragte sie eine Stichprobe von 120 Lehrkräften aus ganz Deutschland.",
     "luecke": {
       "satz": "Die ___ war mit nur 30 Personen zu klein, um allgemeine Aussagen zu treffen.",
       "loesung": "Stichprobe",
@@ -322,7 +322,7 @@
       "eine Gegenüberstellung der Vor- und Nachteile",
       "in der Gegenüberstellung"
     ],
-    "beispiel": "Die Tabelle bietet eine Gegenüberstellung des deutschen und des philippinischen Schulsystems.",
+    "beispiel": "Die Tabelle bietet eine Gegenüberstellung des deutschen und des japanischen Schulsystems.",
     "luecke": {
       "satz": "Eine ___ von Pro- und Kontra-Argumenten erleichtert die Entscheidung.",
       "loesung": "Gegenüberstellung",
@@ -1414,7 +1414,7 @@
     ],
     "beispiel": "Angesichts der hohen Kosten wurde das Projekt verschoben.",
     "luecke": {
-      "satz": "___ des Lehrkräftemangels werden in NRW auch Lehrkräfte aus dem Ausland gesucht.",
+      "satz": "___ des Lehrkräftemangels werden in vielen Bundesländern auch Lehrkräfte aus dem Ausland gesucht.",
       "loesung": "Angesichts",
       "optionen": [
         "Anstatt",
@@ -1614,7 +1614,7 @@
     ],
     "beispiel": "Die erste Gruppe verbesserte sich deutlich, wohingegen die zweite Gruppe keine Fortschritte machte.",
     "luecke": {
-      "satz": "In Deutschland dauert das Lehramtsstudium meist fünf Jahre, ___ es auf den Philippinen in der Regel vier Jahre sind.",
+      "satz": "In Deutschland dauert das Lehramtsstudium meist fünf Jahre, ___ es in den USA in der Regel vier Jahre sind.",
       "loesung": "wohingegen",
       "optionen": [
         "weshalb",
@@ -1711,7 +1711,7 @@
       "die Anerkennung beantragen",
       "die Anerkennung ausländischer Berufsabschlüsse"
     ],
-    "beispiel": "Bei der Bezirksregierung hat sie die Anerkennung ihres philippinischen Lehramtsabschlusses beantragt.",
+    "beispiel": "Bei der zuständigen Behörde hat sie die Anerkennung ihres ausländischen Lehramtsabschlusses beantragt.",
     "luecke": {
       "satz": "Ohne die offizielle ___ ihres Abschlusses darf sie nicht als Lehrerin an einer staatlichen Schule arbeiten.",
       "loesung": "Anerkennung",
@@ -1778,7 +1778,7 @@
     ],
     "beispiel": "Im Referendariat unterrichten angehende Lehrkräfte schon eigenständig an einer Schule.",
     "luecke": {
-      "satz": "Nach dem Master of Education beginnt in NRW das 18-monatige ___.",
+      "satz": "Nach dem Master of Education beginnt in vielen Bundesländern das 18-monatige ___.",
       "loesung": "Referendariat",
       "optionen": [
         "Referendariat",
@@ -2181,7 +2181,7 @@
     ],
     "beispiel": "Jedes Jahr absolvieren Tausende Studierende ein Praxissemester an Schulen.",
     "luecke": {
-      "satz": "Sie hat ihr Lehramtsstudium in Manila ___ und danach sechs Jahre dort unterrichtet.",
+      "satz": "Sie hat ihr Lehramtsstudium in Warschau ___ und danach sechs Jahre dort unterrichtet.",
       "loesung": "absolviert",
       "optionen": [
         "absolviert",
@@ -2664,7 +2664,7 @@
       "verpflichtend teilnehmen",
       "ein verpflichtendes Praktikum"
     ],
-    "beispiel": "Ein Praxissemester ist im Lehramtsstudium in NRW verpflichtend.",
+    "beispiel": "Ein Praxissemester ist im Lehramtsstudium in vielen Bundesländern verpflichtend.",
     "luecke": {
       "satz": "Die Teilnahme an der Einführungsveranstaltung ist für alle Erstsemester ___.",
       "loesung": "verpflichtend",
@@ -3520,7 +3520,7 @@
       "die Artenvielfalt schützen",
       "der Verlust der Artenvielfalt"
     ],
-    "beispiel": "Die Korallenriffe der Philippinen gehören zu den Gebieten mit der größten Artenvielfalt der Welt.",
+    "beispiel": "Die Korallenriffe Indonesiens gehören zu den Gebieten mit der größten Artenvielfalt der Welt.",
     "luecke": {
       "satz": "Monokulturen in der Landwirtschaft führen zu einem Rückgang der ___.",
       "loesung": "Artenvielfalt",
@@ -3754,7 +3754,7 @@
       "CO₂ ausstoßen",
       "Schadstoffe ausstoßen"
     ],
-    "beispiel": "Ein Hin- und Rückflug von Frankfurt nach Manila stößt pro Person mehrere Tonnen CO₂ aus.",
+    "beispiel": "Ein Hin- und Rückflug von Frankfurt nach Sydney stößt pro Person mehrere Tonnen CO₂ aus.",
     "luecke": {
       "satz": "Kohlekraftwerke ___ besonders viel Kohlendioxid aus.",
       "loesung": "stoßen",
@@ -4169,7 +4169,7 @@
       "im Gesundheitswesen arbeiten",
       "Reformen im Gesundheitswesen"
     ],
-    "beispiel": "Viele Fachkräfte aus den Philippinen arbeiten im deutschen Gesundheitswesen.",
+    "beispiel": "Viele Fachkräfte aus dem Ausland arbeiten im deutschen Gesundheitswesen.",
     "luecke": {
       "satz": "Der Fachkräftemangel im ___ betrifft vor allem die Pflege.",
       "loesung": "Gesundheitswesen",
@@ -5052,7 +5052,7 @@
       "genetisch modifiziert",
       "ein Verfahren modifizieren"
     ],
-    "beispiel": "Auf den Philippinen wird seit Jahren über den Anbau von genetisch modifiziertem Reis diskutiert.",
+    "beispiel": "In mehreren Ländern Asiens wird seit Jahren über den Anbau von genetisch modifiziertem Reis diskutiert.",
     "luecke": {
       "satz": "Die Forscher haben den Reis genetisch so ___, dass er mehr Vitamin A enthält.",
       "loesung": "modifiziert",
@@ -5525,7 +5525,7 @@
       "Vor- und Nachteile abwägen",
       "sorgfältig abwägen"
     ],
-    "beispiel": "Sie wog lange ab, ob sie in Deutschland oder auf den Philippinen unterrichten wollte.",
+    "beispiel": "Sie wog lange ab, ob sie in Deutschland oder in Kanada unterrichten wollte.",
     "luecke": {
       "satz": "Bei Tierversuchen muss man den möglichen Nutzen sorgfältig gegen das Leid der Tiere ___.",
       "loesung": "abwägen",

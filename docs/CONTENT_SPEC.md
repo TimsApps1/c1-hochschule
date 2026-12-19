@@ -14,9 +14,8 @@ Alle Inhalte liegen als UTF-8-JSON unter `data/`. Die App ist nur ein „Player�
   (gleiche Wortart, ähnliche Bedeutung/Form), aber eindeutig falsch – grammatisch oder inhaltlich.
   Jede Aufgabe nach dem Schreiben **einmal selbst prüfen**: Stimmt die Lösung? Ist keine zweite Option
   auch richtig? Ist die Begründung korrekt?
-- **Bezug zur Lernerin:** Lehrkraft (Biologie, Sek. I/II) mit ausländischem Abschluss, lebt in NRW,
-  lässt ihren Lehramtsabschluss anerkennen. Etwa **ein Drittel** der Beispiele/Texte hat einen
-  Bezug dazu (Schule, Biologie, Lehramt, Anerkennung, Leben in Deutschland, Philippinen) –
+- **Bezug zur Zielgruppe:** Lehrkräfte mit ausländischem Abschluss. Etwa **ein Drittel** der Beispiele/Texte hat einen
+  Bezug dazu (Schule, Lehramt, Anerkennung, Leben in Deutschland) – ohne persönliche Angaben (kein Herkunftsland, keine Region) –
   Feld `"bezug": true`. Der Rest sind neutrale Hochschul- und Gesellschaftsthemen.
 - **Rechtschreibung:** neue deutsche Rechtschreibung, „ß“ korrekt, typografische Anführungszeichen „…“
   in Texten sind erlaubt (im JSON einfach als Zeichen).

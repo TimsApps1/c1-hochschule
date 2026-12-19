@@ -87,7 +87,7 @@
   "id": "dr_deklination_07",
   "kategorie": "deklination",
   "niveau": "C1",
-  "satz": "Wir haben gestern mit dem ___ aus Manila gesprochen.",
+  "satz": "Wir haben gestern mit dem ___ aus Lissabon gesprochen.",
   "optionen": [
    "Studentes",
    "Studente",
@@ -530,16 +530,16 @@
   "niveau": "C1+",
   "typ": "umformung",
   "aufgabe": "Formen Sie das Partizipialattribut in einen Relativsatz um.",
-  "ausgang": "Der von der Bezirksregierung geprüfte Antrag wurde genehmigt.",
+  "ausgang": "Der von der Behörde geprüfte Antrag wurde genehmigt.",
   "vorgabe": "Der Antrag, ___, wurde genehmigt.",
-  "loesung": "der von der Bezirksregierung geprüft wurde",
+  "loesung": "der von der Behörde geprüft wurde",
   "akzeptiert": [
-   "der von der Bezirksregierung geprüft worden war",
-   "der von der Bezirksregierung geprüft worden ist",
-   "den die Bezirksregierung geprüft hat",
-   "den die Bezirksregierung geprüft hatte"
+   "der von der Behörde geprüft worden war",
+   "der von der Behörde geprüft worden ist",
+   "den die Behörde geprüft hat",
+   "den die Behörde geprüft hatte"
   ],
-  "erklaerung": "Partizip II eines transitiven Verbs = Passiv → „der … geprüft wurde“. Im Aktiv wird die Bezirksregierung zum Subjekt und das Relativpronomen steht im Akkusativ: „den die Bezirksregierung geprüft hat“."
+  "erklaerung": "Partizip II eines transitiven Verbs = Passiv → „der … geprüft wurde“. Im Aktiv wird die Behörde zum Subjekt und das Relativpronomen steht im Akkusativ: „den die Behörde geprüft hat“."
  },
  {
   "id": "dr_partizip_13",
@@ -753,7 +753,7 @@
   "id": "dr_relativsatz_02",
   "kategorie": "relativsatz",
   "niveau": "B2+",
-  "satz": "Die Stadt, in ___ ich aufgewachsen bin, liegt auf Cebu.",
+  "satz": "Die Stadt, in ___ ich aufgewachsen bin, liegt direkt am Meer.",
   "optionen": [
    "dem",
    "der",
@@ -879,8 +879,8 @@
   "niveau": "C1",
   "typ": "umformung",
   "aufgabe": "Verbinden Sie die Sätze mit einem Relativsatz.",
-  "ausgang": "Die Biologielehrerin kommt von den Philippinen. Den Schülern gefällt ihr Unterricht sehr.",
-  "vorgabe": "Die Biologielehrerin, ___ den Schülern sehr gefällt, kommt von den Philippinen.",
+  "ausgang": "Die Biologielehrerin kommt aus Polen. Den Schülern gefällt ihr Unterricht sehr.",
+  "vorgabe": "Die Biologielehrerin, ___ den Schülern sehr gefällt, kommt aus Polen.",
   "loesung": "deren Unterricht",
   "akzeptiert": [],
   "erklaerung": "„ihr Unterricht“ (Besitz) → Genitiv-Relativpronomen für ein feminines Bezugswort: „deren Unterricht“. „Unterricht“ ist hier Subjekt von „gefällt“."

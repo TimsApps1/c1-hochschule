@@ -1,7 +1,7 @@
 # Themenkatalog telc Deutsch C1 Hochschule
 
 Stand: 12.11.2026 · Prüfung: 12.12.2026 (noch 30 Tage)
-Zielgruppe: Lernerin mit Niveau B2/C1, Lehrerin für Biologie von den Philippinen, Interesse an Anerkennung als Lehrkraft in NRW.
+Zielgruppe: Lernende mit Niveau B2/C1, z. B. Lehrkräfte mit ausländischem Abschluss.
 
 ---
 
@@ -55,7 +55,7 @@ Legende: **P** = Präsentation (1A) · **D** = Diskussion (Teil 2) · **G** = Gr
 - **G:** CHE-Befragung (Wintersemester 2025/26, rund 28.500 Studierende): Fast die Hälfte nutzt KI täglich, nur noch etwa 2 % gar nicht. Die Nutzung unterscheidet sich stark nach Fach.
 - **A:** „Sollen Hausarbeiten abgeschafft und durch mündliche Prüfungen ersetzt werden?“
 - **D:** Macht KI uns träge im Denken? (Debatte über kognitives Training, Lesen)
-- **P:** Wie kann eine Biologielehrerin KI sinnvoll im Unterricht einsetzen? (eigene Erfahrung einbringen)
+- **P:** Wie können Lehrkräfte KI sinnvoll im Unterricht einsetzen? (eigene Erfahrung einbringen)
 - **D:** Wer ist der Autor eines Textes, der mit KI geschrieben wurde? Plagiat oder Werkzeug?
 - **A:** Brauchen Hochschulen einheitliche KI-Leitlinien?
 
@@ -64,16 +64,16 @@ Legende: **P** = Präsentation (1A) · **D** = Diskussion (Teil 2) · **G** = Gr
 - **G/P:** PISA-Absturz 2026: Welche Ursachen nennen Fachleute? Welche Lösungen? (Kita-Pflicht, Lesekonzepte, Leistungsorientierung)
 - **D:** Bundesweites Handyverbot an Schulen: sinnvoller Schutz oder Bevormundung?
 - **A:** Lehrkräftemangel: Seiteneinsteiger und ausländische Lehrkräfte als Lösung? Wo liegen die Risiken für die Qualität?
-- **P:** Vergleich: Schulsystem auf den Philippinen (K-12) und in Deutschland (Föderalismus, Gliederung)
+- **P:** Vergleich: Schulsystem im Herkunftsland und in Deutschland (Föderalismus, Gliederung)
 - **D:** Bildungsgerechtigkeit: Hängt der Schulerfolg in Deutschland zu stark von der Herkunft ab?
 
 ### 4. Anerkennung ausländischer Lehrkräfte und Fachkräfteeinwanderung
-*Persönlich relevant. NRW: Anerkennung über die Bezirksregierung Detmold, Seiteneinstieg, Programm „Lehrkräfte Plus“*
-- **P:** Der Weg zur Anerkennung als Lehrkraft in NRW: Antrag, Gleichwertigkeitsprüfung, Ausgleichsmaßnahmen, Sprachnachweis C1/C2
+*Anerkennung über die zuständige Landesbehörde, Seiteneinstieg, Qualifizierungsprogramme für zugewanderte Lehrkräfte*
+- **P:** Der Weg zur Anerkennung als Lehrkraft in Deutschland: Antrag, Gleichwertigkeitsprüfung, Ausgleichsmaßnahmen, Sprachnachweis C1/C2
 - **D:** Die „Zwei-Fächer-Regel“: In Deutschland unterrichten Lehrkräfte meist zwei Fächer, im Ausland oft nur eines. Gerechtfertigt oder Hürde? (Kritik von Bertelsmann Stiftung und GEW)
 - **G:** Anerkennungsbescheide: Viele zugewanderte Lehrkräfte bekommen nur eine Teilanerkennung mit Auflagen (Ausgleichsmaßnahme, zweites Fach). Was bedeutet das für die Integration in den Beruf? Aktuelle Zahlen finden Sie im Anerkennungsportal des Bundes.
 - **A:** Work-and-Stay-Agentur: Kann eine zentrale digitale Stelle die Einwanderung von Fachkräften beschleunigen? Die Agentur ist noch nicht gestartet (Streit zwischen den Ministerien).
-- **D:** Brain Drain: Was bedeutet die Abwanderung von Lehrkräften und Pflegekräften für Herkunftsländer wie die Philippinen?
+- **D:** Brain Drain: Was bedeutet die Abwanderung von Lehrkräften und Pflegekräften für die Herkunftsländer?
 
 ### 5. Internationalisierung der Hochschulen und Wissenschaftsfreiheit
 *Aktuell: DAAD-Jahresbericht (Mai 2026), Programm „1000 Köpfe Plus“*
@@ -96,7 +96,7 @@ Legende: **P** = Präsentation (1A) · **D** = Diskussion (Teil 2) · **G** = Gr
 - **G:** CO₂-Preis: Für 2027 soll es wie 2026 einen Korridor von 55–65 €/t geben. Kritiker warnen vor Lücken im Klimafonds.
 - **D:** Neues Heizungsgesetz: Sollen Öl- und Gasheizungen weiter erlaubt sein? Wer trägt die Kosten, Mieter oder Vermieter?
 - **A:** Das Trittbrettfahrer-Problem: Lohnt sich nationaler Klimaschutz, wenn andere Länder nicht mitmachen?
-- **P:** Klimawandel auf den Philippinen (Taifune, Meeresspiegel) und Deutschland (Hitze, Dürre): ein Vergleich
+- **P:** Klimawandel in einem anderen Land, das Sie kennen, und in Deutschland (Hitze, Dürre): ein Vergleich
 - **D:** Fleischkonsum, Kühe und Methan: Muss der Staat die Ernährung lenken?
 
 ### 8. Umwelt, Biodiversität und Ökologie
@@ -116,7 +116,7 @@ Legende: **P** = Präsentation (1A) · **D** = Diskussion (Teil 2) · **G** = Gr
 - **D:** Bildschirmzeit, Vapes, Proteinprodukte: Muss der Staat Jugendliche schützen?
 
 ### 10. Biotechnologie und Forschungsethik
-*Ideal für die Lernerin als Biologielehrerin: eigenes Fachwissen, Fachwortschatz*
+*Naturwissenschaftliches Thema: Fachwissen und Fachwortschatz nutzbar*
 - **D:** Organoide statt Tierversuche: Kann man Tierversuche ganz abschaffen?
 - **P:** mRNA-Technologie: von der Corona-Impfung zur Krebstherapie
 - **A:** Gentechnik in der Landwirtschaft (Genschere CRISPR, „perfekte Fotosynthese“): Lösung für die Welternährung oder Risiko?
@@ -181,7 +181,7 @@ Legende: **P** = Präsentation (1A) · **D** = Diskussion (Teil 2) · **G** = Gr
 ## 3. Empfehlung für die letzten 30 Tage
 
 1. **Mit Priorität üben** (hohe Wahrscheinlichkeit, eigenes Wissen nutzbar): Themen 1, 2, 3, 4, 7, 9, 10, 14
-2. **Für 1A ein Grundgerüst vorbereiten**, das zu fast jedem Thema passt: Einleitung mit eigener Erfahrung (Unterricht auf den Philippinen) → 2–3 Aspekte → Vor- und Nachteile → Fazit mit eigener Meinung
+2. **Für 1A ein Grundgerüst vorbereiten**, das zu fast jedem Thema passt: Einleitung mit eigener Erfahrung (z. B. aus dem eigenen Beruf) → 2–3 Aspekte → Vor- und Nachteile → Fazit mit eigener Meinung
 3. **Für Teil 2 (Zitat)** üben Sie mit kurzen allgemeinen Aussagen zu Bildung, Lernen, Arbeit, Fortschritt und Reisen, z. B. „Lernen ist wie Rudern gegen den Strom.“ (Sprichwort). Zuerst deuten, dann Position, dann Beispiel.
 4. **Für das Schreiben:** Zu jedem Prioritätsthema 5 Pro- und 5 Contra-Argumente in Stichpunkten sammeln.
 
@@ -212,10 +212,6 @@ Legende: **P** = Präsentation (1A) · **D** = Diskussion (Teil 2) · **G** = Gr
 - Deutschlandfunk: PISA-Absturz (Kontrovers): https://www.deutschlandfunk.de/kontrovers-pisa-absturz-wie-kann-der-bildungsnotstand-in-d-ueberwunden-werden-102.html
 - News4teachers: Reaktionen auf den PISA-Absturz: https://www.news4teachers.de/2026/09/von-bildungsgipfel-bis-handyverbot-wie-politiker-auf-den-pisa-absturz-reagieren/
 - News4teachers: Handyverbot, Erfahrungen und Studien: https://www.news4teachers.de/2026/07/handy-verbot-schulen-berichten-von-guten-erfahrungen-us-studie-weckt-zweifel/
-- Bezirksregierung Detmold: Kontakt Anerkennung ausländischer Lehramtsqualifikationen (PDF): https://www.bezreg-detmold.nrw.de/system/files/media/document/file/kontakt_anerkennung_lehramt.pdf
-- LAQUILA NRW: Wege ins Lehramt: https://www.laquila.nrw.de/wege-ins-lehramt
-- Schulministerium NRW: Handlungskonzept Unterrichtsversorgung (PDF, 2026): https://www.schulministerium.nrw/system/files/media/document/file/2607_msb_weitere_fortschreibung_des_handlungskonzeptes_unterrichtsversorgung.pdf
-- Universität Duisburg-Essen: Lehrkräfte Plus NRW (PDF): https://www.uni-due.de/imperia/md/content/daz-daf/lk-plus_nrw.pdf
 - Bertelsmann Stiftung: Potenzial zugewanderter Lehrkräfte: https://www.bertelsmann-stiftung.de/en/unsere-projekte/schulische-bildung/projektnachrichten/das-potenzial-zugewanderter-lehrkraefte-in-perspektiven-verwandeln
 - GEW: Potenzial in Perspektiven verwandeln: https://www.gew.de/aktuelles/detailseite/potenzial-in-perspektiven-verwandeln
 - Anerkennungsportal des Bundes: https://www.anerkennung-in-deutschland.de/
