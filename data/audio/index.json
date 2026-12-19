@@ -27,6 +27,20 @@
    "p8": "de-DE-KillianNeural"
   }
  },
+ "hv1_03": {
+  "file": "hv1_03.mp3",
+  "bytes": 2399616,
+  "voices": {
+   "p1": "de-AT-IngridNeural",
+   "p2": "de-AT-JonasNeural",
+   "p3": "de-DE-AmalaNeural",
+   "p4": "de-DE-LouisaNeural",
+   "p5": "de-DE-ConradNeural",
+   "p6": "de-DE-TanjaNeural",
+   "p7": "de-DE-MajaNeural",
+   "p8": "de-DE-KillianNeural"
+  }
+ },
  "hv1_04": {
   "file": "hv1_04.mp3",
   "bytes": 2514096,
@@ -52,6 +66,20 @@
    "p5": "de-DE-RalfNeural",
    "p6": "de-DE-KlausNeural",
    "p7": "de-DE-MajaNeural",
+   "p8": "de-DE-ChristophNeural"
+  }
+ },
+ "hv1_06": {
+  "file": "hv1_06.mp3",
+  "bytes": 2562480,
+  "voices": {
+   "p1": "de-DE-LouisaNeural",
+   "p2": "de-DE-RalfNeural",
+   "p3": "de-DE-TanjaNeural",
+   "p4": "de-DE-MajaNeural",
+   "p5": "de-DE-ElkeNeural",
+   "p6": "de-DE-KlausNeural",
+   "p7": "de-DE-KlarissaNeural",
    "p8": "de-DE-ChristophNeural"
   }
  },
@@ -119,6 +147,15 @@
    "B": "de-DE-KillianNeural"
   }
  },
+ "hv2_02": {
+  "file": "hv2_02.mp3",
+  "bytes": 3080304,
+  "voices": {
+   "A": "de-DE-RalfNeural",
+   "B": "de-DE-LouisaNeural",
+   "C": "de-DE-TanjaNeural"
+  }
+ },
  "hv2_03": {
   "file": "hv2_03.mp3",
   "bytes": 3140352,
@@ -134,6 +171,14 @@
    "A": "de-DE-MajaNeural",
    "B": "de-DE-ChristophNeural",
    "C": "de-DE-ElkeNeural"
+  }
+ },
+ "hv2_05": {
+  "file": "hv2_05.mp3",
+  "bytes": 3055824,
+  "voices": {
+   "A": "de-DE-ElkeNeural",
+   "B": "de-DE-KlarissaNeural"
   }
  },
  "hv2_06": {
@@ -162,6 +207,15 @@
    "C": "de-DE-LouisaNeural"
   }
  },
+ "hv2_09": {
+  "file": "hv2_09.mp3",
+  "bytes": 3097440,
+  "voices": {
+   "A": "de-DE-KillianNeural",
+   "B": "de-DE-AmalaNeural",
+   "C": "de-DE-LouisaNeural"
+  }
+ },
  "hv2_10": {
   "file": "hv2_10.mp3",
   "bytes": 2990016,
@@ -177,6 +231,14 @@
   "voices": {
    "C": "de-DE-KatjaNeural",
    "A": "de-DE-ElkeNeural"
+  }
+ },
+ "hv3_02": {
+  "file": "hv3_02.mp3",
+  "bytes": 2829456,
+  "voices": {
+   "C": "de-DE-KatjaNeural",
+   "A": "de-DE-KasperNeural"
   }
  },
  "hv3_03": {
@@ -195,6 +257,14 @@
    "A": "de-DE-ConradNeural"
   }
  },
+ "hv3_05": {
+  "file": "hv3_05.mp3",
+  "bytes": 3143232,
+  "voices": {
+   "C": "de-DE-KatjaNeural",
+   "A": "de-DE-AmalaNeural"
+  }
+ },
  "hv3_06": {
   "file": "hv3_06.mp3",
   "bytes": 2824848,
@@ -203,12 +273,28 @@
    "A": "de-DE-RalfNeural"
   }
  },
+ "hv3_07": {
+  "file": "hv3_07.mp3",
+  "bytes": 3211488,
+  "voices": {
+   "C": "de-DE-KatjaNeural",
+   "A": "de-DE-TanjaNeural"
+  }
+ },
  "hv3_08": {
   "file": "hv3_08.mp3",
   "bytes": 2903040,
   "voices": {
    "C": "de-DE-KatjaNeural",
    "A": "de-DE-ChristophNeural"
+  }
+ },
+ "hv3_09": {
+  "file": "hv3_09.mp3",
+  "bytes": 3154176,
+  "voices": {
+   "C": "de-DE-KatjaNeural",
+   "A": "de-DE-BerndNeural"
   }
  },
  "hv3_10": {
@@ -436,6 +522,13 @@
    "s": "de-DE-TanjaNeural"
   }
  },
+ "kv_mp03-1": {
+  "file": "kv_mp03-1.mp3",
+  "bytes": 928944,
+  "voices": {
+   "s": "de-DE-AmalaNeural"
+  }
+ },
  "kv_mp04-0": {
   "file": "kv_mp04-0.mp3",
   "bytes": 824544,
@@ -448,6 +541,13 @@
   "bytes": 926208,
   "voices": {
    "s": "de-DE-LouisaNeural"
+  }
+ },
+ "kv_mp05-0": {
+  "file": "kv_mp05-0.mp3",
+  "bytes": 869904,
+  "voices": {
+   "s": "de-DE-RalfNeural"
   }
  },
  "kv_mp05-1": {
